@@ -160,6 +160,21 @@
     },
     {
       "book": 1,
+      "portion": 8,
+      "year": 2026,
+      "name": "Vayishlach",
+      "date": "2026-11-27",
+      "description": "Yaakov and Eisav discover that independent lives and mutual affirmation can make reconciliation possible without competing for their father's blessing.",
+      "title": "The Blessing Their Father Could Not Give",
+      "eyebrow": "D’var Torah · Vayishlach · November 2026",
+      "byline": "A Reader’s Edition · Rabbi Phillip Blue",
+      "category": "weekly",
+      "podcast": null,
+      "legacyIds": [],
+      "status": "published"
+    },
+    {
+      "book": 1,
       "portion": 9,
       "year": 2026,
       "name": "Vayeshev",
