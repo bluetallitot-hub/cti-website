@@ -4,9 +4,9 @@
   "policy": "No deletion or cutover. Review is not exclusion. Public deployment requires separate explicit allowlist. All candidate Reader files require published-index check.",
   "counts": {
     "migrate_with_changes": 21,
-    "review": 145,
-    "legacy_only": 63,
-    "migrate": 462
+    "review": 121,
+    "legacy_only": 66,
+    "migrate": 483
   },
   "unresolved_database_paths": [
     "assets/collections/CTI-005-ENH-1.png",
@@ -337,15 +337,15 @@
       "path": "admin/archive-editor.html",
       "sha": "3242aef9bed9b782bc9d709f2cd2105f1ab43284",
       "bytes": 2433,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "admin/archive-editor.js",
       "sha": "9718fbd46d8c7d3c52ad282af0b1bd60aba35350",
       "bytes": 2987,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "admin/archives.html",
@@ -365,8 +365,8 @@
       "path": "admin/birthday-emails.html",
       "sha": "214924d89c466febbbd0ab98d9b68549b43056c7",
       "bytes": 4205,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "admin/cti-auth.js",
@@ -379,8 +379,8 @@
       "path": "admin/cti-crop.js",
       "sha": "489f8bd0bf9451927f3d84f1cc11e26f5c34cdd6",
       "bytes": 2872,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "admin/dvar-torah.html",
@@ -421,15 +421,15 @@
       "path": "admin/hebrew-keyboard.css",
       "sha": "71006cdc69daa5e99d6eb7543c4e11c06953058d",
       "bytes": 840,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "admin/hebrew-keyboard.js",
       "sha": "df704c910d4bbb6b2fc0342823a6ce515f535b44",
       "bytes": 2805,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "admin/index.html",
@@ -470,8 +470,8 @@
       "path": "admin/meldados-add.js",
       "sha": "cfd6c4ac47b2480ffc497a3e1a873632cce2ccde",
       "bytes": 4061,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "admin/meldados-admin.js",
@@ -491,8 +491,8 @@
       "path": "admin/meldados-editor.js",
       "sha": "8e5396b2e75690105990d6cce2fb1137303f6538",
       "bytes": 10020,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "admin/meldados-name-request.js",
@@ -568,8 +568,8 @@
       "path": "admin/timeline-editor.js",
       "sha": "d2840546be83b410037c8297634bb14f9e0b0d09",
       "bytes": 3180,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "admin/torah-publisher.js",
@@ -680,8 +680,8 @@
       "path": "assets/archive-reader.js",
       "sha": "869f2c6b47052a8a2ee93898991e32f01ad2acbd",
       "bytes": 2075,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "assets/archive/cti-meldados-master-board.png",
@@ -2773,8 +2773,8 @@
       "path": "assets/leader-reader.js",
       "sha": "f65b1cf3ac08723059dc2548bc2f4788eefe6e26",
       "bytes": 4120,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "assets/leaders-database.js",
@@ -2801,8 +2801,8 @@
       "path": "assets/meldados.js",
       "sha": "762a2905d4544e046672e6c7b55764bb52843f95",
       "bytes": 15042,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "assets/new/.gitkeep",
@@ -2815,8 +2815,8 @@
       "path": "assets/newsletter-extract.js",
       "sha": "a47ff5697c0b3717a3f58d00c1b04032c2a24bda",
       "bytes": 2049,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "assets/newsletters/2020/2020-vol50-issue1.pdf",
@@ -3599,15 +3599,15 @@
       "path": "content/CTI-WEB-IMAGE-CATALOG-CROSSWALK-2026-10-20.json",
       "sha": "66ca0ad661b637639e03d30c8887127ab6a9dd75",
       "bytes": 6716,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical audit snapshot retained in original repository"
     },
     {
       "path": "content/HOSTING-MIGRATION.md",
       "sha": "65484d0f1b2aa07e776f30ebd72930321dd2728a",
       "bytes": 10782,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Migration governance or archival provenance; exclude from public deployment"
     },
     {
       "path": "content/IMAGE-ARCHIVE-DRIVE-RECONCILIATION-2026-10-20.md",
@@ -3620,15 +3620,15 @@
       "path": "content/IMAGE-ARCHIVE-SECOND-PASS-AUDIT-2026-10-20.json",
       "sha": "05c7f9598b39b9b0b5b2d5473f7a8561b987f214",
       "bytes": 3589,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical audit snapshot retained in original repository"
     },
     {
       "path": "content/IMAGE-ASSET-USAGE-AUDIT-PARTIAL-2026-10-20.json",
       "sha": "451c9bce41348171ce2e4062a3e51467e41270b1",
       "bytes": 37525,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical audit snapshot retained in original repository"
     },
     {
       "path": "content/MELDADOS-STAGING.md",
@@ -4040,15 +4040,15 @@
       "path": "content/jhc-drive-source-register.json",
       "sha": "2d92961edbe50d373c1e0e534a4af37260a46fc5",
       "bytes": 4857,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Migration governance or archival provenance; exclude from public deployment"
     },
     {
       "path": "content/jhc-scan-verification-2026-10-22.md",
       "sha": "38da699606281dd07f1858b3ac330c6b79b7feb8",
       "bytes": 2303,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Migration governance or archival provenance; exclude from public deployment"
     },
     {
       "path": "content/leaders.json",
@@ -4138,15 +4138,15 @@
       "path": "docs/archive-gallery-completion-standard.md",
       "sha": "e19bb15e08affcda51c203bf9bd49ed5ee0bd3e0",
       "bytes": 3236,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Migration governance or archival provenance; exclude from public deployment"
     },
     {
       "path": "docs/archive-gallery-supporting-documents-spec.md",
       "sha": "6b6feb9909446d65463147922220dd3cfac6a515",
       "bytes": 2446,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Migration governance or archival provenance; exclude from public deployment"
     },
     {
       "path": "docs/congregational-email-readiness.md",
@@ -4327,15 +4327,15 @@
       "path": "meldados-search.html",
       "sha": "1e72ba64ce60fe4a2c1c9b72e511249ad6bcf72f",
       "bytes": 2371,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "meldados-today.html",
       "sha": "95838524bee3b53eae31dfefc7164e4d8d47d99f",
       "bytes": 2021,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "meldados.html",
@@ -4868,8 +4868,8 @@
       "path": "unsubscribe.html",
       "sha": "5bc45615907e6036d7ec16cec75bd1888380e368",
       "bytes": 2937,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained admin or reader entry point or source reference; runtime test pending"
     },
     {
       "path": "website-admin.html",
@@ -4886,5 +4886,5 @@
       "reason": "Dependency or operational usage not yet verified"
     }
   ],
-  "review_pass": "Secondary source sampling: 12 additional HTML/JS files; provisional references, no deletion."
+  "review_pass": "Third source sampling: 12 admin and reader entry points; provenance documents retained privately."
 }
