@@ -4,9 +4,9 @@
   "policy": "No deletion or cutover. Review is not exclusion. Public deployment requires separate explicit allowlist. All candidate Reader files require published-index check.",
   "counts": {
     "migrate_with_changes": 21,
-    "review": 100,
-    "legacy_only": 85,
-    "migrate": 485
+    "review": 87,
+    "legacy_only": 86,
+    "migrate": 497
   },
   "unresolved_database_paths": [
     "assets/collections/CTI-005-ENH-1.png",
@@ -897,8 +897,8 @@
       "path": "assets/archive/originals/joseph-havian-original-uploaded.png",
       "sha": "bfb41fe859ec07ef218f4783b9d25d0f06afa5b9",
       "bytes": 138123,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Unique archival original candidate; preserve provenance, not automatic public deployment"
     },
     {
       "path": "assets/archive/originals/joseph-havian-original.png",
@@ -1079,8 +1079,8 @@
       "path": "assets/biographies/CTI-BIO-012/CTI-BIO-012-ORG-1.jpg",
       "sha": "467d4d908b8b2ab05dc715b2e985696ba6c5e496",
       "bytes": 47387,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Unique archival original candidate; preserve provenance, not automatic public deployment"
     },
     {
       "path": "assets/biographies/CTI-BIO-012/CTI-BIO-012-THM.jpg",
@@ -1093,8 +1093,8 @@
       "path": "assets/biographies/CTI-BIO-013/CTI-BIO-013-ORG-1.jpg",
       "sha": "3765157ce2282f884bf0be23fc8381ad9d76f902",
       "bytes": 6151,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Unique archival original candidate; preserve provenance, not automatic public deployment"
     },
     {
       "path": "assets/biographies/CTI-BIO-013/CTI-BIO-013-THM.jpg",
@@ -1289,15 +1289,15 @@
       "path": "assets/collections/CTI-002-THM-1.png",
       "sha": "5a9c534e3357b87646c8e5f76da2fc79c71c1669",
       "bytes": 800831,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Exact media path found in additional content/source inventory: content/thumbnail-build-manifest.json"
     },
     {
       "path": "assets/collections/CTI-003-THM-1.png",
       "sha": "636ff2e099bda9aec72efcea91fe448ea6b759a4",
       "bytes": 721327,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Exact media path found in additional content/source inventory: content/thumbnail-build-manifest.json"
     },
     {
       "path": "assets/collections/CTI-004-THM-1.png",
@@ -1310,15 +1310,15 @@
       "path": "assets/collections/CTI-005-THM-1.png",
       "sha": "f690e64c5de4b82b6911024908883656c31d42f9",
       "bytes": 519393,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Exact media path found in additional content/source inventory: content/thumbnail-build-manifest.json"
     },
     {
       "path": "assets/collections/CTI-006-THM-1.png",
       "sha": "8eab589bcb970f6897b029e0716a39790ab5a666",
       "bytes": 218291,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Exact media path found in additional content/source inventory: content/thumbnail-build-manifest.json"
     },
     {
       "path": "assets/collections/CTI-007-THM-1.png",
@@ -1401,15 +1401,15 @@
       "path": "assets/collections/CTI-018-THM-1.png",
       "sha": "1f427cbb70896533833fa0776655cd3eefa1094a",
       "bytes": 615917,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Exact media path found in additional content/source inventory: content/thumbnail-build-manifest.json"
     },
     {
       "path": "assets/collections/CTI-019-THM-1.png",
       "sha": "9ebd26e4d8f62a90827477bcc4a4dc3f6f78cf14",
       "bytes": 749963,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Exact media path found in additional content/source inventory: content/thumbnail-build-manifest.json"
     },
     {
       "path": "assets/collections/CTI-020-IMG-1.png",
@@ -1422,8 +1422,8 @@
       "path": "assets/collections/CTI-020-THM-1.png",
       "sha": "8eab589bcb970f6897b029e0716a39790ab5a666",
       "bytes": 218291,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Exact media path found in additional content/source inventory: content/thumbnail-build-manifest.json"
     },
     {
       "path": "assets/collections/CTI-021-THM-1.png",
@@ -1877,8 +1877,8 @@
       "path": "assets/heritage/CTI-018/CTI-018-ORG-1.png",
       "sha": "02b6942cb4aaf9b9b5c739e57161bb013ae1f569",
       "bytes": 6422789,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Unique archival original candidate; preserve provenance, not automatic public deployment"
     },
     {
       "path": "assets/heritage/CTI-018/CTI-018-THM-1.png",
@@ -3214,8 +3214,8 @@
       "path": "assets/rabbi/rabbi-blue-family-web.jpg",
       "sha": "cc340a19f298ccf4e9e9c82bf714dd28b3b76b9e",
       "bytes": 15588,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Exact media path found in additional content/source inventory: html/rabbi/rabbi-bio.html"
     },
     {
       "path": "assets/rabbi/rabbi-blue-profile.jpg",
@@ -3242,8 +3242,8 @@
       "path": "assets/resources/newsletters/2026/cti-newsletter-2026-05.pdf",
       "sha": "dc38b296338b075bd75adb8284f9685a256b6319",
       "bytes": 573265,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Exact duplicate of retained media; direct URL check pending"
     },
     {
       "path": "assets/resources/newsletters/2026/cti-newsletter-2026-11.pdf",
@@ -4891,5 +4891,241 @@
     "published": 15,
     "missing": [],
     "legacy_direct_url_review": true
-  }
+  },
+  "media_audit": [
+    {
+      "path": "assets/archive/originals/joseph-havian-original-uploaded.png",
+      "duplicates": [],
+      "references": [],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-012/CTI-BIO-012-ORG-1.jpg",
+      "duplicates": [],
+      "references": [],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-012/CTI-BIO-012-THM.jpg",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-013/CTI-BIO-013-ORG-1.jpg",
+      "duplicates": [],
+      "references": [],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-013/CTI-BIO-013-THM.jpg",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/biographies/download/CTI-biography-originals.zip",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/collections/CTI-002-THM-1.png",
+      "duplicates": [
+        "assets/collections/CTI-017-THM-1.png"
+      ],
+      "references": [
+        "content/thumbnail-build-manifest.json"
+      ],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/collections/CTI-003-THM-1.png",
+      "duplicates": [
+        "assets/collections/CTI-015-THM-1.png"
+      ],
+      "references": [
+        "content/thumbnail-build-manifest.json"
+      ],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/collections/CTI-005-THM-1.png",
+      "duplicates": [],
+      "references": [
+        "content/thumbnail-build-manifest.json"
+      ],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/collections/CTI-006-THM-1.png",
+      "duplicates": [
+        "assets/collections/CTI-020-THM-1.png",
+        "assets/heritage/CTI-005/CTI-005-ORG-1.png"
+      ],
+      "references": [
+        "content/thumbnail-build-manifest.json"
+      ],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/collections/CTI-018-THM-1.png",
+      "duplicates": [],
+      "references": [
+        "content/thumbnail-build-manifest.json"
+      ],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/collections/CTI-019-THM-1.png",
+      "duplicates": [],
+      "references": [
+        "content/thumbnail-build-manifest.json"
+      ],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/collections/CTI-020-IMG-1.png",
+      "duplicates": [
+        "assets/heritage/CTI-020/CTI-020-THM-1.png"
+      ],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/collections/CTI-020-THM-1.png",
+      "duplicates": [
+        "assets/collections/CTI-006-THM-1.png",
+        "assets/heritage/CTI-005/CTI-005-ORG-1.png"
+      ],
+      "references": [
+        "content/thumbnail-build-manifest.json"
+      ],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-ENH-2.png",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-THM-OLD-1.png",
+      "duplicates": [
+        "assets/collections/CTI-007-THM-1.png"
+      ],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/heritage/CTI-014/75th Anniversary Invitation.png",
+      "duplicates": [
+        "assets/heritage/CTI-022/CTI-022-THM-1.png"
+      ],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/heritage/CTI-018/CTI-018-ENH-1.png",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/heritage/CTI-018/CTI-018-ORG-1.png",
+      "duplicates": [],
+      "references": [],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/heritage/CTI-020/CTI-020-ENH-1.png",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/heritage/CTI-020/CTI-020-THM-1.png",
+      "duplicates": [
+        "assets/collections/CTI-020-IMG-1.png"
+      ],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/heritage/CTI-020/CTI-020-THM-2.svg",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/images/founders/cti-joseph-pernitchi-founder-7-portrait.jpg",
+      "duplicates": [
+        "assets/biographies/CTI-BIO-019/CTI-BIO-019-ORG-1.jpg"
+      ],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/images/leadership/joseph-havian-gallery-uploaded.png",
+      "duplicates": [
+        "assets/biographies/CTI-BIO-017/CTI-BIO-017-ORG-1.png"
+      ],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/images/meldados/fixed2.png",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/images/meldados/newsletter-joseph-gibely-ii-cheshvan.jpg",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/images/meldados/portraits/newsletter-harvey-goldberg-tishrei-placeholder.svg",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/images/meldados/portraits/yahrzeit-idapolonsky-tammuz-29-placeholder.svg",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/images/original-photo-unavailable.svg",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    },
+    {
+      "path": "assets/rabbi/rabbi-blue-family-web.jpg",
+      "duplicates": [
+        "assets/images/leadership/rabbi-blue-family-web.jpg"
+      ],
+      "references": [
+        "html/rabbi/rabbi-bio.html"
+      ],
+      "classification": "migrate"
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-2026-05.pdf",
+      "duplicates": [
+        "assets/newsletters/2026/2026-vol56-issue3.pdf"
+      ],
+      "references": [],
+      "classification": "legacy_only"
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-2026-11.pdf",
+      "duplicates": [],
+      "references": [],
+      "classification": "review"
+    }
+  ]
 }
