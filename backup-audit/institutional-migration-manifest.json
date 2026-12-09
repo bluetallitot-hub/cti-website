@@ -4,9 +4,9 @@
   "policy": "No deletion or cutover. Review is not exclusion. Public deployment requires separate explicit allowlist. All candidate Reader files require published-index check.",
   "counts": {
     "migrate_with_changes": 21,
-    "review": 121,
-    "legacy_only": 66,
-    "migrate": 483
+    "review": 100,
+    "legacy_only": 85,
+    "migrate": 485
   },
   "unresolved_database_paths": [
     "assets/collections/CTI-005-ENH-1.png",
@@ -1478,8 +1478,8 @@
       "path": "assets/dvar-reader.js",
       "sha": "6d5842620984d782a03d32a4f46990d8ae78ad78",
       "bytes": 1820,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Current database-driven publication reader/index"
     },
     {
       "path": "assets/heritage/CTI-001/CTI-001-ENH-1.png",
@@ -3137,78 +3137,78 @@
       "path": "assets/rabbi/dvar-torah/2026/bereishit/reader.md",
       "sha": "36d88f18c0f982bcc216ab1aa4d838a2b4bfdb29",
       "bytes": 5491,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/korach/reader.md",
       "sha": "27d9fb57b5a8b0fdff73a4e46ee8fd2943386735",
       "bytes": 3312,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/lech-lecha/email.md",
       "sha": "c6f24a290e15f807c0ae5e23021a54460c2b226b",
       "bytes": 3637,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/lech-lecha/reader.md",
       "sha": "06f4281779f596cd25f187947e1eb063d637e9bf",
       "bytes": 6373,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/noach/reader.md",
       "sha": "7b11e9f7fd222dd63f9323ce7601161ae1cd1142",
       "bytes": 4300,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/rosh-hashanah-day-1/reader.md",
       "sha": "5f210bfda6d30fb82d7240028e34095b3738731c",
       "bytes": 11820,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/rosh-hashanah-day-2/reader.md",
       "sha": "12d2ba1c22fbb8224977c61c26a789344cc000ff",
       "bytes": 7930,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/vaetchanan/reader.md",
       "sha": "0e53cd2ed97247ca9d8d1ea621a7fc260f052e37",
       "bytes": 6028,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/vayera/email.md",
       "sha": "3274d873ec32c6811cb0ae384d7df17ded5d2936",
       "bytes": 3992,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/vayera/reader.md",
       "sha": "4a41de2186659c2c41542f7b88c25363ba8e21e1",
       "bytes": 9263,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/dvar-torah/2026/yom-kippur/reader.md",
       "sha": "99b3d3f589cc679949d73d8fa2c863e1a3d7b126",
       "bytes": 13629,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "assets/rabbi/rabbi-blue-family-web.jpg",
@@ -3445,8 +3445,8 @@
       "path": "assets/torah-index.js",
       "sha": "63680e587d44babfc2ded716f6d870bfaf333f53",
       "bytes": 4133,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Current database-driven publication reader/index"
     },
     {
       "path": "assets/torah-markdown.js",
@@ -3795,78 +3795,78 @@
       "path": "content/dvar-torah/2026/dvar-torah-2026-06-19-korach.md",
       "sha": "27d9fb57b5a8b0fdff73a4e46ee8fd2943386735",
       "bytes": 3312,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "content/dvar-torah/2026/dvar-torah-2026-07-17-hope-is-not-optimism.md",
       "sha": "0e53cd2ed97247ca9d8d1ea621a7fc260f052e37",
       "bytes": 6028,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "content/dvar-torah/2026/dvar-torah-2026-08-14-forgotten-new-year.md",
       "sha": "14525cebd9d5c5e65e9dfcaa5009b2cca3003444",
       "bytes": 3888,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "content/dvar-torah/2026/dvar-torah-2026-10-bereishit-naked-cunning-growing-up.md",
       "sha": "36d88f18c0f982bcc216ab1aa4d838a2b4bfdb29",
       "bytes": 5491,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "content/dvar-torah/2026/dvar-torah-2026-10-noach-who-belongs-inside-your-ark.md",
       "sha": "7b11e9f7fd222dd63f9323ce7601161ae1cd1142",
       "bytes": 4300,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "content/dvar-torah/2026/sermon-2026-rosh-hashanah-day-1-pakad.md",
       "sha": "5f210bfda6d30fb82d7240028e34095b3738731c",
       "bytes": 11820,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "content/dvar-torah/2026/sermon-2026-rosh-hashanah-day-2-teshuvah.md",
       "sha": "12d2ba1c22fbb8224977c61c26a789344cc000ff",
       "bytes": 7930,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "content/dvar-torah/2026/sermon-2026-yom-kippur-mechilah.md",
       "sha": "99b3d3f589cc679949d73d8fa2c863e1a3d7b126",
       "bytes": 13629,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Superseded publication path; legacy IDs resolved by current index; preserve original; verify direct URL redirects"
     },
     {
       "path": "content/dvar-torah/Deuteronomy/5-02-26-Reader (Vaetchanan).md",
       "sha": "0e53cd2ed97247ca9d8d1ea621a7fc260f052e37",
       "bytes": 6028,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Genesis/1-01-26-Reader (Bereishit).md",
       "sha": "36d88f18c0f982bcc216ab1aa4d838a2b4bfdb29",
       "bytes": 5491,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Genesis/1-02-26-Reader (Noach).md",
       "sha": "7b11e9f7fd222dd63f9323ce7601161ae1cd1142",
       "bytes": 4300,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Genesis/1-03-26-Email (Lech Lecha).md",
@@ -3880,7 +3880,7 @@
       "sha": "06f4281779f596cd25f187947e1eb063d637e9bf",
       "bytes": 6373,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Genesis/1-04-26-Email (Vayera).md",
@@ -3894,7 +3894,7 @@
       "sha": "4a41de2186659c2c41542f7b88c25363ba8e21e1",
       "bytes": 9263,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Genesis/1-05-26-Email (Chayei Sarah).md",
@@ -3908,63 +3908,63 @@
       "sha": "34e0e0d0c7b3e28a6ae971b5432b5dbfd39b0831",
       "bytes": 11626,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Genesis/1-06-26-Reader (Toledot).md",
       "sha": "ddff7f3c1bc347885395f39e14793884df218447",
       "bytes": 12207,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Genesis/1-07-26-Reader (Vayetzei).md",
       "sha": "76f5c31a3aa67965fb92a84dc1f8e31237d2fbc3",
       "bytes": 6747,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Genesis/1-08-26-Reader (Vayishlach).md",
       "sha": "6f073f9372f16e151fafea161373b8b9062afb30",
       "bytes": 10556,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Genesis/1-09-26-Reader (Vayeshev).md",
       "sha": "b63af9e2ea8c4cfd26f230bc3dc9b2c94c12411f",
       "bytes": 8023,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Holiday/ELUL-26 (Forgotten New Year)-Reader.md",
       "sha": "14525cebd9d5c5e65e9dfcaa5009b2cca3003444",
       "bytes": 3888,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Holiday/RH1-26 (Pakad)-Reader.md",
       "sha": "5f210bfda6d30fb82d7240028e34095b3738731c",
       "bytes": 11820,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Holiday/RH2-26 (Teshuvah)-Reader.md",
       "sha": "12d2ba1c22fbb8224977c61c26a789344cc000ff",
       "bytes": 7930,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Holiday/YK-26 (Mechila)-Reader.md",
       "sha": "99b3d3f589cc679949d73d8fa2c863e1a3d7b126",
       "bytes": 13629,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/Holidays/26-Reader (Rosh Chodesh Elul).md",
@@ -3999,7 +3999,7 @@
       "sha": "27d9fb57b5a8b0fdff73a4e46ee8fd2943386735",
       "bytes": 3312,
       "classification": "migrate",
-      "reason": "Reader edition candidate; verify publication index before deployment"
+      "reason": "Exact published Reader path from current index and naming helper"
     },
     {
       "path": "content/dvar-torah/index.json",
@@ -4886,5 +4886,10 @@
       "reason": "Dependency or operational usage not yet verified"
     }
   ],
-  "review_pass": "Third source sampling: 12 admin and reader entry points; provenance documents retained privately."
+  "review_pass": "Third source sampling: 12 admin and reader entry points; provenance documents retained privately.",
+  "torah_audit": {
+    "published": 15,
+    "missing": [],
+    "legacy_direct_url_review": true
+  }
 }
