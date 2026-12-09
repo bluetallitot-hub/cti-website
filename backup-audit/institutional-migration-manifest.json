@@ -1,0 +1,4889 @@
+{
+  "status": "draft_not_approved",
+  "source_tree": "370298e87f50e726395cd5949aef2294881d08c5",
+  "policy": "No deletion or cutover. Review is not exclusion. Public deployment requires separate explicit allowlist. All candidate Reader files require published-index check.",
+  "counts": {
+    "migrate_with_changes": 21,
+    "review": 241,
+    "legacy_only": 52,
+    "migrate": 377
+  },
+  "unresolved_database_paths": [
+    "assets/collections/CTI-005-ENH-1.png",
+    "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
+    "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
+    "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+    "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+    "assets/images/gallery/peabody-hebrew-school-menorah-1958.png",
+    "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+    "assets/heritage/CTI-040/CTI-040-ORG-1.jpg",
+    "assets/heritage/CTI-040/CTI-040-ENH-1.jpg",
+    "assets/heritage/CTI-040/CTI-040-THM-1.jpg",
+    "assets/heritage/CTI-040/CTI-040-CRO-1.jpg",
+    "assets/heritage/CTI-041/CTI-041-PDF-1.pdf",
+    "assets/heritage/CTI-041/CTI-041-IMG-1.jpg",
+    "assets/heritage/CTI-041/CTI-041-IMG-2.jpg",
+    "assets/heritage/CTI-041/CTI-041-IMG-3.jpg",
+    "assets/heritage/CTI-041/CTI-041-IMG-4.jpg",
+    "assets/heritage/CTI-041/CTI-041-IMG-5.jpg",
+    "assets/heritage/CTI-041/CTI-041-IMG-6.jpg",
+    "assets/heritage/CTI-041/CTI-041-THM-1.jpg",
+    "assets/new/CTI-BIO-026-ORG-1.jpg",
+    "assets/images/meldados/portraits/",
+    "assets/archive/originals/cti-1972-salem-news-golden-anniversary-original.jpg",
+    "assets/archive/originals/cti-1992-in-search-of-a-home-stitched.jpg",
+    "assets/archive/originals/Vintage Synagogue Bat Mitzvah Clipping.png",
+    "assets/images/leadership/a_crisp_warmly_lit_professional_portrait_photo_i.png",
+    "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
+    "assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
+    "assets/archive/originals/cti-elliot-hershoff-obituary-display.jpg",
+    "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
+    "assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
+    "assets/images/gallery/cti-2006-kitchen-dedication-invitation.jpg",
+    "assets/images/leadership/2012 Shofar Gift Group Portrait.png",
+    "assets/images/leadership/cti-joseph-gibely-ii-1979-portrait.jpg",
+    "assets/new/fixed.png",
+    "assets/new/fixed2.png"
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/admin-tests.yml",
+      "sha": "87b6dc4a23549d89ce01da418e440c87526f68be",
+      "bytes": 600,
+      "classification": "migrate_with_changes",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/asset-integrity.yml",
+      "sha": "ac70d6fa64d60883b0b646a066a37c81020e9b35",
+      "bytes": 1164,
+      "classification": "migrate_with_changes",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/audit-unused-files.yml",
+      "sha": "60641b857b6521202e229c62d3a65404abbef5f5",
+      "bytes": 7868,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/biography-photo-import.yml",
+      "sha": "486be10918d93a760951f2aca44482358e186292",
+      "bytes": 1877,
+      "classification": "migrate_with_changes",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/build-asset-registry.yml",
+      "sha": "210b14d42ef144867a36190d3a90e164366c7e97",
+      "bytes": 3728,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/build-collection-thumbnails.yml",
+      "sha": "32ed4503e50fba6cb13a526ae64a01f4e307999e",
+      "bytes": 1086,
+      "classification": "migrate_with_changes",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/cti-007-thumbnail.yml",
+      "sha": "8f85dd0efd87aa3fccca6abf7ab4d348769db8a8",
+      "bytes": 1333,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/cti-photo-collector.yml",
+      "sha": "d6cd470f3411d283941a88b4ff5722d02be8d6fe",
+      "bytes": 1317,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/cti-regression.yml",
+      "sha": "5b30da3c936ea65e5d414798b43957b8fdbfeeb1",
+      "bytes": 4372,
+      "classification": "migrate_with_changes",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/file-cti-026-intake.yml",
+      "sha": "48afcf1b22a90154d15d324af3e852cafa0c9396",
+      "bytes": 2887,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/file-cti-heritage-intake.yml",
+      "sha": "4a1d6bd60d60e0dd5e0f4d5446c05b8e6038bcb3",
+      "bytes": 1751,
+      "classification": "migrate_with_changes",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/generate-biography-portraits.yml",
+      "sha": "d272f7e23c3368ca6787ad34744d617445614109",
+      "bytes": 1039,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/identify-uploaded-newsletter.yml",
+      "sha": "38ba588cbc5eac9d4cec2eeafddc6abcceb9ce14",
+      "bytes": 2814,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/legacy-leadership-redirects.yml",
+      "sha": "b810fdce0ac3e6a7debe6009bf07dcb57fc5f0f1",
+      "bytes": 1783,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/localize-cti-2019-photo.yml",
+      "sha": "47671813c677662161ba2fe532ade88e113f1466",
+      "bytes": 1107,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/meldados-email-reminders.yml",
+      "sha": "a769d94ddf5ab17427b0d20d06dead81c8f6b140",
+      "bytes": 683,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/migrate-dvar-torah.yml",
+      "sha": "3f2eeb6938f912b857bd1dd98bf6eb89263bf71b",
+      "bytes": 1581,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/migrate-staged-biography-thumbnails.yml",
+      "sha": "1823d4de49a503817c4737c9fe9ebeaa363e80a6",
+      "bytes": 1105,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/optimize-site-phase1.yml",
+      "sha": "a452f278635fe80ba8aa89654018f73428e549c2",
+      "bytes": 1653,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/overnight-quarantine.yml",
+      "sha": "eb5c65e792a2de790f3205495d1534ae0000effb",
+      "bytes": 8436,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/package-biography-originals.yml",
+      "sha": "157597bd61a958848c63d9630cb25e925dad11c8",
+      "bytes": 880,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "sha": "9970040639f3dd266135a6a81efc109357b61915",
+      "bytes": 959,
+      "classification": "migrate_with_changes",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/phase3-archives.yml",
+      "sha": "20b81d90e671c54c574aea7b2c39dfcb0bb0f1f3",
+      "bytes": 1398,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/prepare-meldathos-leader-portraits.yml",
+      "sha": "0e4f6527530ec985b772072b6dc8c073cbab7e73",
+      "bytes": 932,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/preserve-legacy-newsletter.yml",
+      "sha": "6a2313467d6cec3144578f6a657da182d0974044",
+      "bytes": 1874,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/quarantine-possible-duplicates.yml",
+      "sha": "2f193ae70ea28f1682e7fa56a2c2d3ccb7edc954",
+      "bytes": 3022,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/reconcile-asset-registry.yml",
+      "sha": "dd61332d8cbded1d18ce9c224a61662616ac3382",
+      "bytes": 846,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/refresh-podcast-episodes.yml",
+      "sha": "087582f6baf731d6ab964c04665695cb088754e7",
+      "bytes": 1047,
+      "classification": "migrate_with_changes",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/regenerate-collection-thumbnails.yml",
+      "sha": "33e29cdbe26ed9b665bcd3c4dbc433b62dc15b90",
+      "bytes": 938,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/release-chayei-sarah-2026.yml",
+      "sha": "dc909262cb093d74615acc30a52ea1f7b17bf713",
+      "bytes": 1192,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/reorganize-assets-once.yml",
+      "sha": "f19015b1bf01c1eba5b520237622697154aea2db",
+      "bytes": 786,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/restore-2012-anniversary-program.yml",
+      "sha": "7c21444bbef0591aa36888e4e7c327b0113b9960",
+      "bytes": 3881,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/selective-backup.yml",
+      "sha": "a9e8ab55e04f0c47a208c7bfd5716536d000317b",
+      "bytes": 2232,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/site-link-audit.yml",
+      "sha": "b51fe1c32781827012082c5c45ad6a44d6e2c05d",
+      "bytes": 459,
+      "classification": "migrate_with_changes",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/stage-existing-biographies.yml",
+      "sha": "bb48a5988a71df785d95995dc6808f6d5f073270",
+      "bytes": 1048,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/standardize-biographies.yml",
+      "sha": "498c1452ac0deeff204b714600825a650ff0fc13",
+      "bytes": 6291,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/sync-podcast.yml",
+      "sha": "85de6a2488de18b887b5bbb4923feab64c1da85b",
+      "bytes": 810,
+      "classification": "review",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": ".github/workflows/verify-quarantined-media.yml",
+      "sha": "a15ece7413d8163c00914671c81bff5a720aa76a",
+      "bytes": 5604,
+      "classification": "legacy_only",
+      "reason": "Workflow source audit; enabled state unverified"
+    },
+    {
+      "path": "README.md",
+      "sha": "b0ad56c70671d196df294f9b278a3cc7d33cb75e",
+      "bytes": 1141,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "about.html",
+      "sha": "1e7b43369ce711e335da7d47cb214355c9230060",
+      "bytes": 4904,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/archive-add.html",
+      "sha": "9fce464ade4e755b98d93b755c7b14ab4779d50f",
+      "bytes": 288,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/archive-editor.html",
+      "sha": "3242aef9bed9b782bc9d709f2cd2105f1ab43284",
+      "bytes": 2433,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/archive-editor.js",
+      "sha": "9718fbd46d8c7d3c52ad282af0b1bd60aba35350",
+      "bytes": 2987,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/archives.html",
+      "sha": "c21c9f2eaf2a957ff54762ebf8b17a841fa1bb19",
+      "bytes": 30536,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/asset-contact-sheet.html",
+      "sha": "7b5a7f4ee35bf6fd2589161db453d0de9a7c7aef",
+      "bytes": 11539,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/birthday-emails.html",
+      "sha": "214924d89c466febbbd0ab98d9b68549b43056c7",
+      "bytes": 4205,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/cti-auth.js",
+      "sha": "fb1b9ea812b1c7e580a84d4c97f0678e63ac4820",
+      "bytes": 1573,
+      "classification": "migrate_with_changes",
+      "reason": "Institutional endpoint/configuration replacement"
+    },
+    {
+      "path": "admin/cti-crop.js",
+      "sha": "489f8bd0bf9451927f3d84f1cc11e26f5c34cdd6",
+      "bytes": 2872,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/dvar-torah.html",
+      "sha": "59d8f100cba9711a6e07b970e6b5ffd650725f7c",
+      "bytes": 5788,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/email.html",
+      "sha": "034ee1b62e1caa93ee8239e403d0a1147f3d095e",
+      "bytes": 27204,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/events.html",
+      "sha": "03030ce373c63cc8f7a1b8ca48bc4bccb15bdd66",
+      "bytes": 7301,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/gallery.html",
+      "sha": "9fce464ade4e755b98d93b755c7b14ab4779d50f",
+      "bytes": 288,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/github-check.html",
+      "sha": "09bc60482b950ad91e4f76a944aa42e01f17b824",
+      "bytes": 1223,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/hebrew-keyboard.css",
+      "sha": "71006cdc69daa5e99d6eb7543c4e11c06953058d",
+      "bytes": 840,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/hebrew-keyboard.js",
+      "sha": "df704c910d4bbb6b2fc0342823a6ce515f535b44",
+      "bytes": 2805,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/index.html",
+      "sha": "6ae7c2703a16376115ad7615a1f2a60471a4f455",
+      "bytes": 3760,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/leadership.html",
+      "sha": "0846969de43dc612b22944239e52269a004a6fa1",
+      "bytes": 6472,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/login.html",
+      "sha": "e4432aa20df4dda9b0563ace4d8697888beb84d3",
+      "bytes": 2092,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/mailing-list.html",
+      "sha": "0500c51e827f8270f20bf4d32bf087dde106ce0e",
+      "bytes": 3874,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/meldados-add.html",
+      "sha": "8f174a0df693e9fe54cdea40ae93894a2852bd1a",
+      "bytes": 2447,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/meldados-add.js",
+      "sha": "cfd6c4ac47b2480ffc497a3e1a873632cce2ccde",
+      "bytes": 4061,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/meldados-admin.js",
+      "sha": "1e6f8ee4519a827ef656b8ef61496ab86f9d89ab",
+      "bytes": 7778,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/meldados-editor.html",
+      "sha": "70df1db0c9387d89d3a3b29a36abaff73dcb7199",
+      "bytes": 5948,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/meldados-editor.js",
+      "sha": "8e5396b2e75690105990d6cce2fb1137303f6538",
+      "bytes": 10020,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/meldados-name-request.js",
+      "sha": "280bcaa8ce9a4540c8a4e89eb15f832ce2514a7c",
+      "bytes": 1201,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/meldados.html",
+      "sha": "05f9b2ace140320fc0e6d29f3db2f766bc5e94e9",
+      "bytes": 3656,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/meldatho-notifications.html",
+      "sha": "493087115a0f96db2f6c1a8d6dd5254a9cc005a8",
+      "bytes": 5491,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/newsletter-parser.js",
+      "sha": "89cff9e5dc1bb2b159b7e9ab3d7ad1704826d70c",
+      "bytes": 5119,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/newsletter-upload.html",
+      "sha": "794893a6d3cbf6ee3b21b1abd41d13390470c886",
+      "bytes": 4763,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/newsletter.html",
+      "sha": "588e9b2ee949eac59bb89b7728b4de7e4134218e",
+      "bytes": 282,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/schedule.html",
+      "sha": "49b791d5cca5b57212ba38e378f2cdcfcf92654f",
+      "bytes": 12750,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/sermon-drive.js",
+      "sha": "da520925ee68d46201d43b5e3ecf32e79607e330",
+      "bytes": 8215,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/site-colors.html",
+      "sha": "5e472ae4ee8725f3908321cc5142dbd596c24371",
+      "bytes": 13699,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/timeline-editor.html",
+      "sha": "3723cca7f8e5b8f49ff3a53a0e48e593a9f0c4c4",
+      "bytes": 1797,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/timeline-editor.js",
+      "sha": "d2840546be83b410037c8297634bb14f9e0b0d09",
+      "bytes": 3180,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/torah-publisher.js",
+      "sha": "ec0f447ed1bddcce107cb3c2ef76b3284a51d7aa",
+      "bytes": 17112,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/torah-studio.html",
+      "sha": "dcf9222d481c33a910262cbebb40843ede874643",
+      "bytes": 6124,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "admin/torah-studio.js",
+      "sha": "54ae6ed908fa229a782f00831520a8158212e11a",
+      "bytes": 15953,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "album-anniversary-celebration.html",
+      "sha": "4fbfbb3763bf6430eae3c2c980e3ebc6f8fa6513",
+      "bytes": 495,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "archive-founders.html",
+      "sha": "c2d9da6269394897aafc1499588ca5b9d103b052",
+      "bytes": 8669,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "archive-presidents.html",
+      "sha": "0a175d1e8920bd83f0cee4d8648efd5e2a1befeb",
+      "bytes": 7467,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "archives/album-anniversary-celebration.html",
+      "sha": "f86e48723f25607863b5e5ddf4b63c4b4db28539",
+      "bytes": 6061,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "archives/archive-1976-sephardic-jews.html",
+      "sha": "bbfae586a3a95fbf178f0c8e14f5adcb58991950",
+      "bytes": 8599,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "archives/archive-1979-joseph-gibely-address.html",
+      "sha": "30d12812b1a9541efbba0407bb26ab8388a79402",
+      "bytes": 25273,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "archives/archive-1995-ashkenazi-sephardic-traditions.html",
+      "sha": "9dedfe7f2452457be0b461446c8c078ebf17d637",
+      "bytes": 8324,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "archives/archive-1997-75th-anniversary.html",
+      "sha": "8c4bd1a7531b196211267e37f38160254673bd81",
+      "bytes": 6787,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "archives/archive-2001-constantinople-to-peabody.html",
+      "sha": "ec0aa138c38fdb29003e1e845a937f7d38de3260",
+      "bytes": 9285,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "archives/archive-2018-hershoff-letter.html",
+      "sha": "afa3fe4f481d8a10a1dec636aabfdae617e32e7a",
+      "bytes": 2273,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "archives/archive-2019-sephardic-traditions.html",
+      "sha": "1890b59b4fab4b042da113e5661c63e1bf875824",
+      "bytes": 5657,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "ask-the-rabbi.html",
+      "sha": "051eb90897e365bb57d79a9288a026cd33b5d877",
+      "bytes": 491,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/archive-reader.js",
+      "sha": "869f2c6b47052a8a2ee93898991e32f01ad2acbd",
+      "bytes": 2075,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/archive/cti-meldados-master-board.png",
+      "sha": "262c0b568e481e3aaf20cac84b4936f6df6d964b",
+      "bytes": 2177687,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/cti-meldados-master-board.webp",
+      "sha": "bb8f07c9a7ed9be9a44177354310029414e3de14",
+      "bytes": 315084,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/meldados-original-board.png",
+      "sha": "646674cf47bd88348e0aed96a1f4068e72624794",
+      "bytes": 1836655,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/CTI-1914-Gibely-Family-Original-Enhanced.png",
+      "sha": "7aee742f827e6b9fb4e4abc37a1ac3711c429461",
+      "bytes": 713667,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-006-web.jpg",
+      "sha": "443f9543c06dcf0dbe41d6ca3966ce59871a3c86",
+      "bytes": 95269,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-024-web.jpg",
+      "sha": "56c9336c23deb039621e3bdf3891d14e71694379",
+      "bytes": 91722,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-025-web.jpg",
+      "sha": "58ad5952fd32eb095d15030796da1d17e304c974",
+      "bytes": 164901,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-033-web.jpg",
+      "sha": "48b8a276f272f6d167fd5dc0f46bad9773bfe7e4",
+      "bytes": 199104,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-034-web.jpg",
+      "sha": "b0b2947eef4b0991ad55f7b8e46f8322db1c648b",
+      "bytes": 197965,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-035-web.jpg",
+      "sha": "8644fe56281aa524580e41a5f8d132f7b20be93a",
+      "bytes": 202027,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-1979-gibely-address-original-page.jpg",
+      "sha": "e8372f62f40b0030162811fe9daf21b794c10121",
+      "bytes": 393586,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-1979-joseph-gibely-address.pdf",
+      "sha": "97d781b7d21a0188294533c624af9cfc5643dfbb",
+      "bytes": 6852386,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-1986-leo-gibely-newspaper-original.jpg",
+      "sha": "20cdd22fc701e06c44cb97d96bbe3c0d813e6103",
+      "bytes": 1084666,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-1.jpg",
+      "sha": "02b8fe5ef5042ba0a904ee9445cb573cba508bcb",
+      "bytes": 165776,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-1997-75th-anniversary-invitation.jpg",
+      "sha": "8b390bb3450c6599a86bf216f227ec2ccf5b27a5",
+      "bytes": 123393,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-1997-75th-anniversary-program-web.pdf",
+      "sha": "0cf8acede8c799b49ba29349b3305b5192d6b057",
+      "bytes": 1313468,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-1997-program-timeline-photos-original-blue.jpg",
+      "sha": "aa85cecce638042952d7f320ac8bdeff3da03ae4",
+      "bytes": 956762,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-2006-kitchen-dedication-invitation-original.jpg",
+      "sha": "c5bc14b4be6f833ac8feee6de6083548f935a1f8",
+      "bytes": 124239,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-2012-90th-anniversary-program-original.jpg",
+      "sha": "b88da156c4bf98309f9812dd89e2743fc386f94c",
+      "bytes": 112618,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-2019-jewish-journal-article-original.jpg",
+      "sha": "8ec292d3f8cb895c32786df878640c56a9e462da",
+      "bytes": 884413,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-2022-centennial-article.jpg",
+      "sha": "aea8be8da3de01021a206cbc0609f331e20ba6e3",
+      "bytes": 155004,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-2022-weekly-news-centennial-article.jpg",
+      "sha": "7a0e73231457aabcac74d9b34ec443176934d9e6",
+      "bytes": 870476,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-2024-elliot-hershoff-obituary-clipping.png",
+      "sha": "c103f4b5f53079616e739bc3b6e9806aa9134ed1",
+      "bytes": 507249,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-early-religious-leaders-original.jpg",
+      "sha": "a9a678d1b0406bc2be93a35a7cab553d619ed7cd",
+      "bytes": 920505,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-elliot-hershoff-obituary-original.jpg",
+      "sha": "a5e60af6f985f3ff60c4e8fb245d851546f97ff9",
+      "bytes": 141691,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-joseph-gibely-ii-1979-portrait.jpg",
+      "sha": "a0c2e0a35e64db1757755b9b610dacb4dee08827",
+      "bytes": 56595,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-october-1994-original-blue.jpg",
+      "sha": "359e4d69246a1c840128077b8e12f8375c95c831",
+      "bytes": 107002,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-september-1983-original-blue.jpg",
+      "sha": "82248095c1ddd783c4e1f4d9036d91f7e9890295",
+      "bytes": 144655,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/cti-vintage-synagogue-bat-mitzvah-clipping.png",
+      "sha": "b8c7d4799dd821f84502b9666389c7b298f038df",
+      "bytes": 2787902,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/david-leon-original.png",
+      "sha": "ec3cb4c81017e1715b4e92e30639fe46ec41da1b",
+      "bytes": 1195318,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/joseph-havian-original-uploaded.png",
+      "sha": "bfb41fe859ec07ef218f4783b9d25d0f06afa5b9",
+      "bytes": 138123,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/archive/originals/joseph-havian-original.png",
+      "sha": "d23a3ef590feeb7177e8b55308025d26c0603fe0",
+      "bytes": 1352141,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/morris-gibely-original.png",
+      "sha": "0e98175ecd6daf2d1981d818b873b092ec415c81",
+      "bytes": 219262,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/archive/originals/ralph-bencangey-original.png",
+      "sha": "c97731019ec81db4ac9285c578edf3f866c8c0e7",
+      "bytes": 1217062,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-001/CTI-BIO-001-ORG-1.jpg",
+      "sha": "c3db8e24bad1f9bdac76b6933ac8d7d2d33e6f17",
+      "bytes": 83867,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-001/CTI-BIO-001-THM.jpg",
+      "sha": "71940899d03e2e5bbf0bc7c6bcf30663bf69e262",
+      "bytes": 121055,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-002/CTI-BIO-002-ORG-1.png",
+      "sha": "edf1cc4d492ad37da1950982f4991a549184d656",
+      "bytes": 1687556,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-002/CTI-BIO-002-THM.jpg",
+      "sha": "745304d0a98361b12091959f608b14fa9b455165",
+      "bytes": 92083,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-003/CTI-BIO-003-ORG-1.png",
+      "sha": "9d4e1f8c786b1f2d751c1de1406cbfd3b07dfc58",
+      "bytes": 1936261,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-003/CTI-BIO-003-THM.jpg",
+      "sha": "3535b5fecc30350e7583538e041e17930bc41868",
+      "bytes": 116005,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-004/CTI-BIO-004-ORG-1.png",
+      "sha": "29151b5b11949056ef79c59c8f5e16904e1aee09",
+      "bytes": 1942960,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-004/CTI-BIO-004-THM.jpg",
+      "sha": "46d98d76fbaec4aa3191c9cc444ed74cb992fd4b",
+      "bytes": 101091,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-005/CTI-BIO-005-ORG-1.png",
+      "sha": "0ec64a48633447fb05c0ede6abd648606fd24bb8",
+      "bytes": 1958923,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-005/CTI-BIO-005-THM.jpg",
+      "sha": "8a333326e4448426057640a74a829822ff285472",
+      "bytes": 119057,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-006/CTI-BIO-006-ORG-1.png",
+      "sha": "3aeb7555f202c30d344d4ee61a3cfac3ac438cc9",
+      "bytes": 2141460,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-006/CTI-BIO-006-THM.jpg",
+      "sha": "04d3b96d7258abec3909ad07023befeab1425160",
+      "bytes": 114164,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-007/CTI-BIO-007-ORG-1.png",
+      "sha": "01562d6a53ba3f98604aad97237caa319cf1ff77",
+      "bytes": 2154012,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-007/CTI-BIO-007-THM.jpg",
+      "sha": "1d2e0c290788c509d1fbb2b284db241e4dbc2d70",
+      "bytes": 144940,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-008/CTI-BIO-008-ORG-1.png",
+      "sha": "59419e44774f66f3ef39df0db7052bb8001930b1",
+      "bytes": 2964591,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-008/CTI-BIO-008-THM.jpg",
+      "sha": "29185fe93a695c92ebc78c51bc8a1b9cf2338ee2",
+      "bytes": 112855,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-009/CTI-BIO-009-ORG-1.png",
+      "sha": "8ed7304611d47352c54635e7b0eac8d4441b3378",
+      "bytes": 2148362,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-009/CTI-BIO-009-THM.jpg",
+      "sha": "64c1695e6939b9b924dd3f562f2f4ea79c46bb06",
+      "bytes": 110999,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-010/CTI-BIO-010-ORG-1.png",
+      "sha": "d6d5910e63c812ad4c435abf0aaf6def02ec6295",
+      "bytes": 1908123,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-010/CTI-BIO-010-THM.jpg",
+      "sha": "733fee074f04e9872c5512b8b771892458de49a4",
+      "bytes": 118253,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-011/CTI-BIO-011-ORG-1.png",
+      "sha": "bc206d744a2777855cfd38810e184f3dfa3dec69",
+      "bytes": 1903622,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-011/CTI-BIO-011-THM.jpg",
+      "sha": "2e1424c79eecfb52f9c11361867d3872911b54f1",
+      "bytes": 107160,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-012/CTI-BIO-012-ORG-1.jpg",
+      "sha": "467d4d908b8b2ab05dc715b2e985696ba6c5e496",
+      "bytes": 47387,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-012/CTI-BIO-012-THM.jpg",
+      "sha": "21174c098c23b15117c39687648d25916a5bca87",
+      "bytes": 74991,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-013/CTI-BIO-013-ORG-1.jpg",
+      "sha": "3765157ce2282f884bf0be23fc8381ad9d76f902",
+      "bytes": 6151,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-013/CTI-BIO-013-THM.jpg",
+      "sha": "26ea571fc14ed3bbb1310818305b5461f8cad5c6",
+      "bytes": 41754,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-015/CTI-BIO-015-ORG-1.png",
+      "sha": "88bb3805223ec07562dba7c6ad0eb31893aa0d67",
+      "bytes": 656214,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-015/CTI-BIO-015-THM.jpg",
+      "sha": "d55aa23eb2e268d5d169a556b3c9bbe3e7f87d16",
+      "bytes": 76287,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-016/CTI-BIO-016-PORTRAIT-AI-1.png",
+      "sha": "9a3198a9139b51ccfd78c8b20920895a99903708",
+      "bytes": 1612998,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-016/CTI-BIO-016-THM.jpg",
+      "sha": "3364b14d54d570550a736209ab7bd9f8ccd2cafe",
+      "bytes": 130089,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-017/CTI-BIO-017-ORG-1.png",
+      "sha": "e148f8a15d439b05a8b4ce7058d034f087766e91",
+      "bytes": 1605463,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-017/CTI-BIO-017-THM.jpg",
+      "sha": "8e85ad5bb7d1cd49b4139cdea7520f6b63775ee5",
+      "bytes": 79016,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-018/CTI-BIO-018-ORG-1.png",
+      "sha": "cf00992b9ec6ede6b3fe8b09b23326c96aec0e61",
+      "bytes": 839447,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-018/CTI-BIO-018-THM.jpg",
+      "sha": "2c38f0a90841081eae723c9c03aca8741894c580",
+      "bytes": 104382,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-019/CTI-BIO-019-ORG-1.jpg",
+      "sha": "3f1bfd19142461d8816edecaf0ea9b78592a3696",
+      "bytes": 231937,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-019/CTI-BIO-019-THM.jpg",
+      "sha": "d1aa26d1d296eb4279682b1dfcae2258734213db",
+      "bytes": 97479,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-020/CTI-BIO-020-ORG-1.png",
+      "sha": "05632fef64aabd6a2a823baaea18be516a5dd85a",
+      "bytes": 802208,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-020/CTI-BIO-020-THM.jpg",
+      "sha": "0cea72638151d51c3d7a563deae699dd6b353ba7",
+      "bytes": 101940,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-026/CTI-BIO-026-ORG-1.png",
+      "sha": "586e4a787c2deb791ffd054e8bd8108330062c6c",
+      "bytes": 2186044,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-026/CTI-BIO-026-ORG-2.jpg",
+      "sha": "5881319e2f3ae1637ca5932702769e640bd9998b",
+      "bytes": 354317,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-026/CTI-BIO-026-THM.jpg",
+      "sha": "5118b6c94312ebeb5d51d8870d6e08d3abbe1bff",
+      "bytes": 105033,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-027/CTI-BIO-027-ORG-1.png",
+      "sha": "1cb9efd01471f0d360e34550336e5b2dfbb5cf1b",
+      "bytes": 2292791,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-027/CTI-BIO-027-THM.jpg",
+      "sha": "ac1fcc9565eba9f294c6e23794d4d076a9d4b47a",
+      "bytes": 107338,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-028/CTI-BIO-028-ORG-1.jpg",
+      "sha": "616c034eabc5a5bddea6667077195de49faef012",
+      "bytes": 459424,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-028/CTI-BIO-028-THM.jpg",
+      "sha": "bc8a574f0eba9c7fb438e66b1148a4b944f89c8f",
+      "bytes": 127710,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-029/CTI-BIO-029-THM.jpg",
+      "sha": "76ea161ff294bcdbe8d0ca5ffa4f3b85b1f0a780",
+      "bytes": 136049,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/biographies/download/CTI-biography-originals.zip",
+      "sha": "b097ea9df6db6a0283ddc4c9cf1f284256be5d69",
+      "bytes": 29402569,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/biographies/migration-report.json",
+      "sha": "8a5147e755056e14457b29f077adb60662fb3096",
+      "bytes": 5213,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/biographies/portrait-review-report.json",
+      "sha": "405d0e3ab7219192fc147df77380005179ff5be6",
+      "bytes": 2505,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/biographies/thumbnail-migration-report.json",
+      "sha": "cae85b7053e9ca905dfed4f2013d6254081fd9e1",
+      "bytes": 4782,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/calendar-downloads.js",
+      "sha": "fa1accb6bf2b97e2f99ab85d7e1e6f69b23b90b6",
+      "bytes": 2813,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/collections/CTI-001-THM-1.png",
+      "sha": "9615c326a9cfba5b35dabcb3813cee39a4bea9df",
+      "bytes": 886948,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-002-THM-1.png",
+      "sha": "5a9c534e3357b87646c8e5f76da2fc79c71c1669",
+      "bytes": 800831,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/collections/CTI-003-THM-1.png",
+      "sha": "636ff2e099bda9aec72efcea91fe448ea6b759a4",
+      "bytes": 721327,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/collections/CTI-004-THM-1.png",
+      "sha": "55f8f958a2ba12e2d69e130199f20cb83c030110",
+      "bytes": 881159,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-005-THM-1.png",
+      "sha": "f690e64c5de4b82b6911024908883656c31d42f9",
+      "bytes": 519393,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/collections/CTI-006-THM-1.png",
+      "sha": "8eab589bcb970f6897b029e0716a39790ab5a666",
+      "bytes": 218291,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/collections/CTI-007-THM-1.png",
+      "sha": "f3f799a33208f2ce4503f601b679f04f722c1df2",
+      "bytes": 546850,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-008-THM-1.png",
+      "sha": "850b28ea7381bdec933fb9e311e6d43b5cb53c9c",
+      "bytes": 346545,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-009-THM-1.png",
+      "sha": "6a0c60e92d8b94ac429882250aea313f38b86c42",
+      "bytes": 777044,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-010-THM-1.png",
+      "sha": "3509cce5aaec8541fd5d6d31eef3e735fa92924f",
+      "bytes": 745229,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-011-THM-1.png",
+      "sha": "b501458bd63e37e05687b103df0d295a976c8a4b",
+      "bytes": 285874,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-012-THM-1.png",
+      "sha": "ed83506c5442611dc300fa114698683f019c6d39",
+      "bytes": 677498,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-013-THM-1.png",
+      "sha": "db6c8e7390b393957cbe8a7034b39425c9dcd0df",
+      "bytes": 893369,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-014-THM-1.png",
+      "sha": "f3365168cca167e6d6da398601386fd6712510f9",
+      "bytes": 656035,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-015-THM-1.png",
+      "sha": "636ff2e099bda9aec72efcea91fe448ea6b759a4",
+      "bytes": 721327,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-016-THM-1.png",
+      "sha": "d96e124285fcd3d58f494bb18ee76dffaf194435",
+      "bytes": 538496,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-017-THM-1.png",
+      "sha": "5a9c534e3357b87646c8e5f76da2fc79c71c1669",
+      "bytes": 800831,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-018-THM-1.png",
+      "sha": "1f427cbb70896533833fa0776655cd3eefa1094a",
+      "bytes": 615917,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/collections/CTI-019-THM-1.png",
+      "sha": "9ebd26e4d8f62a90827477bcc4a4dc3f6f78cf14",
+      "bytes": 749963,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/collections/CTI-020-IMG-1.png",
+      "sha": "4fd5c25b48f4f525fa75dc911a295bd718971958",
+      "bytes": 2247981,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/collections/CTI-020-THM-1.png",
+      "sha": "8eab589bcb970f6897b029e0716a39790ab5a666",
+      "bytes": 218291,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/collections/CTI-021-THM-1.png",
+      "sha": "240de6d08bcb0867492d07ced0f0277d9a6c14fc",
+      "bytes": 425611,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-022-THM-1.png",
+      "sha": "ec1b6c50764cb41528cfb59a6d8dbbf5d418238f",
+      "bytes": 524450,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-023-THM-1.png",
+      "sha": "e1a1b5d120b5ec53766984db01040fdcdaf83ae7",
+      "bytes": 411399,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-024-THM-1.png",
+      "sha": "8ad059827a6f2a9a638bdb803e0fd927af6bbc8e",
+      "bytes": 209896,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-025-THM-1.png",
+      "sha": "2c326e02d8aa677dd24a24e7901466587842c886",
+      "bytes": 553225,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-026-THM-1.png",
+      "sha": "9f5a9876748450488c79de81d4e8796d99639c3d",
+      "bytes": 697535,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/collections/CTI-027-THM-1.png",
+      "sha": "10dd9692f0ec49454a5ad86670a818d336b3e03b",
+      "bytes": 686593,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/dvar-reader.js",
+      "sha": "6d5842620984d782a03d32a4f46990d8ae78ad78",
+      "bytes": 1820,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/CTI-001/CTI-001-ENH-1.png",
+      "sha": "9f95ef17a4a40cfcc81371f9e72c9901830b1b2e",
+      "bytes": 1401080,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-001/CTI-001-ORG-1.jpg",
+      "sha": "98d315c298ada670e4ee200f5d028823c7d37f1c",
+      "bytes": 986944,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-001/CTI-001-SEP-1.png",
+      "sha": "017dad74aa4bd52ce4af3e4a044e6a6f2f4fcd47",
+      "bytes": 3530205,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-001/CTI-001-THM-1.png",
+      "sha": "49ea8de73074d7b267fb4334a9cc6ff8e475319d",
+      "bytes": 1669837,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-002/CTI-002-ENH-1.png",
+      "sha": "be0419a878e3cc8c7a17af950ee30620a49582dc",
+      "bytes": 739417,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-002/CTI-002-ORG-1.png",
+      "sha": "32f4c300fa32e8b94c9f8a45f4015c8e48a1e927",
+      "bytes": 864341,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-002/CTI-002-THM-1.png",
+      "sha": "a1e47db60b6f3953a72a1b3b767c2efa02fe93fb",
+      "bytes": 746353,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-003/CTI-003-ENH-1.png",
+      "sha": "bb633e89fa286c841e9cbba3771523b16328acac",
+      "bytes": 670466,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-003/CTI-003-ORG-1.png",
+      "sha": "e4a8d09168a9090cec6ab63c7e4769ae028c0b4b",
+      "bytes": 666360,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-003/CTI-003-THM-1.png",
+      "sha": "81b92de73acb46cf32b4d4191157e08f7b83cc2c",
+      "bytes": 675175,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-004/CTI-004-ENH-1.png",
+      "sha": "e4d8439262235e579c0033a4e053c88957d4c174",
+      "bytes": 2710179,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-004/CTI-004-ORG-1.jpg",
+      "sha": "d105fa16388d9f5d6318fb8a2ac2e5647e7b0019",
+      "bytes": 1069972,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-004/CTI-004-SEP-1.png",
+      "sha": "209fa186a4a06e07687596d07c2d250c2b3a9580",
+      "bytes": 3536943,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-004/CTI-004-THM-1.png",
+      "sha": "7d58fc8012c634214dc0b1dd3e8ed9efa2fcbd09",
+      "bytes": 1668245,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-005/CTI-005-ENH-1.png",
+      "sha": "85a938bae4ba423268b7ccfb7fd2a5e58b58bbfb",
+      "bytes": 3735262,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-005/CTI-005-ORG-1.png",
+      "sha": "8eab589bcb970f6897b029e0716a39790ab5a666",
+      "bytes": 218291,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-005/CTI-005-ORG-2.jpg",
+      "sha": "c29bdc951b54907d9ddbfb928618c4a74d5a9ca5",
+      "bytes": 2010807,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-005/CTI-005-THM-1.png",
+      "sha": "ee6726952c620a86f7a3ba073825e024de639e9f",
+      "bytes": 800993,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-006/CTI-006-ORG-1.jpg",
+      "sha": "1c07ecfe52b2dc42b605739c8375581a586f99ca",
+      "bytes": 823238,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-DOC-1.jpg",
+      "sha": "bd60f2392bd948024a31aacac6c646cd78389e24",
+      "bytes": 581338,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-ENH-1.png",
+      "sha": "34c532a81b362143ae51bf82bc6dbad957ab8362",
+      "bytes": 2362635,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-ENH-2.png",
+      "sha": "df833a8b40b125069b9fb096e85028fb9b5f6e77",
+      "bytes": 2255586,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-ORG-1.png",
+      "sha": "c856260c01be3a0e20b3c4da9bcc1834c9eaabe2",
+      "bytes": 903016,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-ORG-2.jpg",
+      "sha": "507b97d96da83f593daad7e65974d449ccbd8d0d",
+      "bytes": 205102,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-THM-1.png",
+      "sha": "65a6be70d4d09336bd050c6517c706e06d7d0eea",
+      "bytes": 733142,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-THM-OLD-1.png",
+      "sha": "f3f799a33208f2ce4503f601b679f04f722c1df2",
+      "bytes": 546850,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/CTI-009/CTI-009-COL-1.png",
+      "sha": "d0c9791d307ba33303859ce75cc41e394a27558f",
+      "bytes": 2616279,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-009/CTI-009-ORG-1.jpg",
+      "sha": "3e4d8c8a2af13ae600a725ace65355ca70ae45e0",
+      "bytes": 1149866,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-009/CTI-009-SEP-1.png",
+      "sha": "081546612ea9b7ea94fd82fa127a615a151b9186",
+      "bytes": 3509971,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-009/CTI-009-THM-1.png",
+      "sha": "6cacdbdd23677e3379bf498166683a510fe00aa5",
+      "bytes": 1523164,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-010/CTI-010-THM-1.png",
+      "sha": "783d45c66f1bc310d0b7e19d1a68025317152439",
+      "bytes": 2683134,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-011/CTI-011-ENH-1.png",
+      "sha": "1d251d41f9c4bde505f87094ce5a0a2426fd56f0",
+      "bytes": 2839326,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-011/CTI-011-ORG-1.png",
+      "sha": "669c78ebc27352107c03f9700bb36877d9724136",
+      "bytes": 3428414,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-011/CTI-011-THM-1.png",
+      "sha": "96e84bd3382ef0fbe0388c66859033520f500ec8",
+      "bytes": 685556,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-012/CTI-012-ENH-1.png",
+      "sha": "5159a99188b5d2b033debe0d4d543c0b5e68e459",
+      "bytes": 2823126,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-012/CTI-012-ORG-1.jpg",
+      "sha": "c3ffb9d322afa7ad47b4f9073ccaddb4ccb3a82c",
+      "bytes": 817778,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-012/CTI-012-THM-1.jpg",
+      "sha": "0b47faffa716f6efb3da9884f752f6ee02ab885b",
+      "bytes": 103240,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-013/CTI-013-COL-1.png",
+      "sha": "88e9b979da153150b93c1cea6702cf25934e7989",
+      "bytes": 2856101,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-013/CTI-013-ENH-1.png",
+      "sha": "49bb249cb481edf3496c3b020e0e9b1e61e30be9",
+      "bytes": 3165908,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-013/CTI-013-ORG-1.jpg",
+      "sha": "12b6589f60974eafe7b02cdb9075bb662b7bd0ed",
+      "bytes": 952451,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-013/CTI-013-THM-1.png",
+      "sha": "db6c8e7390b393957cbe8a7034b39425c9dcd0df",
+      "bytes": 893369,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-014/75th Anniversary Invitation.png",
+      "sha": "1c57a1ecf949195e208f5ab9a10152f53acd68fd",
+      "bytes": 2198185,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/CTI-014/CTI-014-IMG-1.png",
+      "sha": "045bb24acabcc520c2a4b8338117bdfadb2dd22e",
+      "bytes": 2700451,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-014/CTI-014-ORG-1.jpg",
+      "sha": "82a465d05c1652ddf4c69d056f7ff5a7c13da658",
+      "bytes": 600210,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-014/CTI-014-THM-1.png",
+      "sha": "10a4f6a1f1a86af130ee32a1353dee0b9bdd7979",
+      "bytes": 761272,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-015/CTI-015-COL-1.png",
+      "sha": "c06f450d43d4b325b4311a952640afb2e04a262b",
+      "bytes": 2397023,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-015/CTI-015-ORG-1.jpg",
+      "sha": "d4407a8cfa25d92c67b9f00e25c3dd8a700a9455",
+      "bytes": 2387618,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-015/CTI-015-SEP-1.png",
+      "sha": "2202013bdfe039b15a5771548edb2b79c593d291",
+      "bytes": 3213799,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-015/CTI-015-THM-1.png",
+      "sha": "4fc20b6818822f9beeba314b6c64fc57ec4c2ede",
+      "bytes": 2449677,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-016/CTI-016-IMG-1.jpg",
+      "sha": "16c9ba57d78f0c715ee7e4f062fdee0346f4945c",
+      "bytes": 318658,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-016/CTI-016-THM-1.png",
+      "sha": "ef2b1b9388d4ca99eb27960f0ae5f80cb34a122f",
+      "bytes": 554077,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-017/CTI-017-COL-1.png",
+      "sha": "ffb475d2b6d5a8d6f16fb8c8d3ed503b74b439bc",
+      "bytes": 2507182,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-017/CTI-017-ENH-1.png",
+      "sha": "3610cef5a6842634a1b1fff3d2f34152849c4d14",
+      "bytes": 3515846,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-017/CTI-017-ORG-1.jpg",
+      "sha": "f11650437c232ca31eddc8c4f5388def6eaaade7",
+      "bytes": 2427004,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-017/CTI-017-THM-1.png",
+      "sha": "09b92e2d1b43f6c967c48217bcd865865df44fa2",
+      "bytes": 1490038,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-018/CTI-018-ENH-1.png",
+      "sha": "263a14c3d9f9447d5a587d30c4dd8139c9d9d8c8",
+      "bytes": 3039104,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/CTI-018/CTI-018-ORG-1.png",
+      "sha": "02b6942cb4aaf9b9b5c739e57161bb013ae1f569",
+      "bytes": 6422789,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/CTI-018/CTI-018-THM-1.png",
+      "sha": "dd9969288baca1a54d7d31b60ce055de72fb0de6",
+      "bytes": 808664,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-018/CTI-018-THM-2.png",
+      "sha": "a1e47db60b6f3953a72a1b3b767c2efa02fe93fb",
+      "bytes": 746353,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-020/CTI-020-ENH-1.png",
+      "sha": "bb83f3b9519000b6058b3e296a6c17b524910ed8",
+      "bytes": 3008407,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/CTI-020/CTI-020-ORG-1.jpg",
+      "sha": "d6e1c12ccba577885fd1a90dbbd6657ad0c66702",
+      "bytes": 5023286,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-020/CTI-020-THM-1.png",
+      "sha": "4fd5c25b48f4f525fa75dc911a295bd718971958",
+      "bytes": 2247981,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/CTI-020/CTI-020-THM-2.svg",
+      "sha": "2dca90f021310870551087d8aac3a52f780477de",
+      "bytes": 580,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/CTI-021/CTI-021-DOC-1.png",
+      "sha": "e7cc0a9aba5d697db70d21ce9123e80315dafab7",
+      "bytes": 98042,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-021/CTI-021-ORG-1.jpg",
+      "sha": "120e099dbbd2947f041bc53725c7684c5b07f9cb",
+      "bytes": 3278550,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-021/CTI-021-SEP-1.png",
+      "sha": "badd5b5731c4bc4dada888719f201e8c2c386322",
+      "bytes": 2546063,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-021/CTI-021-THM-1.png",
+      "sha": "5f7f07faa931f00f9e8512d138bf6a97d06a49b8",
+      "bytes": 772344,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-022/CTI-022-ENH-1.png",
+      "sha": "d2016474ee9165a656903619bdc54e574e3df021",
+      "bytes": 2287491,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-022/CTI-022-ORG-1.jpg",
+      "sha": "9a4e7f76a2c875b47af1c5b621ba5ce2e47c6135",
+      "bytes": 1002911,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-022/CTI-022-THM-1.png",
+      "sha": "1c57a1ecf949195e208f5ab9a10152f53acd68fd",
+      "bytes": 2198185,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-023/CTI-023-ENH-1.png",
+      "sha": "8445a59a89fd36d1c7d47c3e1925ca73a51f49c5",
+      "bytes": 1436296,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-023/CTI-023-ORG-1.png",
+      "sha": "b9d16bb16a5a0f5801f59cad6f963a65a24f668c",
+      "bytes": 932054,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-023/CTI-023-THM-1.png",
+      "sha": "834ebfcbabfa4d874def38bd88611a2b64831a60",
+      "bytes": 2961498,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-024/CTI-024-ENH-1.png",
+      "sha": "4b1c95dbd83376a8efb2864dfd361c7dd748ee20",
+      "bytes": 2816402,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-024/CTI-024-ORG-1.jpg",
+      "sha": "f5cd967953e49096ceed55fd1474cdc60c87d89b",
+      "bytes": 796221,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-024/CTI-024-THM-1.png",
+      "sha": "0993645f1b99eedd5de83d1473aff2eb5ea97c31",
+      "bytes": 748237,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-025/CTI-025-ENH-1.png",
+      "sha": "b82ecf3eec596bd3a4791052f84f39c25a3b6436",
+      "bytes": 3056095,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-025/CTI-025-ORG-1.png",
+      "sha": "ec2bbea28af0f5648323ef679baca1a49ec5c29f",
+      "bytes": 733420,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-025/CTI-025-THM-1.png",
+      "sha": "796312e06473c7d4c0c1355fbc797453757f0479",
+      "bytes": 2397959,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-026/CTI-026-ENH-1.png",
+      "sha": "df22b768493dd06f979f1b3fbaac3fe0bd299d6b",
+      "bytes": 773127,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-026/CTI-026-ORG-1.png",
+      "sha": "32113442e5049af8c065fe55db210cc099c1c0e3",
+      "bytes": 4200302,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-026/CTI-026-THM-1.png",
+      "sha": "ee4df1f407a2970c9ce543393ea4e0bacb7488ac",
+      "bytes": 708463,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-027/CTI-027-ENH-1.png",
+      "sha": "58c1a934b2329da6a5f1d3d50b093fb732660a7b",
+      "bytes": 2568348,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-027/CTI-027-ORG-1.png",
+      "sha": "6697fafd7c219a6c3483623a6ac597cf7f334233",
+      "bytes": 4454484,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-027/CTI-027-ORG-2.png",
+      "sha": "88b1984bad928d7d39983be0d926da97e85c8ae2",
+      "bytes": 6144106,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-027/CTI-027-THM-1.png",
+      "sha": "308231f74c1fafb221668a0c284ee61a945d0522",
+      "bytes": 819463,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ENH-1.png",
+      "sha": "008242950a7f10b00012db59517ab8534f3302de",
+      "bytes": 4117903,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-1.jpg",
+      "sha": "b38baf7ebb7f01b9d1e2b0f728a068c2f4499b9d",
+      "bytes": 773676,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-2.jpg",
+      "sha": "5aececad99749a66e16025335adf4202b9512bb9",
+      "bytes": 1869230,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-3.jpg",
+      "sha": "e73f744c16730e502f59718b0107b73d923439fe",
+      "bytes": 489501,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-4.jpg",
+      "sha": "05596c0c7e59b9cb68aefcb791d10f89ab57a81e",
+      "bytes": 702125,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-5.jpg",
+      "sha": "75934e6a5ab12bbbb3f29830912851dadc7f1865",
+      "bytes": 315056,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-THUMB-1.png",
+      "sha": "c00dacd18a08e39d40b41bba63d604c6c55d8aba",
+      "bytes": 700227,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-038/CTI-038-COL-1.png",
+      "sha": "de6d1a37b1e1ee5159297b16b14183551745fd33",
+      "bytes": 2386728,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-038/CTI-038-ORG-1.jpg",
+      "sha": "404f3985414dc169845fcad04bdc8d92414d1ec8",
+      "bytes": 859611,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-038/CTI-038-SEP-1.png",
+      "sha": "0f0d0ee05199c648236008bb97dad68a993a8b5a",
+      "bytes": 2998939,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-038/CTI-038-THM-1.png",
+      "sha": "0ae682910aff8a8ee57ae5b5d52a8ac22aeb0c90",
+      "bytes": 1422084,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-039/CTI-039-ENH-1.png",
+      "sha": "5413b32794fba14422cbeae7dc05f8d45b82f2bd",
+      "bytes": 1835990,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-039/CTI-039-ORG-1.jpg",
+      "sha": "964baf5f1474ab7c9c13aa6b716909751cc3c38a",
+      "bytes": 425379,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/heritage/CTI-041/README.md",
+      "sha": "fa1b46647beceaf29b2853a157e294c51a9c3d76",
+      "bytes": 93,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/README.md",
+      "sha": "5f136eeb57560ba4e5a16e5308453bfbc328571a",
+      "bytes": 906,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/building/README.md",
+      "sha": "4ece38b0b3401ccdd1f04ecafaac3f0bdf2ad8dc",
+      "bytes": 249,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/jhc-archive/README.md",
+      "sha": "7f09f44574fc950283fb4fed9af2f27a3a0243e7",
+      "bytes": 269,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/heritage/unidentified/README.md",
+      "sha": "49c134d0a337e67eb8799ad6ce1a5388ebc3acfc",
+      "bytes": 270,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/history-acknowledgment.js",
+      "sha": "a01b00a582b7ad5f67baa7cc41e7fc05c5a1d0ea",
+      "bytes": 1057,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/home-meldados.js",
+      "sha": "21569c11a0266ce487662333d8d56d471c8e2070",
+      "bytes": 3845,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-1972-anniversary-celebration-photos-1.jpg",
+      "sha": "f96c8838164e9501f53bc350c75ec101b0f7ca98",
+      "bytes": 159915,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-1972-anniversary-celebration-photos-2.jpg",
+      "sha": "0a97836480da48f6de1106382053f35549a5854b",
+      "bytes": 169413,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-1972-golden-anniversary-ticket-retouched.png",
+      "sha": "045bb24acabcc520c2a4b8338117bdfadb2dd22e",
+      "bytes": 2700451,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2012-90th-anniversary-officers.jpg",
+      "sha": "3b4368824b5843beccbe143d1a5c2484526d8e30",
+      "bytes": 118767,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2012-90th-anniversary-program-cropped.jpg",
+      "sha": "466df4287af15e3d4efacbfef921325c306ad72a",
+      "bytes": 126996,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2012-shuls-mark-historic-milestones.jpg",
+      "sha": "3a37192e0cb49b622f2c3def8a6dfe8d6a8d2394",
+      "bytes": 165499,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2022-building-ai-retouched.jpg",
+      "sha": "508e27c8713c4c279f04bc226fa7e856c2436047",
+      "bytes": 575902,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2022-centennial-officers-honorees.jpg",
+      "sha": "e3384441b9d4fcec3ab5be718c491d01e83146e4",
+      "bytes": 875346,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-01.jpg",
+      "sha": "d888611a48b5d517e4a291d691a2166a623734d2",
+      "bytes": 103609,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-02.jpg",
+      "sha": "5798828987766c011466716f01f7934ca9a5b807",
+      "bytes": 94370,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-03.jpg",
+      "sha": "d59814ccf4d5a0b03dc74a657cf9569a62d4f53f",
+      "bytes": 153968,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-04.jpg",
+      "sha": "dbd30b525bd47963093b43b671053f9bd07fb2ed",
+      "bytes": 113420,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-05.jpg",
+      "sha": "3511b653ce081e4e216936026bfbc870da388d0e",
+      "bytes": 123124,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-06.jpg",
+      "sha": "e251c4ed34755c0e09556a46628605643d5e0e81",
+      "bytes": 109171,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-07.jpg",
+      "sha": "d9186febbeffac187d90cbce58c582b2410f2ef0",
+      "bytes": 91018,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-08.jpg",
+      "sha": "44a0401adcfdf243cc114adc8f9b5b6dd0a797ce",
+      "bytes": 117727,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-09.jpg",
+      "sha": "5c28e021f63899b2d67a4ad09e3f4aff728942cb",
+      "bytes": 135385,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-10.jpg",
+      "sha": "a2d960b723e6ab5f4c665ae609d37063aaa17da6",
+      "bytes": 124850,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-11.jpg",
+      "sha": "1f703f170d89f0382a7c113fce880a35fe0d50ac",
+      "bytes": 111065,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-12.jpg",
+      "sha": "ecf1484c48af70ac327f350bde3aff364a07f806",
+      "bytes": 124096,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/archive/CTI-026-2019-jewish-journal-photo.png",
+      "sha": "9f5a9876748450488c79de81d4e8796d99639c3d",
+      "bytes": 697535,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/archives/cti-1986-leo-gibely-newspaper-restored.png",
+      "sha": "a641339bad238ddfbe7ef8332e66f8133264effa",
+      "bytes": 2040510,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/archives/cti-ladies-auxiliary-officers-restored-bw.png",
+      "sha": "49bb249cb481edf3496c3b020e0e9b1e61e30be9",
+      "bytes": 3165908,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/branding/CTI-logo-web.png",
+      "sha": "9ab2bb5805281073d7fa93fe18eb6b8d3bd921a0",
+      "bytes": 8096,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/founders/cti-founders-charter-members-plaque.jpg",
+      "sha": "2511717feb08d2b4b3c95313e8999195e3fa4953",
+      "bytes": 115001,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/founders/cti-founders-plaque-ready-for-github.png",
+      "sha": "6370902d5bc50b83c999494a7379cd9a1e15a1ca",
+      "bytes": 1315794,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/founders/cti-joseph-pernitchi-founder-7-portrait.jpg",
+      "sha": "3f1bfd19142461d8816edecaf0ea9b78592a3696",
+      "bytes": 231937,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/images/gallery/Congregation Renovation in Peabody.png",
+      "sha": "635411fc9f0741034dfe3ca7191c1ce2fedc105d",
+      "bytes": 2999919,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/a_clean_minimalist_scanned_photocopied_invitatio.png",
+      "sha": "d2016474ee9165a656903619bdc54e574e3df021",
+      "bytes": 2287491,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/cti-1976-joseph-gibely-photo-enhanced.png",
+      "sha": "eb4c66de6a683596c37543060f45e06866afaf43",
+      "bytes": 2506036,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/cti-1976-service-honorees-restored.png",
+      "sha": "8ccfca12d475892319b1a6be3d2568a43fc0be23",
+      "bytes": 2864413,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/cti-1995-jewish-advocate-headline.jpg",
+      "sha": "f80f2cece3c25fd3b5c1661868aca7227438a3dd",
+      "bytes": 31682,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/cti-2012-shofar-gift-group-portrait.png",
+      "sha": "6c20d0a4c7bc0feeb16fa7c67e126728ff1dd555",
+      "bytes": 2043792,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/cti-2018-hershoff-letter-jewish-journal.jpg",
+      "sha": "4c041939828e3cec7ea9a401363b1d994369f894",
+      "bytes": 219272,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/cti-2024-ladies-auxiliary-temple-emanu-el-brunch.jpg",
+      "sha": "a26b284609f18a4a7b47461cbc18abf062e903cc",
+      "bytes": 113387,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/cti-building-8-pierpont-street.png",
+      "sha": "90c3dcf5af1e100c60e2e1e65c517f97542c3e8c",
+      "bytes": 780576,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/cti-october-1994-ai-enhanced-colorized.jpg",
+      "sha": "ca75883c4f496af30afd474a6566f70d6556f7b3",
+      "bytes": 192593,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/gallery/cti-september-1983-ai-enhanced-colorized.jpg",
+      "sha": "19ca8834a272093bc9879ea47f80231b25544e82",
+      "bytes": 210961,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/Synagogue Shofar Ceremony Group Portrait.png",
+      "sha": "8a246793f4d4126ee1f8c19fe80e11b8ad7d6aaa",
+      "bytes": 2292912,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/Warm Portrait of a Smiling Elderly Gentleman.png",
+      "sha": "1cb9efd01471f0d360e34550336e5b2dfbb5cf1b",
+      "bytes": 2292791,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/Warm Vintage Portrait of an Older Gentleman.png",
+      "sha": "586e4a787c2deb791ffd054e8bd8108330062c6c",
+      "bytes": 2186044,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/betty-polonsky-profile.png",
+      "sha": "9d4e1f8c786b1f2d751c1de1406cbfd3b07dfc58",
+      "bytes": 1936261,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/board-portrait-background-jerry-reference.png",
+      "sha": "acd4f52c98acfda32299cbbd2d03ec62a3fff5fa",
+      "bytes": 1516661,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/cti-a-crisp-warmly-lit-professional-portrait-photo-i.png",
+      "sha": "3aeb7555f202c30d344d4ee61a3cfac3ac438cc9",
+      "bytes": 2141460,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/cti-fran-profile-portrait.png",
+      "sha": "8a38e5990dd1d3c8c00a30bdb048355ad7c46d24",
+      "bytes": 2115720,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/david-leon-gallery.png",
+      "sha": "cf00992b9ec6ede6b3fe8b09b23326c96aec0e61",
+      "bytes": 839447,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/david-podradchik-profile.png",
+      "sha": "d6d5910e63c812ad4c435abf0aaf6def02ec6295",
+      "bytes": 1908123,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/doris-hershoff-profile.png",
+      "sha": "59419e44774f66f3ef39df0db7052bb8001930b1",
+      "bytes": 2964591,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/harvey-elefson-profile.png",
+      "sha": "29151b5b11949056ef79c59c8f5e16904e1aee09",
+      "bytes": 1942960,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/jay-polonsky-profile.png",
+      "sha": "bc206d744a2777855cfd38810e184f3dfa3dec69",
+      "bytes": 1903622,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/jerry-pressman-profile.png",
+      "sha": "edf1cc4d492ad37da1950982f4991a549184d656",
+      "bytes": 1687556,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/joanne-pressman-profile.png",
+      "sha": "0ec64a48633447fb05c0ede6abd648606fd24bb8",
+      "bytes": 1958923,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/joseph-havian-gallery-uploaded.png",
+      "sha": "e148f8a15d439b05a8b4ce7058d034f087766e91",
+      "bytes": 1605463,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/images/leadership/joseph-havian-gallery.png",
+      "sha": "da6689e799629a879ae31bc8849e62d7fe823e8c",
+      "bytes": 715304,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/marvin-board-profile.png",
+      "sha": "8ed7304611d47352c54635e7b0eac8d4441b3378",
+      "bytes": 2148362,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/millie-becker-profile.png",
+      "sha": "01562d6a53ba3f98604aad97237caa319cf1ff77",
+      "bytes": 2154012,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/morris-gibely-gallery.png",
+      "sha": "88bb3805223ec07562dba7c6ad0eb31893aa0d67",
+      "bytes": 656214,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/rabbi-blue-family-web.jpg",
+      "sha": "cc340a19f298ccf4e9e9c82bf714dd28b3b76b9e",
+      "bytes": 15588,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/rabbi-blue-profile.jpg",
+      "sha": "c3db8e24bad1f9bdac76b6933ac8d7d2d33e6f17",
+      "bytes": 83867,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/leadership/ralph-bencangey-gallery.png",
+      "sha": "05632fef64aabd6a2a823baaea18be516a5dd85a",
+      "bytes": 802208,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados-board-wood-approved.png",
+      "sha": "7f4856affd29999d41a5def41c62fc5e09ad623b",
+      "bytes": 1981478,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados-board-wood-transparent.png",
+      "sha": "a31f095563ec2e978ad3aad1932243863a760bd6",
+      "bytes": 1912449,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados-board-wood.png",
+      "sha": "5ec26f429fdc88cb00a3aa865d0a1abfeccb4d01",
+      "bytes": 1594594,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados/fixed2.png",
+      "sha": "d2c15b7a1bf72d1cc818165f601ab940166d3c39",
+      "bytes": 1922144,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/images/meldados/newsletter-david-leon-tishrei.jpg",
+      "sha": "c65abae8fad7f0bd65ec3f655e0a59e9e02f00c8",
+      "bytes": 74666,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados/newsletter-elliot-hershoff-tishrei.jpg",
+      "sha": "f035b5ba0060acdf2b29e61ff9677c1b9ed5ea10",
+      "bytes": 100241,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados/newsletter-joseph-gibely-ii-cheshvan.jpg",
+      "sha": "56f8ad4f665357aff526573fb9e2c79c9088bed9",
+      "bytes": 84386,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/images/meldados/portraits/.gitkeep",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "bytes": 0,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/images/meldados/portraits/cti-joseph-pernitchi-meldado-portrait.jpg",
+      "sha": "a3d182a636086902332bcc53e848eccc68023a48",
+      "bytes": 191768,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados/portraits/newsletter-harvey-goldberg-tishrei-placeholder.svg",
+      "sha": "3b166ddd96369011db50cafd574bc94cb51a9f5e",
+      "bytes": 607,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/images/meldados/portraits/newsletter-nathaniel-blue-av.jpg",
+      "sha": "6f9b63f9221fea7aceda3dad00de09584dfc468b",
+      "bytes": 64914,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados/portraits/newsletter-shelley-schorr-tishrei.jpg",
+      "sha": "0788e9391e5b5c71e6963d154aed5cfe8e1cf4ce",
+      "bytes": 90319,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados/portraits/robert-y-gibeley.jpg",
+      "sha": "2ea510094efdf0294b795c7a2c34dfe320fd0ec3",
+      "bytes": 49665,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados/portraits/yahrzeit-idapolonsky-tammuz-29-placeholder.svg",
+      "sha": "4fe088d83fbff3695d7894ecfd3be34c4895c121",
+      "bytes": 607,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/images/meldados/yahrzeit-josephhavian-shevat-2.jpg",
+      "sha": "aa7c166b7a8e3de140c09ded84cd70cd88cd2342",
+      "bytes": 59543,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/meldados/yahrzeit-morrisgibely-nissan-14.jpg",
+      "sha": "1c67daac3c7304cc4911422dedd87e6cc45a9f8e",
+      "bytes": 56618,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/images/original-photo-unavailable.svg",
+      "sha": "4a196097f11f46d2c8d97eabaf879b2888c67735",
+      "bytes": 755,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/images/presidents/cti-presidents-plaque-ready-for-github.png",
+      "sha": "05e1db2d1a5b95b256efbc7c60328e11fece5a4d",
+      "bytes": 1326679,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/leader-reader.js",
+      "sha": "f65b1cf3ac08723059dc2548bc2f4788eefe6e26",
+      "bytes": 4120,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/leaders-database.js",
+      "sha": "196d8ed2e007422bb31b2b76e1cd5d84132277f8",
+      "bytes": 3781,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/leadership-cards.js",
+      "sha": "e9c22a6650a068ec90dc257254f353dfa5f72de1",
+      "bytes": 934,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/meldados.css",
+      "sha": "1b47fe144b9cdafad4c3d1443ffefd286f7f6510",
+      "bytes": 31060,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/meldados.js",
+      "sha": "762a2905d4544e046672e6c7b55764bb52843f95",
+      "bytes": 15042,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/new/.gitkeep",
+      "sha": "0a59590882487711872fef6b21764c4029031114",
+      "bytes": 88,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/newsletter-extract.js",
+      "sha": "a47ff5697c0b3717a3f58d00c1b04032c2a24bda",
+      "bytes": 2049,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue1.pdf",
+      "sha": "70eba58771670e5688501250541ee909c7625765",
+      "bytes": 183642,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue2.pdf",
+      "sha": "347a6e70e1fd13bd57d707284a5605cac4bf8e8e",
+      "bytes": 183070,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue3.pdf",
+      "sha": "52ac8fd14a05359d207bfe9623b5dacfba23ef32",
+      "bytes": 182048,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue4.pdf",
+      "sha": "a5b3a960bc52af141c73fe919cb2a19f246d5cd1",
+      "bytes": 190942,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue5.pdf",
+      "sha": "e841a1454254eb338b91be7034bb767bd3ef928c",
+      "bytes": 200366,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue6.pdf",
+      "sha": "8e21a947d4f92c40c4dfe1322f289df55daa838d",
+      "bytes": 190417,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue1.pdf",
+      "sha": "b0c20e9c93394af5be4c5a329033f99a4c890201",
+      "bytes": 175777,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue2.pdf",
+      "sha": "a0eea27caf78878717f1735a2203e7d8d22c0c4d",
+      "bytes": 174142,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue3.pdf",
+      "sha": "c3f7e2fee74085c9644bf6ae24cb9fdf846bab6a",
+      "bytes": 173760,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue4.pdf",
+      "sha": "edf2436efa2025bc7b81b2ec9f0e4f32f551d0d5",
+      "bytes": 192297,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue5.pdf",
+      "sha": "5a445242e59c27e07f6f684cbd9a09359fa99849",
+      "bytes": 201984,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue6.pdf",
+      "sha": "0504065666ce972c64ddc3ea06d150058a41ceec",
+      "bytes": 703366,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue1.pdf",
+      "sha": "c1f2a8662de8f70c442ed51eda12beea74d705fe",
+      "bytes": 701993,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue2.pdf",
+      "sha": "e8241b7c42d414823e83296047db322aa693ab67",
+      "bytes": 545579,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue3.pdf",
+      "sha": "5af9f202dfc75523d8e00984bce92842017ef850",
+      "bytes": 626293,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue4.pdf",
+      "sha": "ac020f1d7eee02a0e43eccbcb3bdb7fc4a0c6ed4",
+      "bytes": 720876,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue5.pdf",
+      "sha": "0a93421f921be9e505c9af2dabd3a749cc0eae78",
+      "bytes": 662283,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue6.pdf",
+      "sha": "9681f81dcf5ace5b110b035252dc9bfe0274e3e9",
+      "bytes": 711178,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue1.pdf",
+      "sha": "a3c4358a3124ce0e43570311b8b78e24bc831edf",
+      "bytes": 677461,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue2.pdf",
+      "sha": "3f219150045bbdd67dd12aed63ed64b21b6d9242",
+      "bytes": 688221,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue3.pdf",
+      "sha": "c098befd1b159f1360b0bf6403f0f1a4b2cbfc46",
+      "bytes": 567096,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue4.pdf",
+      "sha": "9c66b4d4389d8501d715a3806ca1b47bdc3a8ade",
+      "bytes": 651132,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue5.pdf",
+      "sha": "326fdeea9f1a4c029e64e0bab8374f46ed6036a1",
+      "bytes": 761444,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue6.pdf",
+      "sha": "705570bb756bd0d1899aec8fda2bc82eb0d4b48d",
+      "bytes": 560214,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue1.pdf",
+      "sha": "d99b55e86dc04f2bf506da087c65ec41352a2e62",
+      "bytes": 614897,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue2.pdf",
+      "sha": "ef4a49941f5828115a94d13759f3a25feb1ca2e4",
+      "bytes": 745380,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue3.pdf",
+      "sha": "26e73814bb378222d96ae3c1342f9c6cf529ca59",
+      "bytes": 586843,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue4.pdf",
+      "sha": "b71f60e88dc9b079daaca6e0a76110ce0144ed6f",
+      "bytes": 648876,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue5.pdf",
+      "sha": "185aa638bc2238b9fb51b96d8f86267528308269",
+      "bytes": 723482,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue6.pdf",
+      "sha": "1419ae00a4d88f62808541f908dd4ca9823331f5",
+      "bytes": 563704,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue1.pdf",
+      "sha": "f540669febf143cfec9f8a91ec184eb3504d1bc5",
+      "bytes": 608879,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue2.pdf",
+      "sha": "ce667886aa7ef6eba4a664cf2a15aa9b4ad76304",
+      "bytes": 215427,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue3.pdf",
+      "sha": "41b7687e6cf9bd2688149f9742ca821a9901697c",
+      "bytes": 550439,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue4.pdf",
+      "sha": "b37a1ecf2943fa99f765ce6891cff7790f54be1c",
+      "bytes": 641750,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue5.pdf",
+      "sha": "9510199b41403296743c161c8e657c8e0633f62c",
+      "bytes": 730835,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue6.pdf",
+      "sha": "c4f1fc5331227d9f8893206182d7f9ebb7230d1b",
+      "bytes": 580935,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue1.pdf",
+      "sha": "5435323eb2673b83143cceda299ce3ac8fbc7c4a",
+      "bytes": 614295,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue2.pdf",
+      "sha": "da15402b23f39d93c8cac6bda7b29954718dc05d",
+      "bytes": 868836,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue3.pdf",
+      "sha": "dc38b296338b075bd75adb8284f9685a256b6319",
+      "bytes": 573265,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue4.pdf",
+      "sha": "1653b42cbd6f2a98a991b0e746ee8ce57db45bd4",
+      "bytes": 639002,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue5.pdf",
+      "sha": "17ddcd1733dd5ede3b745c7480f481f096013a76",
+      "bytes": 659242,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue6.pdf",
+      "sha": "c4ef04ba8e21a4340ed1963bce23f3b674647b2c",
+      "bytes": 578127,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/podcast-match.js",
+      "sha": "0399f55276e052579505061c3bc36d1480c7d6bb",
+      "bytes": 2074,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/possible-duplicates/manifest.json",
+      "sha": "0902836ee3126531e9525ff1470f9d3b44f555bc",
+      "bytes": 13461,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/README.md",
+      "sha": "d65ba2c8c719e6c1fa2f75b3beec89d29de03dda",
+      "bytes": 729,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/bereishit/reader.md",
+      "sha": "36d88f18c0f982bcc216ab1aa4d838a2b4bfdb29",
+      "bytes": 5491,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/korach/reader.md",
+      "sha": "27d9fb57b5a8b0fdff73a4e46ee8fd2943386735",
+      "bytes": 3312,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/lech-lecha/email.md",
+      "sha": "c6f24a290e15f807c0ae5e23021a54460c2b226b",
+      "bytes": 3637,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/lech-lecha/reader.md",
+      "sha": "06f4281779f596cd25f187947e1eb063d637e9bf",
+      "bytes": 6373,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/noach/reader.md",
+      "sha": "7b11e9f7fd222dd63f9323ce7601161ae1cd1142",
+      "bytes": 4300,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/rosh-hashanah-day-1/reader.md",
+      "sha": "5f210bfda6d30fb82d7240028e34095b3738731c",
+      "bytes": 11820,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/rosh-hashanah-day-2/reader.md",
+      "sha": "12d2ba1c22fbb8224977c61c26a789344cc000ff",
+      "bytes": 7930,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/vaetchanan/reader.md",
+      "sha": "0e53cd2ed97247ca9d8d1ea621a7fc260f052e37",
+      "bytes": 6028,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/vayera/email.md",
+      "sha": "3274d873ec32c6811cb0ae384d7df17ded5d2936",
+      "bytes": 3992,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/vayera/reader.md",
+      "sha": "4a41de2186659c2c41542f7b88c25363ba8e21e1",
+      "bytes": 9263,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/dvar-torah/2026/yom-kippur/reader.md",
+      "sha": "99b3d3f589cc679949d73d8fa2c863e1a3d7b126",
+      "bytes": 13629,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/rabbi-blue-family-web.jpg",
+      "sha": "cc340a19f298ccf4e9e9c82bf714dd28b3b76b9e",
+      "bytes": 15588,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/rabbi/rabbi-blue-profile.jpg",
+      "sha": "c3db8e24bad1f9bdac76b6933ac8d7d2d33e6f17",
+      "bytes": 83867,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/repository-config.js",
+      "sha": "0af12b31ae1ad73080a4e61204589a7ff78cf4bf",
+      "bytes": 446,
+      "classification": "migrate_with_changes",
+      "reason": "Institutional endpoint/configuration replacement"
+    },
+    {
+      "path": "assets/resources/README.md",
+      "sha": "0acdfd1047b44b54964c43411083fa49811a9730",
+      "bytes": 814,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-2026-05.pdf",
+      "sha": "dc38b296338b075bd75adb8284f9685a256b6319",
+      "bytes": 573265,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-2026-11.pdf",
+      "sha": "2a5e55c9b1b68151b7585e895c4c74ccbfbd809a",
+      "bytes": 574936,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-july-2026.pdf",
+      "sha": "ec1b256f3a800b7b7a207ba9f2f6248e243b76d6",
+      "bytes": 634042,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-may-2026.pdf",
+      "sha": "c5ea1e1ddf81890010748a6f0d43d8dd93a81ba2",
+      "bytes": 295466,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-september-2026.pdf",
+      "sha": "7a9191d447850c51c498e2e4beb590d0a28f7e85",
+      "bytes": 653417,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/siddurim/CTI-Rosh-Hashanah-Machzor-Compressed (2).pdf",
+      "sha": "d354935569328aa6439478f0b4adb6fa4bab0dba",
+      "bytes": 20613353,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/siddurim/DSP-HD.pdf",
+      "sha": "706e33d8429820ce0c51cc9ef739df38fc4f6488",
+      "bytes": 17129904,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/siddurim/DSP-SH.pdf",
+      "sha": "9f70126a047b86402cef3da65e7f4708cc2f8731",
+      "bytes": 21416776,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/siddurim/DSP-YK.pdf",
+      "sha": "05dfaa7a49c92e689ee33cbe76352e44afc08126",
+      "bytes": 12785004,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/siddurim/cti-erev-rosh-hashanah.pdf",
+      "sha": "42e128734d3990fdb25b7e66e784ca00badcfdae",
+      "bytes": 29931,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/siddurim/cti-rosh-hashanah-evening.pdf",
+      "sha": "904cead6b794dc28bada19d7207ee78f794733f4",
+      "bytes": 214493,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/siddurim/cti-yom-kippur-kol-nidrei.pdf",
+      "sha": "5ef204d90d2ae2286db28e985472a08c9d189c98",
+      "bytes": 3308406,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/siddurim/cti-yom-kippur-neila.pdf",
+      "sha": "4e5849106240a3b82f6221ea31cd7805370dfc9c",
+      "bytes": 3419717,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/resources/siddurim/cti-yom-kippur-shacharit.pdf",
+      "sha": "de39dedb6e8d055e913cd73a179b04e1526b5fff",
+      "bytes": 7248689,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/sanctuary-tour/images/ark-curtain.jpg",
+      "sha": "1b695e9df68bfd0cbf8c62383440a77b158d90f1",
+      "bytes": 541832,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/sanctuary-tour/images/bimah.jpg",
+      "sha": "caebf78e3ccf211c9d3f634221da6a92e5086bed",
+      "bytes": 402993,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/sanctuary-tour/images/entrance.jpg",
+      "sha": "5d78e6d7d47d1a1a5fb6f786449168d0a4ee494f",
+      "bytes": 457149,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/sanctuary-tour/images/rear.jpg",
+      "sha": "c885f3a45172c27f5937d5463f1a65bd4e77d3da",
+      "bytes": 595510,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/sanctuary-tour/images/side.jpg",
+      "sha": "05aa6b12bb488934ff51624bd6dc3430f9ff923c",
+      "bytes": 426166,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/sanctuary-tour/images/stained-glass.jpg",
+      "sha": "b6c896f8d2197466c623fc06f122e52642d79e76",
+      "bytes": 542270,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "assets/sanctuary-tour/index.html",
+      "sha": "d05dce616145ad51f660b67a75fe0b92726b5fce",
+      "bytes": 6764,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/service-calendar.js",
+      "sha": "20f9c5f413c6dbd7229851d7e044f0307c2c1ffb",
+      "bytes": 3249,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/site.js",
+      "sha": "135a662568a339ba7a35ab0f2616f803b41b651f",
+      "bytes": 8087,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/styles.css",
+      "sha": "f3810d053ac01d7eb88ab93f78d2539e73fd3dfd",
+      "bytes": 35676,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/subscribe-confirm.js",
+      "sha": "a253b4f7ec97f71dd94f1e306e27e9e5e990e984",
+      "bytes": 713,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/subscribe-meldados.js",
+      "sha": "12b242cbf2d036941009aa55a76342d9c2b2d713",
+      "bytes": 3710,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/subscribe-torah.js",
+      "sha": "939acbeba768d06dab5521baa85ddb897cf6a7fa",
+      "bytes": 651,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/subscribe.js",
+      "sha": "dd95282d88632a5f286b92bcff01c76ebe03f3e8",
+      "bytes": 2230,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/torah-files.js",
+      "sha": "1042993209cce264ef677b7e1a1300ab9b605c43",
+      "bytes": 1335,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/torah-index.js",
+      "sha": "63680e587d44babfc2ded716f6d870bfaf333f53",
+      "bytes": 4133,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "assets/torah-markdown.js",
+      "sha": "e45c0f7dabe4a9c42888e9da32a3f5df04e0a005",
+      "bytes": 2048,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "backup-audit/2026-10-15-github-drive-inventory.csv",
+      "sha": "7eba87918a332335acdfd86e9b845922b535a80e",
+      "bytes": 21657,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/2026-10-15-reorganization-map.json",
+      "sha": "1cd019eb476eba44ff71e45788c1502f9e0c9122",
+      "bytes": 13072,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/README.md",
+      "sha": "f801bf2f31146638d06dd7f02c9bcae198bd55bc",
+      "bytes": 3385,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/overnight-quarantine-results.json",
+      "sha": "58b06ba47682870121327b44fdec50a74f8ab049",
+      "bytes": 5143,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/overnight-quarantine-results.md",
+      "sha": "956d3fca0127a6c42c33be0ae18ad92a67f2fec2",
+      "bytes": 3687,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/quarantine-manifest.md",
+      "sha": "625dcba3507399dda6765951aee8f0ad099b2b1e",
+      "bytes": 2773,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/quarantine-reference-verification.json",
+      "sha": "5b4e7bca0735981a94e87484c79b99477724a39a",
+      "bytes": 12592,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/quarantine-reference-verification.md",
+      "sha": "58458f05877293a1cdeb227f1b2e5c02e52266f2",
+      "bytes": 6222,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/site-validation.json",
+      "sha": "5ae88b071f6f4e096392d0289db79064f5d2093c",
+      "bytes": 68,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/unused-file-audit.json",
+      "sha": "dedf9927d1a5a12c29d496d214e5e8db192534dd",
+      "bytes": 74920,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "backup-audit/unused-file-review.md",
+      "sha": "c44c1434d1091bc35fb0aaa9fac7c2667d3ee013",
+      "bytes": 41536,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "cloudflare/cti-admin-api.js",
+      "sha": "6ea9a30f602b0af80b3d4f25d1aadbdcfac43fd3",
+      "bytes": 104629,
+      "classification": "migrate_with_changes",
+      "reason": "Institutional endpoint/configuration replacement"
+    },
+    {
+      "path": "cloudflare/email-delivery-ledger.md",
+      "sha": "ce9d1c9222f174bbbe93e4f800a746a35a6fe794",
+      "bytes": 1071,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "cloudflare/torah-scheduler/README.md",
+      "sha": "c08545d93fa0e7dae742c47dc4c3fa735d921ffb",
+      "bytes": 3690,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "cloudflare/torah-scheduler/schema.sql",
+      "sha": "bc5ff341d2cbe27987d3b2d6b9dffa6869bf49cf",
+      "bytes": 717,
+      "classification": "legacy_only",
+      "reason": "Staging schema not used by current Worker"
+    },
+    {
+      "path": "contact.html",
+      "sha": "29bee75bc6599aac638f28fb942a6d377d6e9602",
+      "bytes": 3185,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/ASSET-INTAKE-PROCEDURE.md",
+      "sha": "a367b851e08e7d932bc52a970b997dd4d73c0f53",
+      "bytes": 5084,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/BOARD-PORTRAIT-BACKGROUND.md",
+      "sha": "e18e15901d7c057fe041a75e4e0b2215da9cf147",
+      "bytes": 1793,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/CONTENT-ARCHITECTURE.md",
+      "sha": "4f9927c12ea76e17378af58ee85fa544fa40cfff",
+      "bytes": 4664,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/CTI-CANONICAL-SOURCE-POLICY.md",
+      "sha": "dbc57833d84ea2d0cce47dbea0d0b72f88d30e37",
+      "bytes": 2154,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/CTI-WEB-IMAGE-CATALOG-CROSSWALK-2026-10-20.json",
+      "sha": "66ca0ad661b637639e03d30c8887127ab6a9dd75",
+      "bytes": 6716,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/HOSTING-MIGRATION.md",
+      "sha": "65484d0f1b2aa07e776f30ebd72930321dd2728a",
+      "bytes": 10782,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/IMAGE-ARCHIVE-DRIVE-RECONCILIATION-2026-10-20.md",
+      "sha": "d542eb10ef426390ee1e05fe2279bd3fad3c52fc",
+      "bytes": 2049,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/IMAGE-ARCHIVE-SECOND-PASS-AUDIT-2026-10-20.json",
+      "sha": "05c7f9598b39b9b0b5b2d5473f7a8561b987f214",
+      "bytes": 3589,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/IMAGE-ASSET-USAGE-AUDIT-PARTIAL-2026-10-20.json",
+      "sha": "451c9bce41348171ce2e4062a3e51467e41270b1",
+      "bytes": 37525,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/MELDADOS-STAGING.md",
+      "sha": "bc901ef3b1502a7249b21bcebb2abaa0ef54e1ed",
+      "bytes": 1170,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/README.md",
+      "sha": "672dce064fe043056071e162a8564a54fc0acd9c",
+      "bytes": 744,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/WEBSITE-STRUCTURE.md",
+      "sha": "7059a645fa7dcc77b27ca4dafa4e7166b664fe78",
+      "bytes": 2531,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/archive-additions.json",
+      "sha": "2feb21015d1cf419bfcead749b36612d224fac02",
+      "bytes": 18,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/archive-captions.json",
+      "sha": "c84799e11402e3cedbcdcf44d4f046b699ae9895",
+      "bytes": 627,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/archives/index.json",
+      "sha": "8e037d88aa2b8036d08b8907216bd3ad9a3161c2",
+      "bytes": 9010,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1976-sephardic-jews.txt",
+      "sha": "7d9639df0a913174ffe57a7e8db77c5b0b1750fa",
+      "bytes": 6921,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1979-joseph-gibely-address.txt",
+      "sha": "e4b434f24ecbed5f301f6566e2c87f6e2d5161c1",
+      "bytes": 21715,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1986-leo-gibely-study.txt",
+      "sha": "b3d94ac44bc5e74636ec613313eeec65e543e230",
+      "bytes": 4109,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1995-ashkenazi-sephardic-traditions.txt",
+      "sha": "83ed0cfe074c51b7ae6cc3eae5d3a6b9c99fb32c",
+      "bytes": 6872,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1997-75th-anniversary.txt",
+      "sha": "a30b8d2b6ff2dd5e658fc3ec8c056b1050a485f7",
+      "bytes": 4003,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-2001-constantinople-to-peabody.txt",
+      "sha": "a9f44e252a400d90fa504589f70307fcfae60e54",
+      "bytes": 7869,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-2018-hershoff-letter.txt",
+      "sha": "a2539d690218b0ff195cb8926af83487b46011f9",
+      "bytes": 1073,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-2019-sephardic-traditions.txt",
+      "sha": "2a369f2f975b1e34b2b5c9496c5ace15d50155d2",
+      "bytes": 3953,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-2022-jewish-journal-centennial.txt",
+      "sha": "4641326d7c7c541539f8ce9da6ef8483d30f236f",
+      "bytes": 3277,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-elliot-hershoff-obituary.txt",
+      "sha": "15d8e6b8fb8f7180d43179f3145cc6cdf988acf6",
+      "bytes": 1650,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/archives/transcriptions/archive-ladies-auxiliary-officers.txt",
+      "sha": "84fbb45a11fbc78e487227edc01448c6648a2e4b",
+      "bytes": 442,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "content/asset-registry.json",
+      "sha": "acc607ca1df50e6be972ce5c5e06384abd8070e7",
+      "bytes": 75270,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/biography-directory.json",
+      "sha": "70ef77e3336d6a8dc7d149cc65151c52b0fc1167",
+      "bytes": 3324,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/collection-records.json",
+      "sha": "a49d069e50a18bf01b90a9c1592839a26c73aa6f",
+      "bytes": 477946,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/collection-schema-contract.md",
+      "sha": "0b2b748efefc94a50ac8c7f8650ab66c2c39bafe",
+      "bytes": 3584,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/collection-submissions.json",
+      "sha": "c626f086f33594e248c95e94cd403d7baa20dbdb",
+      "bytes": 78,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/dvar-additions.json",
+      "sha": "2feb21015d1cf419bfcead749b36612d224fac02",
+      "bytes": 18,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/dvar-torah/2026/dvar-torah-2026-06-19-korach.md",
+      "sha": "27d9fb57b5a8b0fdff73a4e46ee8fd2943386735",
+      "bytes": 3312,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/2026/dvar-torah-2026-07-17-hope-is-not-optimism.md",
+      "sha": "0e53cd2ed97247ca9d8d1ea621a7fc260f052e37",
+      "bytes": 6028,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/2026/dvar-torah-2026-08-14-forgotten-new-year.md",
+      "sha": "14525cebd9d5c5e65e9dfcaa5009b2cca3003444",
+      "bytes": 3888,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/2026/dvar-torah-2026-10-bereishit-naked-cunning-growing-up.md",
+      "sha": "36d88f18c0f982bcc216ab1aa4d838a2b4bfdb29",
+      "bytes": 5491,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/2026/dvar-torah-2026-10-noach-who-belongs-inside-your-ark.md",
+      "sha": "7b11e9f7fd222dd63f9323ce7601161ae1cd1142",
+      "bytes": 4300,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/2026/sermon-2026-rosh-hashanah-day-1-pakad.md",
+      "sha": "5f210bfda6d30fb82d7240028e34095b3738731c",
+      "bytes": 11820,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/2026/sermon-2026-rosh-hashanah-day-2-teshuvah.md",
+      "sha": "12d2ba1c22fbb8224977c61c26a789344cc000ff",
+      "bytes": 7930,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/2026/sermon-2026-yom-kippur-mechilah.md",
+      "sha": "99b3d3f589cc679949d73d8fa2c863e1a3d7b126",
+      "bytes": 13629,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/Deuteronomy/5-02-26-Reader (Vaetchanan).md",
+      "sha": "0e53cd2ed97247ca9d8d1ea621a7fc260f052e37",
+      "bytes": 6028,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-01-26-Reader (Bereishit).md",
+      "sha": "36d88f18c0f982bcc216ab1aa4d838a2b4bfdb29",
+      "bytes": 5491,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-02-26-Reader (Noach).md",
+      "sha": "7b11e9f7fd222dd63f9323ce7601161ae1cd1142",
+      "bytes": 4300,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-03-26-Email (Lech Lecha).md",
+      "sha": "c6f24a290e15f807c0ae5e23021a54460c2b226b",
+      "bytes": 3637,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-03-26-Reader (Lech Lecha).md",
+      "sha": "06f4281779f596cd25f187947e1eb063d637e9bf",
+      "bytes": 6373,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-04-26-Email (Vayera).md",
+      "sha": "3274d873ec32c6811cb0ae384d7df17ded5d2936",
+      "bytes": 3992,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-04-26-Reader (Vayera).md",
+      "sha": "4a41de2186659c2c41542f7b88c25363ba8e21e1",
+      "bytes": 9263,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-05-26-Email (Chayei Sarah).md",
+      "sha": "e447077dcd2761f9b92004ddfe913bd5c8bde262",
+      "bytes": 4194,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-05-26-Reader (Chayei Sarah).md",
+      "sha": "34e0e0d0c7b3e28a6ae971b5432b5dbfd39b0831",
+      "bytes": 11626,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-06-26-Reader (Toledot).md",
+      "sha": "ddff7f3c1bc347885395f39e14793884df218447",
+      "bytes": 12207,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-07-26-Reader (Vayetzei).md",
+      "sha": "76f5c31a3aa67965fb92a84dc1f8e31237d2fbc3",
+      "bytes": 6747,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-08-26-Reader (Vayishlach).md",
+      "sha": "6f073f9372f16e151fafea161373b8b9062afb30",
+      "bytes": 10556,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Genesis/1-09-26-Reader (Vayeshev).md",
+      "sha": "b63af9e2ea8c4cfd26f230bc3dc9b2c94c12411f",
+      "bytes": 8023,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Holiday/ELUL-26 (Forgotten New Year)-Reader.md",
+      "sha": "14525cebd9d5c5e65e9dfcaa5009b2cca3003444",
+      "bytes": 3888,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Holiday/RH1-26 (Pakad)-Reader.md",
+      "sha": "5f210bfda6d30fb82d7240028e34095b3738731c",
+      "bytes": 11820,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Holiday/RH2-26 (Teshuvah)-Reader.md",
+      "sha": "12d2ba1c22fbb8224977c61c26a789344cc000ff",
+      "bytes": 7930,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Holiday/YK-26 (Mechila)-Reader.md",
+      "sha": "99b3d3f589cc679949d73d8fa2c863e1a3d7b126",
+      "bytes": 13629,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Holidays/26-Reader (Rosh Chodesh Elul).md",
+      "sha": "14525cebd9d5c5e65e9dfcaa5009b2cca3003444",
+      "bytes": 3888,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Holidays/26-Reader (Rosh Hashanah Day 1).md",
+      "sha": "5f210bfda6d30fb82d7240028e34095b3738731c",
+      "bytes": 11820,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Holidays/26-Reader (Rosh Hashanah Day 2).md",
+      "sha": "12d2ba1c22fbb8224977c61c26a789344cc000ff",
+      "bytes": 7930,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Holidays/26-Reader (Yom Kippur).md",
+      "sha": "99b3d3f589cc679949d73d8fa2c863e1a3d7b126",
+      "bytes": 13629,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/Numbers/4-05-26-Reader (Korach).md",
+      "sha": "27d9fb57b5a8b0fdff73a4e46ee8fd2943386735",
+      "bytes": 3312,
+      "classification": "migrate",
+      "reason": "Reader edition candidate; verify publication index before deployment"
+    },
+    {
+      "path": "content/dvar-torah/index.json",
+      "sha": "a302b200930a6c25fc338e09e52fe1ec6f70d940",
+      "bytes": 8795,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/events.json",
+      "sha": "2b5dd40c24a55158e3b3af868b0b79a552aef8d3",
+      "bytes": 1300,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/gallery.json",
+      "sha": "cd3c0a1c1cec6a495e431a63e9252fd1b7be43bc",
+      "bytes": 3781,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/heritage-image-manifest.json",
+      "sha": "f7e1f1b40960acc96347edd4456c3787d63ad846",
+      "bytes": 8091,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/history-gallery.json",
+      "sha": "c71edc6d91d226977c3b44628b4caa86aeffc0f6",
+      "bytes": 196,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/jhc-drive-source-register.json",
+      "sha": "2d92961edbe50d373c1e0e534a4af37260a46fc5",
+      "bytes": 4857,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/jhc-scan-verification-2026-10-22.md",
+      "sha": "38da699606281dd07f1858b3ac330c6b79b7feb8",
+      "bytes": 2303,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/leaders.json",
+      "sha": "fcc518bda4bdd91a29c244985efac2ab745a4cf5",
+      "bytes": 31692,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/leadership-bios.json",
+      "sha": "d62a9a6fc3b0faf2715bf7156f7824144be50d09",
+      "bytes": 4518,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/meldados-elliot-hershoff-draft.md",
+      "sha": "bcea62e77b9ea0b112dc0d6d340992fb6854fb3e",
+      "bytes": 1328,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/meldados.json",
+      "sha": "390e427afee72a933c74b31a00bbea7dc50546da",
+      "bytes": 219611,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/newsletters.json",
+      "sha": "5c84d28ede4022ed008c3d4c960463d3bbb84b4c",
+      "bytes": 11445,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/page-migration-map.json",
+      "sha": "e2bd927ca85c586adfb403641bc756ec2c46b6ff",
+      "bytes": 5789,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/photo-collector-manifest.json",
+      "sha": "6588d7f740389baf53e9dbf921fe5cd3a161f6b0",
+      "bytes": 225,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "content/podcast-episodes.json",
+      "sha": "b0500c272441b992e82f76d4e4c96dfc83f6f5a6",
+      "bytes": 17559,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/services.json",
+      "sha": "11084d14bffc8e061ed6dadb601a6cf450ed8564",
+      "bytes": 4734,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/shabbat-times-fallback.json",
+      "sha": "a8d9ad7be8973b80687b59d28d4b648e3bffe1df",
+      "bytes": 632,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/site-colors.json",
+      "sha": "46bd988c6a72078ab67c935a158de6ab5a3c11d8",
+      "bytes": 143,
+      "classification": "migrate",
+      "reason": "Confirmed public or backend database dependency"
+    },
+    {
+      "path": "content/thumbnail-build-manifest.json",
+      "sha": "54e7bb9b52ef7d7669af2d7b18102188343fc2e6",
+      "bytes": 5598,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "docs/archive-gallery-completion-standard.md",
+      "sha": "e19bb15e08affcda51c203bf9bd49ed5ee0bd3e0",
+      "bytes": 3236,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "docs/archive-gallery-supporting-documents-spec.md",
+      "sha": "6b6feb9909446d65463147922220dd3cfac6a515",
+      "bytes": 2446,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "docs/congregational-email-readiness.md",
+      "sha": "b53073d3f5c8bf040f5758bd1cf822413c3b2c33",
+      "bytes": 3144,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "docs/family-relationships-schema.md",
+      "sha": "73edf7d3b67569e868b6f16e3f2f7fb6cc820929",
+      "bytes": 3431,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "dvar-torah.html",
+      "sha": "76624a40aa43a80893c61b40b524c75c41ee5a1b",
+      "bytes": 3883,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "events.html",
+      "sha": "de824bdbeb6a916e9f0f03b8cf64b6f53e1a1b55",
+      "bytes": 5964,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "gallery.html",
+      "sha": "7afcb35a386a58b420f780e22a3e8dd92b2d58a7",
+      "bytes": 6611,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "get-zoom-link.html",
+      "sha": "89bbbe450ebc818d5336aa5c7caf19eb7679fd4b",
+      "bytes": 5472,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "give.html",
+      "sha": "3af8f2131d74ec7fb22a57450264f30218faa37c",
+      "bytes": 3085,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "historical-record.html",
+      "sha": "ad69cba6146f826dbd71643a0bc4198428eb6f49",
+      "bytes": 1203,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "history-archive.html",
+      "sha": "288e0bba7b11b4324944be296a322b8f1b1a256e",
+      "bytes": 12031,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "history-photo-gallery.html",
+      "sha": "fc0a4e3ebde803233931325c2dd849e770ed47f2",
+      "bytes": 10104,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "history-timeline.html",
+      "sha": "3605a548b42de34d06cb03fd1493bbe1c0fe5900",
+      "bytes": 5387,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "history.html",
+      "sha": "b03b041bcecb437a35250c4a57de08cc879b7898",
+      "bytes": 9339,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "html/biographies/README.md",
+      "sha": "024bdf6c6b6e1db66602aeaf9c889248a7b9ce5f",
+      "bytes": 367,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "html/heritage/README.md",
+      "sha": "710cb1dc5e9640a5a8d3e6d0389ebdfe8663cccd",
+      "bytes": 361,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "html/rabbi/README.md",
+      "sha": "ddd6f2ad6f20c8a570cc9cbd78226f70b1786acb",
+      "bytes": 355,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "html/rabbi/ask-the-rabbi.html",
+      "sha": "b551287e741f8edb39f7f81e0e110bdae44cd076",
+      "bytes": 2802,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "html/rabbi/rabbi-bio.html",
+      "sha": "47f7c635a6ff6d8119bbc521b105b1ce10affe16",
+      "bytes": 8925,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "html/rabbi/torah.html",
+      "sha": "0278d4f3186ce1792a4ae6abd076d13d93f4b50f",
+      "bytes": 3901,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "html/rabbi/weekly-zoom-discussion.html",
+      "sha": "dd9e1be39b60a38b3c48f1b66aa57de7bfa9ed93",
+      "bytes": 3556,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "html/resources/README.md",
+      "sha": "d4979637c0912138fd93980c9d6d2ff0fcfe2355",
+      "bytes": 363,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "index.html",
+      "sha": "cef0204ba136f03d4ea290cd911a708fd7b600cf",
+      "bytes": 9611,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "leader-profile.html",
+      "sha": "856619113fe2c0a961271e96600a7b87f4391817",
+      "bytes": 3933,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "leadership-suggestion.html",
+      "sha": "924881e13fb375636dfbdeae33376a2522dd6c9b",
+      "bytes": 7237,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "leadership.html",
+      "sha": "0fdeacb8f9b7cc2cd25e87b988aeb8fe2e1f789c",
+      "bytes": 10944,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "meldado-person.html",
+      "sha": "1cd5fa7434a4230ef6e1b282634dd555b40f5d8b",
+      "bytes": 630,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "meldados-search.html",
+      "sha": "1e72ba64ce60fe4a2c1c9b72e511249ad6bcf72f",
+      "bytes": 2371,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "meldados-today.html",
+      "sha": "95838524bee3b53eae31dfefc7164e4d8d47d99f",
+      "bytes": 2021,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "meldados.html",
+      "sha": "8eb44445eda10e61cce10d57c660f8782cebca9b",
+      "bytes": 5721,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "melodies.html",
+      "sha": "3b93d79907c9eeae244f76d2a054efe78e667f32",
+      "bytes": 3109,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "newsletter-archives.html",
+      "sha": "09f08af207b90743a42084436cdb60bbc1bd5840",
+      "bytes": 2148,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "newsletter.html",
+      "sha": "0422ea79d0ec1a458ba9699b15cfde1e46f632ff",
+      "bytes": 5516,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "press-1972-golden-anniversary.html",
+      "sha": "88b0866fb5dffc7e8384ae15d80264d1b7b7f947",
+      "bytes": 486,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "press-1981-still-growing.html",
+      "sha": "d8c17ce8c8cb6c071de85bb892df9aee754f8cde",
+      "bytes": 461,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "press-1992-origins.html",
+      "sha": "004d1d9f9194559da943fd2129569e3114ff92c3",
+      "bytes": 431,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "press-2012-milestones.html",
+      "sha": "7adc9134d2578fb5f1b995129841ebcd117b45fb",
+      "bytes": 446,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "press.html",
+      "sha": "dd28e1ac8682c209688a11d6ec62c22b311a3a98",
+      "bytes": 10084,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "press/press-1972-golden-anniversary.html",
+      "sha": "4126ccd30e528e51809c691650ee07ca011b4fba",
+      "bytes": 3960,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "press/press-1981-still-growing.html",
+      "sha": "aa7f094b0d9f7e140170570eae50ecb13691bad4",
+      "bytes": 5059,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "press/press-1992-origins.html",
+      "sha": "570991ad02ca159b41115da18e290b2514f4e612",
+      "bytes": 7895,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "press/press-2012-milestones.html",
+      "sha": "8a934564aaba529d911972e8b4e81047e2a14abb",
+      "bytes": 1535,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "press/press-2022-centennial.html",
+      "sha": "e9885845302ceabe3496967b41ce40cb72e02f14",
+      "bytes": 4638,
+      "classification": "migrate",
+      "reason": "Referenced by structured database or asset registry"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/archive-record.html",
+      "sha": "9c56c329f03b753966361242a8bf27252068fbec",
+      "bytes": 5489,
+      "classification": "migrate_with_changes",
+      "reason": "Restore expected root reader path after testing",
+      "destination": "archive-record.html"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/archives/archive-2022-jewish-journal-centennial.html",
+      "sha": "85d74a953f923e4f4316636eee99ddce3572bf35",
+      "bytes": 4781,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/dvar-torah.html",
+      "sha": "5eb562c3d8c5136228acb840d299913072627ab6",
+      "bytes": 3252,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/email/lech-lecha-2026.html",
+      "sha": "61b3b4f0221c40b49e521a5df20e5ed980a1ee42",
+      "bytes": 7527,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/facebook-coming-soon.html",
+      "sha": "8a10b222b7cc9ab6d0098f1f4c3e02033ccaae1b",
+      "bytes": 1910,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/gallery-record.html",
+      "sha": "e800af7c94b120cad9b2020b07451d22387dacc8",
+      "bytes": 3117,
+      "classification": "migrate_with_changes",
+      "reason": "Restore expected root reader path after testing",
+      "destination": "gallery-record.html"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/history-story.html",
+      "sha": "753b1f98538bb4186486c06ecba6aec34ba4077e",
+      "bytes": 8484,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/leader-bio.html",
+      "sha": "5bcd3ba669bebc524a7ca07a14ba54c79cd08611",
+      "bytes": 2732,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/meldado-elliot-hershoff-template.html",
+      "sha": "cc3e08e36067d472cc24d06537a244dc7b36cdf7",
+      "bytes": 779,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/meldado-tribute.html",
+      "sha": "50ae0314bbdd58c6464ad47c229da1b4933846da",
+      "bytes": 6827,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/meldatho-publications.html",
+      "sha": "8488ae94a88bb873e5edc28d6eb3882e6396ecd2",
+      "bytes": 13262,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/melodies-friday-evening.html",
+      "sha": "7c3f05b652671c2e5a994cb995b11d9944178377",
+      "bytes": 468,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/melodies-rosh-hashanah.html",
+      "sha": "40f2ba93cdaebbe966142efa07ec9903bb74b9dd",
+      "bytes": 463,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/melodies-yom-kippur.html",
+      "sha": "4db5f629c72d9b26d04cf0372cdc7dcbf1f289a7",
+      "bytes": 448,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/newsletter-archives.html",
+      "sha": "432288843369858c4a34770c8e653cbd1c8bf200",
+      "bytes": 5735,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/press-2022-centennial.html",
+      "sha": "7fc6a38fdf4f81eb453ed4c37d03bf127e38f582",
+      "bytes": 446,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/rabbi.html",
+      "sha": "1c44aed83da27b86de4526478f27dd9226cc0c98",
+      "bytes": 4554,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/resources/melodies-friday-evening.html",
+      "sha": "89999bbb13b24f85a37157f19d5c0ed32213222e",
+      "bytes": 4244,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/resources/melodies-rosh-hashanah.html",
+      "sha": "7ddda08b8de6fe94c731b1189683d7706d07317e",
+      "bytes": 965,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/resources/melodies-yom-kippur.html",
+      "sha": "6e21be3aab29b506f0d4f409499ed948aecc5b86",
+      "bytes": 956,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/subscribe-newsletter.html",
+      "sha": "5279c6f9fd45c8c652aff3b2f88006614b6455c7",
+      "bytes": 3106,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/subscribe-torah.html",
+      "sha": "37cd77815e27ada7a8ddb8c439f598b52bd8d3db",
+      "bytes": 1744,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30-bulk/subscribe.html",
+      "sha": "ec189445d1381532f35eb117d97232702d01c63b",
+      "bytes": 2190,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "quarantine/2026-10-30/assets/archive/originals/cti-memorial-board-staged.png",
+      "sha": "646674cf47bd88348e0aed96a1f4068e72624794",
+      "bytes": 1836655,
+      "classification": "legacy_only",
+      "reason": "Preservation only; check unresolved references before approval"
+    },
+    {
+      "path": "rabbi-bio.html",
+      "sha": "7869c932b08ba6aeb81cac4690460c22a7f92522",
+      "bytes": 475,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "resources.html",
+      "sha": "59bd706804cdad059c61961f011f68c6310f2098",
+      "bytes": 3650,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/asset-intake.py",
+      "sha": "e7263758889d492fcf1b3b690b5f32f9b20f9ff0",
+      "bytes": 3249,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/audit-site-links.py",
+      "sha": "286e538e3576161cdd45d3ef3e19f104e88f5979",
+      "bytes": 2521,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/build_collection_thumbnails.py",
+      "sha": "670aef305c19a05572e1a7ecc2f336b0eb96340a",
+      "bytes": 2704,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/extract-archives.py",
+      "sha": "af1e60d3fc701b1b75ddd9f0654cc0bfd9223ca4",
+      "bytes": 2352,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/file_heritage_intake.py",
+      "sha": "7d46d7543dc3d1dd1198a2357a6d760b8cf5e945",
+      "bytes": 4401,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/generate_biography_portraits.py",
+      "sha": "c71417d2b3c106761edb58a90c4e6dfaac1444e0",
+      "bytes": 2936,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/import_biography_photo.py",
+      "sha": "eb8f25e29215f023acd6d3b5771f002fb1cd16cb",
+      "bytes": 3447,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/localize_2019_photo.py",
+      "sha": "554bfdf6766ff2e1d9259e3d1e4ca44c3099127a",
+      "bytes": 1550,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/meldados-email-reminders.cjs",
+      "sha": "d1046f45fdf111e4c9d64ee11242e26b8c4c8019",
+      "bytes": 4791,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/migrate-dvar-torah.py",
+      "sha": "2072b700d3e93844bcfefd210af5b7f0dc53e647",
+      "bytes": 3459,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/migrate_staged_biography_thumbnails.py",
+      "sha": "4db3747038667e55d44621edba21d5ef892da519",
+      "bytes": 4131,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/package_biography_originals.py",
+      "sha": "7f63f522de111458122df4f3e8e800db8f3d52a8",
+      "bytes": 1869,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/photo_collector.py",
+      "sha": "e1f8203c493e3ebcaa50d54afcd9b2d7c2ea66ea",
+      "bytes": 4654,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/photo_collector_requirements.txt",
+      "sha": "1a1390dc533dd293178ce1c7e5bc529e016070e0",
+      "bytes": 74,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/prepare_meldathos_leader_portraits.py",
+      "sha": "578eb156d3223085f5e59e5fce42ef55319e6edd",
+      "bytes": 2327,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/reconcile-asset-registry.py",
+      "sha": "c960fb21a0a57981cff083f37c325c946357707b",
+      "bytes": 2446,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/regenerate_collection_thumbnails.py",
+      "sha": "2e723024da9ecc0bac75ff513cd6b63df5df7833",
+      "bytes": 2471,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/release-chayei-sarah-2026.py",
+      "sha": "00a6c4dc5abd99e476f43f7e14e89486d416cef1",
+      "bytes": 2928,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/site-maintenance.py",
+      "sha": "eadefa89cd12956fdac9fba54ccee8cb253a7b37",
+      "bytes": 3985,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/stage_existing_biography_photos.py",
+      "sha": "1858a7321c75f30f912585bd12d7da55ca70d7f0",
+      "bytes": 1904,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/sync-podcast.py",
+      "sha": "27459e96926d655660f80ef66c9718211c62dab1",
+      "bytes": 1450,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/update_podcast_episodes.py",
+      "sha": "59c3eeab009b9acfa58971ef5ca32f0163133983",
+      "bytes": 1452,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "scripts/validate-assets.py",
+      "sha": "6778a5e27790c11cd1045aaecd3d50e39513c746",
+      "bytes": 1687,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "sephardic-heritage.html",
+      "sha": "8516c42a2b577bee0121d1f01d7a4c2d2900f2c9",
+      "bytes": 3292,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "service-slides.html",
+      "sha": "8e75277a4ec1536406179fc152ee7f013104d34d",
+      "bytes": 3384,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "services.html",
+      "sha": "a9343fab80bf86787be0b6f298f2b776d523f8e1",
+      "bytes": 16140,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "subscribe-meldados.html",
+      "sha": "6a04c45ea439954fb2efcea34bd5d239f085c079",
+      "bytes": 11243,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "tests/admin-smoke.cjs",
+      "sha": "2b7305b6d3f4db61e2e80900f018d16e92a9e870",
+      "bytes": 2670,
+      "classification": "migrate_with_changes",
+      "reason": "Regression coverage; update environment references"
+    },
+    {
+      "path": "tests/test_admin_source.py",
+      "sha": "53cbdff530e367454a1793b57a7d289c16b5429a",
+      "bytes": 1390,
+      "classification": "migrate_with_changes",
+      "reason": "Regression coverage; update environment references"
+    },
+    {
+      "path": "tests/test_api.py",
+      "sha": "465e596c8ff901aacd043dc0d16b3dcc5f41b219",
+      "bytes": 6996,
+      "classification": "migrate_with_changes",
+      "reason": "Regression coverage; update environment references"
+    },
+    {
+      "path": "tests/test_content.py",
+      "sha": "d608967545575613c72be377eaa202036907db64",
+      "bytes": 2904,
+      "classification": "migrate_with_changes",
+      "reason": "Regression coverage; update environment references"
+    },
+    {
+      "path": "tests/test_site.py",
+      "sha": "c52da515497254a020215e9242a2b473c3e89df8",
+      "bytes": 4017,
+      "classification": "migrate_with_changes",
+      "reason": "Regression coverage; update environment references"
+    },
+    {
+      "path": "tests/test_subscription_browser.py",
+      "sha": "5cd69461d0ee8a0fef117938bd6012191480470b",
+      "bytes": 6674,
+      "classification": "migrate_with_changes",
+      "reason": "Regression coverage; update environment references"
+    },
+    {
+      "path": "tests/test_subscription_source.py",
+      "sha": "cc7789e65f034e12f260d4b7fdc2fd7664d50f46",
+      "bytes": 4333,
+      "classification": "migrate_with_changes",
+      "reason": "Regression coverage; update environment references"
+    },
+    {
+      "path": "torah.html",
+      "sha": "3c32516056395d5add3628b82b0e83edb367d63d",
+      "bytes": 459,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "unsubscribe.html",
+      "sha": "5bc45615907e6036d7ec16cec75bd1888380e368",
+      "bytes": 2937,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "website-admin.html",
+      "sha": "8c320230832ff866e5323d224c530c1c8c8bb586",
+      "bytes": 2540,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    },
+    {
+      "path": "weekly-zoom-discussion.html",
+      "sha": "6bd66562a21593b4f028f007687c2415012a421e",
+      "bytes": 527,
+      "classification": "review",
+      "reason": "Dependency or operational usage not yet verified"
+    }
+  ]
+}
