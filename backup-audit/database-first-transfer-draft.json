@@ -1,0 +1,2544 @@
+{
+  "source_tree": "59565d3c1b7989166ac6a6c4c14d4dc8e09f2d2c",
+  "files": [
+    {
+      "path": "content/collection-records.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-vintage-synagogue-bat-mitzvah-clipping.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-001/CTI-001-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-001-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/cti-september-1983-ai-enhanced-colorized.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-002/CTI-002-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/cti-october-1994-ai-enhanced-colorized.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-003/CTI-003-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/cti-1976-service-honorees-restored.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-004/CTI-004-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-004-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/cti-building-8-pierpont-street.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-005/CTI-005-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-024-web.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-007-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-2006-kitchen-dedication-invitation-original.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-009/CTI-009-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-009-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/cti-2024-ladies-auxiliary-temple-emanu-el-brunch.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-010/CTI-010-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-010-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-early-religious-leaders-original.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-011/CTI-011-ENH-1.png",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-011/CTI-011-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-011/CTI-011-ORG-1.png",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-011-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-013/CTI-013-ORG-1.jpg",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-013/CTI-013-ENH-1.png",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-013/CTI-013-COL-1.png",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-013/CTI-013-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/archives/cti-ladies-auxiliary-officers-restored-bw.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-013-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-1972-golden-anniversary-ticket-retouched.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-014/CTI-014-ORG-1.jpg",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-014/CTI-014-IMG-1.png",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-014/CTI-014-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-014-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "press/press-1972-golden-anniversary.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/cti-1976-joseph-gibely-photo-enhanced.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "archives/archive-1976-sephardic-jews.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-015/CTI-015-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-015/CTI-015-COL-1.png",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-015/CTI-015-SEP-1.png",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-015/CTI-015-ORG-1.jpg",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-033-web.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-015-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/Warm Vintage Portrait of an Older Gentleman.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-1979-joseph-gibely-address.pdf",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "archives/archive-1979-joseph-gibely-address.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-1979-gibely-address-original-page.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-016/CTI-016-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-016-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/Congregation Renovation in Peabody.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-025-web.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-017/CTI-017-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-017-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "press/press-1981-still-growing.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-018/CTI-018-THM-2.png",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-020/CTI-020-ORG-1.jpg",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "press/press-1992-origins.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-021/CTI-021-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-035-web.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "archives/archive-1995-ashkenazi-sephardic-traditions.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/cti-1995-jewish-advocate-headline.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-021-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-008-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/a_clean_minimalist_scanned_photocopied_invitatio.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-1997-75th-anniversary-program-web.pdf",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "archives/archive-1997-75th-anniversary.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-022/CTI-022-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-022-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/CTI-1914-Gibely-Family-Original-Enhanced.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "archives/archive-2001-constantinople-to-peabody.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-034-web.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-023/CTI-023-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-023-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2012-90th-anniversary-program-cropped.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-024/CTI-024-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-024-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/cti-2012-shofar-gift-group-portrait.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-012-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "press/press-2012-milestones.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2012-shuls-mark-historic-milestones.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/Warm Portrait of a Smiling Elderly Gentleman.png",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "archives/archive-2018-hershoff-letter.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/gallery/cti-2018-hershoff-letter-jewish-journal.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-025/CTI-025-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-025-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/archive/CTI-026-2019-jewish-journal-photo.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "archives/archive-2019-sephardic-traditions.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-026/CTI-026-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-2019-jewish-journal-article-original.jpg",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-026-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2022-building-ai-retouched.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "press/press-2022-centennial.html",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-2022-weekly-news-centennial-article.jpg",
+      "reasons": [
+        "collection-records.json",
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-027/CTI-027-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/collections/CTI-027-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-THUMB-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-038/CTI-038-THM-1.png",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-012/CTI-012-ORG-1.jpg",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-012/CTI-012-ENH-1.png",
+      "reasons": [
+        "collection-records.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-012/CTI-012-THM-1.jpg",
+      "reasons": [
+        "collection-records.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-039/CTI-039-ORG-1.jpg",
+      "reasons": [
+        "collection-records.json",
+        "leaders.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-039/CTI-039-ENH-1.png",
+      "reasons": [
+        "collection-records.json",
+        "leaders.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-016/CTI-BIO-016-PORTRAIT-AI-1.png",
+      "reasons": [
+        "collection-records.json",
+        "leaders.json",
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-016/CTI-BIO-016-THM.jpg",
+      "reasons": [
+        "collection-records.json",
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "content/asset-registry.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    },
+    {
+      "path": "content/ASSET-INTAKE-PROCEDURE.md",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-1.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-1997-75th-anniversary-invitation.jpg",
+      "reasons": [
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-2022-centennial-article.jpg",
+      "reasons": [
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/david-leon-original.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/joseph-havian-original.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/morris-gibely-original.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/ralph-bencangey-original.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-1972-anniversary-celebration-photos-1.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-1972-anniversary-celebration-photos-2.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2012-90th-anniversary-officers.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-2022-centennial-officers-honorees.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-01.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-02.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-03.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-04.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-05.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-06.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-07.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-08.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-09.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-10.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-11.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/anniversaries/cti-anniversary-album-photo-12.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/branding/CTI-logo-web.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/founders/cti-founders-charter-members-plaque.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/founders/cti-founders-plaque-ready-for-github.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/Synagogue Shofar Ceremony Group Portrait.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/betty-polonsky-profile.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/cti-a-crisp-warmly-lit-professional-portrait-photo-i.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/david-leon-gallery.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/david-podradchik-profile.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/doris-hershoff-profile.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/harvey-elefson-profile.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/jay-polonsky-profile.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/jerry-pressman-profile.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/joanne-pressman-profile.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/joseph-havian-gallery.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/millie-becker-profile.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/morris-gibely-gallery.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/rabbi-blue-family-web.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/rabbi-blue-profile.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/ralph-bencangey-gallery.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/presidents/cti-presidents-plaque-ready-for-github.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/I-581-01-15-006-web.jpg",
+      "reasons": [
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-1997-program-timeline-photos-original-blue.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-elliot-hershoff-obituary-original.jpg",
+      "reasons": [
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-october-1994-original-blue.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-september-1983-original-blue.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-joseph-gibely-ii-1979-portrait.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-july-2026.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-may-2026.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/newsletters/2026/cti-newsletter-september-2026.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/siddurim/CTI-Rosh-Hashanah-Machzor-Compressed (2).pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/siddurim/DSP-HD.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/siddurim/DSP-SH.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/siddurim/DSP-YK.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/siddurim/cti-erev-rosh-hashanah.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/siddurim/cti-rosh-hashanah-evening.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/siddurim/cti-yom-kippur-kol-nidrei.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/siddurim/cti-yom-kippur-neila.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/resources/siddurim/cti-yom-kippur-shacharit.pdf",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-2024-elliot-hershoff-obituary-clipping.png",
+      "reasons": [
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-2012-90th-anniversary-program-original.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/board-portrait-background-jerry-reference.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/marvin-board-profile.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/leadership/cti-fran-profile-portrait.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/originals/cti-1986-leo-gibely-newspaper-original.jpg",
+      "reasons": [
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/images/archives/cti-1986-leo-gibely-newspaper-restored.png",
+      "reasons": [
+        "asset-registry.json",
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "assets/sanctuary-tour/images/ark-curtain.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/sanctuary-tour/images/rear.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/sanctuary-tour/images/side.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/sanctuary-tour/images/stained-glass.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/sanctuary-tour/images/bimah.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/sanctuary-tour/images/entrance.jpg",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/cti-meldados-master-board.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/cti-meldados-master-board.webp",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/archive/meldados-original-board.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados-board-wood.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados-board-wood-approved.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados-board-wood-transparent.png",
+      "reasons": [
+        "asset-registry.json"
+      ]
+    },
+    {
+      "path": "content/leaders.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-001/CTI-BIO-001-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-001/CTI-BIO-001-ORG-1.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-002/CTI-BIO-002-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-002/CTI-BIO-002-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-003/CTI-BIO-003-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-003/CTI-BIO-003-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-004/CTI-BIO-004-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-004/CTI-BIO-004-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-005/CTI-BIO-005-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-005/CTI-BIO-005-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-006/CTI-BIO-006-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-006/CTI-BIO-006-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-007/CTI-BIO-007-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-007/CTI-BIO-007-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-008/CTI-BIO-008-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-008/CTI-BIO-008-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-009/CTI-BIO-009-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-009/CTI-BIO-009-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-010/CTI-BIO-010-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-010/CTI-BIO-010-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-011/CTI-BIO-011-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-011/CTI-BIO-011-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-015/CTI-BIO-015-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-015/CTI-BIO-015-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-017/CTI-BIO-017-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-017/CTI-BIO-017-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-018/CTI-BIO-018-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-018/CTI-BIO-018-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-019/CTI-BIO-019-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-019/CTI-BIO-019-ORG-1.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-020/CTI-BIO-020-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-020/CTI-BIO-020-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-026/CTI-BIO-026-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-026/CTI-BIO-026-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-026/CTI-BIO-026-ORG-2.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-027/CTI-BIO-027-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-027/CTI-BIO-027-ORG-1.png",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-028/CTI-BIO-028-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-028/CTI-BIO-028-ORG-1.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "assets/biographies/CTI-BIO-029/CTI-BIO-029-THM.jpg",
+      "reasons": [
+        "leaders.json"
+      ]
+    },
+    {
+      "path": "content/meldados.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    },
+    {
+      "path": "assets/images/meldados/portraits/newsletter-nathaniel-blue-av.jpg",
+      "reasons": [
+        "meldados.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados/newsletter-elliot-hershoff-tishrei.jpg",
+      "reasons": [
+        "meldados.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados/portraits/newsletter-shelley-schorr-tishrei.jpg",
+      "reasons": [
+        "meldados.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados/newsletter-david-leon-tishrei.jpg",
+      "reasons": [
+        "meldados.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados/yahrzeit-josephhavian-shevat-2.jpg",
+      "reasons": [
+        "meldados.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados/portraits/cti-joseph-pernitchi-meldado-portrait.jpg",
+      "reasons": [
+        "meldados.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados/yahrzeit-morrisgibely-nissan-14.jpg",
+      "reasons": [
+        "meldados.json"
+      ]
+    },
+    {
+      "path": "assets/images/meldados/portraits/robert-y-gibeley.jpg",
+      "reasons": [
+        "meldados.json"
+      ]
+    },
+    {
+      "path": "content/archives/index.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1976-sephardic-jews.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1979-joseph-gibely-address.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1995-ashkenazi-sephardic-traditions.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1997-75th-anniversary.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-1986-leo-gibely-study.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-ladies-auxiliary-officers.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-2001-constantinople-to-peabody.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-2018-hershoff-letter.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-2019-sephardic-traditions.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-2022-jewish-journal-centennial.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/archives/transcriptions/archive-elliot-hershoff-obituary.txt",
+      "reasons": [
+        "archives/index.json"
+      ]
+    },
+    {
+      "path": "content/newsletters.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue6.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue5.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue4.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue3.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue2.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2026/2026-vol56-issue1.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue6.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue5.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue4.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue3.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue2.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2025/2025-vol55-issue1.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue6.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue5.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue4.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue3.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue2.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2024/2024-vol54-issue1.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue6.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue5.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue4.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue3.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue2.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2023/2023-vol53-issue1.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue6.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue5.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue4.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue3.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue2.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2022/2022-vol52-issue1.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue6.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue5.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue4.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue3.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue2.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2021/2021-vol51-issue1.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue6.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue5.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue4.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue3.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue2.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "assets/newsletters/2020/2020-vol50-issue1.pdf",
+      "reasons": [
+        "newsletters.json"
+      ]
+    },
+    {
+      "path": "content/heritage-image-manifest.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-001/CTI-001-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-001/CTI-001-SEP-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-001/CTI-001-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-002/CTI-002-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-002/CTI-002-ORG-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-003/CTI-003-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-003/CTI-003-ORG-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-004/CTI-004-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-004/CTI-004-SEP-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-004/CTI-004-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-005/CTI-005-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-005/CTI-005-ORG-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-005/CTI-005-ORG-2.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-006/CTI-006-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-ORG-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-ORG-2.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-007/CTI-007-DOC-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-009/CTI-009-COL-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-009/CTI-009-SEP-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-009/CTI-009-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-016/CTI-016-IMG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-017/CTI-017-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-017/CTI-017-COL-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-017/CTI-017-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-018/CTI-018-THM-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-021/CTI-021-SEP-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-021/CTI-021-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-021/CTI-021-DOC-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-022/CTI-022-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-022/CTI-022-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-023/CTI-023-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-023/CTI-023-ORG-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-024/CTI-024-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-024/CTI-024-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-025/CTI-025-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-025/CTI-025-ORG-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-026/CTI-026-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-026/CTI-026-ORG-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-027/CTI-027-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-027/CTI-027-ORG-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-027/CTI-027-ORG-2.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ENH-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-2.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-3.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-4.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-037/CTI-037-ORG-5.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-038/CTI-038-COL-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-038/CTI-038-SEP-1.png",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "assets/heritage/CTI-038/CTI-038-ORG-1.jpg",
+      "reasons": [
+        "heritage-image-manifest.json"
+      ]
+    },
+    {
+      "path": "content/dvar-torah/index.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    },
+    {
+      "path": "content/events.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    },
+    {
+      "path": "content/services.json",
+      "reasons": [
+        "authoritative database"
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "p": "assets/collections/CTI-005-ENH-1.png",
+      "n": "collection-records.json",
+      "k": ".items.4.enhancedImage"
+    },
+    {
+      "p": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
+      "n": "collection-records.json",
+      "k": ".items.6.indexImage"
+    },
+    {
+      "p": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
+      "n": "collection-records.json",
+      "k": ".items.6.archiveImage"
+    },
+    {
+      "p": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
+      "n": "collection-records.json",
+      "k": ".items.6.assetInventory.presentationFiles.0"
+    },
+    {
+      "p": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
+      "n": "collection-records.json",
+      "k": ".items.6.assetInventory.fileReferences.0"
+    },
+    {
+      "p": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
+      "n": "collection-records.json",
+      "k": ".items.6.galleryPhoto.enhancedImage"
+    },
+    {
+      "p": "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
+      "n": "collection-records.json",
+      "k": ".items.7.indexImage"
+    },
+    {
+      "p": "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
+      "n": "collection-records.json",
+      "k": ".items.7.archiveImage"
+    },
+    {
+      "p": "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
+      "n": "collection-records.json",
+      "k": ".items.7.assetInventory.presentationFiles.0"
+    },
+    {
+      "p": "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
+      "n": "collection-records.json",
+      "k": ".items.7.assetInventory.fileReferences.0"
+    },
+    {
+      "p": "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
+      "n": "collection-records.json",
+      "k": ".items.7.associatedPhotographs.0.enhancedImage"
+    },
+    {
+      "p": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+      "n": "collection-records.json",
+      "k": ".items.10.indexImage"
+    },
+    {
+      "p": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+      "n": "collection-records.json",
+      "k": ".items.10.archiveImage"
+    },
+    {
+      "p": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+      "n": "collection-records.json",
+      "k": ".items.10.originalImage"
+    },
+    {
+      "p": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+      "n": "collection-records.json",
+      "k": ".items.10.imageVersions.0.path"
+    },
+    {
+      "p": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+      "n": "collection-records.json",
+      "k": ".items.10.imageVersions.2.path"
+    },
+    {
+      "p": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+      "n": "collection-records.json",
+      "k": ".items.10.assetInventory.sourceFiles.0"
+    },
+    {
+      "p": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+      "n": "collection-records.json",
+      "k": ".items.10.assetInventory.presentationFiles.1"
+    },
+    {
+      "p": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+      "n": "collection-records.json",
+      "k": ".items.10.assetInventory.fileReferences.0"
+    },
+    {
+      "p": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+      "n": "collection-records.json",
+      "k": ".items.10.assetInventory.fileReferences.2"
+    },
+    {
+      "p": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+      "n": "collection-records.json",
+      "k": ".items.10.alternateImageVersions.0.path"
+    },
+    {
+      "p": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+      "n": "collection-records.json",
+      "k": ".items.10.alternateImageVersions.2.path"
+    },
+    {
+      "p": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png",
+      "n": "collection-records.json",
+      "k": ".items.17.assetInventory.presentationFiles.2"
+    },
+    {
+      "p": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png",
+      "n": "collection-records.json",
+      "k": ".items.17.assetInventory.fileReferences.3"
+    },
+    {
+      "p": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+      "n": "collection-records.json",
+      "k": ".items.18.originalImage"
+    },
+    {
+      "p": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+      "n": "collection-records.json",
+      "k": ".items.18.imageVersions.0.path"
+    },
+    {
+      "p": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+      "n": "collection-records.json",
+      "k": ".items.18.assetInventory.sourceFiles.0"
+    },
+    {
+      "p": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+      "n": "collection-records.json",
+      "k": ".items.18.assetInventory.fileReferences.0"
+    },
+    {
+      "p": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+      "n": "collection-records.json",
+      "k": ".items.18.archiveItemImage"
+    },
+    {
+      "p": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+      "n": "collection-records.json",
+      "k": ".items.18.transcriptPreservation.sourceImage"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-ORG-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.originalImage"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-ENH-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.archiveImage"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-ENH-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.restoredImage"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-THM-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.thumbnailImage"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-THM-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.indexImage"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-ORG-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.imageVersions.0.path"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-CRO-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.imageVersions.1.path"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-ENH-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.imageVersions.2.path"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-THM-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.imageVersions.3.path"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-ORG-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.files.0.path"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-CRO-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.files.1.path"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-ENH-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.files.2.path"
+    },
+    {
+      "p": "assets/heritage/CTI-040/CTI-040-THM-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.30.files.3.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-PDF-1.pdf",
+      "n": "collection-records.json",
+      "k": ".items.31.assets.0.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.assets.1.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-2.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.assets.2.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-3.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.assets.3.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-4.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.assets.4.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-5.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.assets.5.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-6.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.assets.6.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-THM-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.assets.7.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-PDF-1.pdf",
+      "n": "collection-records.json",
+      "k": ".items.31.files.0.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.files.1.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-2.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.files.2.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-3.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.files.3.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-4.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.files.4.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-5.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.files.5.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-IMG-6.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.files.6.path"
+    },
+    {
+      "p": "assets/heritage/CTI-041/CTI-041-THM-1.jpg",
+      "n": "collection-records.json",
+      "k": ".items.31.files.7.path"
+    },
+    {
+      "p": "assets/archive/originals/cti-1972-salem-news-golden-anniversary-original.jpg",
+      "n": "asset-registry.json",
+      "k": ".assets.6.path"
+    },
+    {
+      "p": "assets/archive/originals/cti-1992-in-search-of-a-home-stitched.jpg",
+      "n": "asset-registry.json",
+      "k": ".assets.9.path"
+    },
+    {
+      "p": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+      "n": "asset-registry.json",
+      "k": ".assets.21.path"
+    },
+    {
+      "p": "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
+      "n": "asset-registry.json",
+      "k": ".assets.47.path"
+    },
+    {
+      "p": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
+      "n": "asset-registry.json",
+      "k": ".assets.49.path"
+    },
+    {
+      "p": "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
+      "n": "asset-registry.json",
+      "k": ".assets.74.path"
+    },
+    {
+      "p": "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
+      "n": "asset-registry.json",
+      "k": ".assets.78.path"
+    },
+    {
+      "p": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png",
+      "n": "asset-registry.json",
+      "k": ".assets.99.path"
+    },
+    {
+      "p": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+      "n": "asset-registry.json",
+      "k": ".assets.104.path"
+    },
+    {
+      "p": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+      "n": "asset-registry.json",
+      "k": ".assets.108.path"
+    },
+    {
+      "p": "assets/new/fixed.png",
+      "n": "asset-registry.json",
+      "k": ".assets.121.path"
+    },
+    {
+      "p": "assets/new/fixed2.png",
+      "n": "asset-registry.json",
+      "k": ".assets.122.path"
+    },
+    {
+      "p": "assets/new/CTI-BIO-026-ORG-1.jpg",
+      "n": "meldados.json",
+      "k": ".people.76.photo"
+    },
+    {
+      "p": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+      "n": "archives/index.json",
+      "k": ".items.3.scans.0"
+    },
+    {
+      "p": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+      "n": "archives/index.json",
+      "k": ".items.5.scans.1"
+    }
+  ]
+}
