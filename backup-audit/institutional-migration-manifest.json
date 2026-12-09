@@ -4,9 +4,9 @@
   "policy": "No deletion or cutover. Review is not exclusion. Public deployment requires separate explicit allowlist. All candidate Reader files require published-index check.",
   "counts": {
     "migrate_with_changes": 21,
-    "review": 87,
+    "review": 83,
     "legacy_only": 86,
-    "migrate": 497
+    "migrate": 501
   },
   "unresolved_database_paths": [
     "assets/collections/CTI-005-ENH-1.png",
@@ -477,8 +477,8 @@
       "path": "admin/meldados-admin.js",
       "sha": "1e6f8ee4519a827ef656b8ef61496ab86f9d89ab",
       "bytes": 7778,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced by retained admin/backend source: admin/meldados.html"
     },
     {
       "path": "admin/meldados-editor.html",
@@ -3872,8 +3872,8 @@
       "path": "content/dvar-torah/Genesis/1-03-26-Email (Lech Lecha).md",
       "sha": "c6f24a290e15f807c0ae5e23021a54460c2b226b",
       "bytes": 3637,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Canonical Email edition supported by shared naming helper; admin use only, public exposure review"
     },
     {
       "path": "content/dvar-torah/Genesis/1-03-26-Reader (Lech Lecha).md",
@@ -3886,8 +3886,8 @@
       "path": "content/dvar-torah/Genesis/1-04-26-Email (Vayera).md",
       "sha": "3274d873ec32c6811cb0ae384d7df17ded5d2936",
       "bytes": 3992,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Canonical Email edition supported by shared naming helper; admin use only, public exposure review"
     },
     {
       "path": "content/dvar-torah/Genesis/1-04-26-Reader (Vayera).md",
@@ -3900,8 +3900,8 @@
       "path": "content/dvar-torah/Genesis/1-05-26-Email (Chayei Sarah).md",
       "sha": "e447077dcd2761f9b92004ddfe913bd5c8bde262",
       "bytes": 4194,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Canonical Email edition supported by shared naming helper; admin use only, public exposure review"
     },
     {
       "path": "content/dvar-torah/Genesis/1-05-26-Reader (Chayei Sarah).md",
