@@ -5127,5 +5127,753 @@
       "references": [],
       "classification": "review"
     }
+  ],
+  "unresolved_path_audit": [
+    {
+      "path": "assets/collections/CTI-005-ENH-1.png",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.4.enhancedImage",
+          "value": "assets/collections/CTI-005-ENH-1.png"
+        }
+      ],
+      "candidates": [
+        "assets/heritage/CTI-005/CTI-005-ENH-1.png"
+      ],
+      "directory": false
+    },
+    {
+      "path": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.6.indexImage",
+          "value": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.6.archiveImage",
+          "value": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.6.existingImageCandidate",
+          "value": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.6.assetInventory.presentationFiles.0",
+          "value": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.6.assetInventory.fileReferences.0",
+          "value": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.6.galleryPhoto.enhancedImage",
+          "value": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png"
+        },
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.49.path",
+          "value": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.7.indexImage",
+          "value": "assets/images/gallery/cti-1994-pikelny-recognition.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.7.archiveImage",
+          "value": "assets/images/gallery/cti-1994-pikelny-recognition.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.7.imageVersions.0.derivedFrom",
+          "value": "assets/images/gallery/cti-1994-pikelny-recognition.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.7.existingImageCandidate",
+          "value": "assets/images/gallery/cti-1994-pikelny-recognition.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.7.assetInventory.presentationFiles.0",
+          "value": "assets/images/gallery/cti-1994-pikelny-recognition.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.7.assetInventory.fileReferences.0",
+          "value": "assets/images/gallery/cti-1994-pikelny-recognition.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.7.associatedPhotographs.0.enhancedImage",
+          "value": "assets/images/gallery/cti-1994-pikelny-recognition.jpg"
+        },
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.47.path",
+          "value": "assets/images/gallery/cti-1994-pikelny-recognition.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.indexImage",
+          "value": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.archiveImage",
+          "value": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.imageVersions.2.path",
+          "value": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.imageVersions.3.derivedFrom",
+          "value": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.existingImageCandidate",
+          "value": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.assetInventory.presentationFiles.1",
+          "value": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.assetInventory.fileReferences.2",
+          "value": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.alternateImageVersions.2.path",
+          "value": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png"
+        },
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.108.path",
+          "value": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.originalImage",
+          "value": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.imageVersions.0.path",
+          "value": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.assetInventory.sourceFiles.0",
+          "value": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.assetInventory.fileReferences.0",
+          "value": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.10.alternateImageVersions.0.path",
+          "value": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg"
+        },
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.104.path",
+          "value": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg"
+        },
+        {
+          "database": "archives/index.json",
+          "field": ".items.5.scans.1",
+          "value": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.17.existingImageCandidate",
+          "value": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.17.assetInventory.presentationFiles.2",
+          "value": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.17.assetInventory.fileReferences.3",
+          "value": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.17.supportingDocuments.0.sourcePath",
+          "value": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.17.imageProductionPlan.source",
+          "value": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png"
+        },
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.99.path",
+          "value": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.18.originalImage",
+          "value": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.18.imageVersions.0.path",
+          "value": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.18.existingImageCandidate",
+          "value": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.18.assetInventory.sourceFiles.0",
+          "value": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.18.assetInventory.fileReferences.0",
+          "value": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.18.captionProvenance.note",
+          "value": "User explicitly confirmed assets/images/anniversaries/1997-75th-anniversary-cover.jpg as authentic cover; original unchanged."
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.18.archiveItemImage",
+          "value": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.18.transcriptPreservation.sourceImage",
+          "value": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg"
+        },
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.21.path",
+          "value": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg"
+        },
+        {
+          "database": "archives/index.json",
+          "field": ".items.3.scans.0",
+          "value": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-040/CTI-040-ORG-1.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.originalImage",
+          "value": "assets/heritage/CTI-040/CTI-040-ORG-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.imageVersions.0.path",
+          "value": "assets/heritage/CTI-040/CTI-040-ORG-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.files.0.path",
+          "value": "assets/heritage/CTI-040/CTI-040-ORG-1.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-040/CTI-040-ENH-1.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.archiveImage",
+          "value": "assets/heritage/CTI-040/CTI-040-ENH-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.restoredImage",
+          "value": "assets/heritage/CTI-040/CTI-040-ENH-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.imageVersions.2.path",
+          "value": "assets/heritage/CTI-040/CTI-040-ENH-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.files.2.path",
+          "value": "assets/heritage/CTI-040/CTI-040-ENH-1.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-040/CTI-040-THM-1.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.thumbnailImage",
+          "value": "assets/heritage/CTI-040/CTI-040-THM-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.indexImage",
+          "value": "assets/heritage/CTI-040/CTI-040-THM-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.imageVersions.3.path",
+          "value": "assets/heritage/CTI-040/CTI-040-THM-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.files.3.path",
+          "value": "assets/heritage/CTI-040/CTI-040-THM-1.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-040/CTI-040-CRO-1.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.imageVersions.1.path",
+          "value": "assets/heritage/CTI-040/CTI-040-CRO-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.30.files.1.path",
+          "value": "assets/heritage/CTI-040/CTI-040-CRO-1.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-041/CTI-041-PDF-1.pdf",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.assets.0.path",
+          "value": "assets/heritage/CTI-041/CTI-041-PDF-1.pdf"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.files.0.path",
+          "value": "assets/heritage/CTI-041/CTI-041-PDF-1.pdf"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-041/CTI-041-IMG-1.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.assets.1.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.files.1.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-1.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-041/CTI-041-IMG-2.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.assets.2.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-2.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.files.2.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-2.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-041/CTI-041-IMG-3.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.assets.3.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-3.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.files.3.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-3.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-041/CTI-041-IMG-4.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.assets.4.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-4.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.files.4.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-4.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-041/CTI-041-IMG-5.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.assets.5.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-5.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.files.5.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-5.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-041/CTI-041-IMG-6.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.assets.6.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-6.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.files.6.path",
+          "value": "assets/heritage/CTI-041/CTI-041-IMG-6.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/heritage/CTI-041/CTI-041-THM-1.jpg",
+      "refs": [
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.assets.7.path",
+          "value": "assets/heritage/CTI-041/CTI-041-THM-1.jpg"
+        },
+        {
+          "database": "collection-records.json",
+          "field": ".items.31.files.7.path",
+          "value": "assets/heritage/CTI-041/CTI-041-THM-1.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/new/CTI-BIO-026-ORG-1.jpg",
+      "refs": [
+        {
+          "database": "meldados.json",
+          "field": ".people.76.photo",
+          "value": "assets/new/CTI-BIO-026-ORG-1.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/images/meldados/portraits/",
+      "refs": [
+        {
+          "database": "meldados.json",
+          "field": ".people.8.photo",
+          "value": "assets/images/meldados/portraits/newsletter-nathaniel-blue-av.jpg"
+        },
+        {
+          "database": "meldados.json",
+          "field": ".people.54.photo",
+          "value": "assets/images/meldados/portraits/newsletter-shelley-schorr-tishrei.jpg"
+        },
+        {
+          "database": "meldados.json",
+          "field": ".people.145.photo",
+          "value": "assets/images/meldados/portraits/cti-joseph-pernitchi-meldado-portrait.jpg"
+        },
+        {
+          "database": "meldados.json",
+          "field": ".people.278.photo",
+          "value": "assets/images/meldados/portraits/robert-y-gibeley.jpg"
+        },
+        {
+          "database": "meldados.json",
+          "field": ".imageDirectory",
+          "value": "assets/images/meldados/portraits/"
+        }
+      ],
+      "candidates": [],
+      "directory": true
+    },
+    {
+      "path": "assets/archive/originals/cti-1972-salem-news-golden-anniversary-original.jpg",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.6.path",
+          "value": "assets/archive/originals/cti-1972-salem-news-golden-anniversary-original.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/archive/originals/cti-1992-in-search-of-a-home-stitched.jpg",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.9.path",
+          "value": "assets/archive/originals/cti-1992-in-search-of-a-home-stitched.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/archive/originals/Vintage Synagogue Bat Mitzvah Clipping.png",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.16.legacy_paths.0",
+          "value": "assets/archive/originals/Vintage Synagogue Bat Mitzvah Clipping.png"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/images/leadership/a_crisp_warmly_lit_professional_portrait_photo_i.png",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.58.legacy_paths.0",
+          "value": "assets/images/leadership/a_crisp_warmly_lit_professional_portrait_photo_i.png"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.74.path",
+          "value": "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.74.path",
+          "value": "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg"
+        },
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.74.legacy_paths.0",
+          "value": "assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/archive/originals/cti-elliot-hershoff-obituary-display.jpg",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.76.legacy_paths.0",
+          "value": "assets/archive/originals/cti-elliot-hershoff-obituary-display.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.78.path",
+          "value": "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.78.path",
+          "value": "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg"
+        },
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.78.legacy_paths.0",
+          "value": "assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/images/gallery/cti-2006-kitchen-dedication-invitation.jpg",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.80.legacy_paths.0",
+          "value": "assets/images/gallery/cti-2006-kitchen-dedication-invitation.jpg"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/images/leadership/2012 Shofar Gift Group Portrait.png",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.81.legacy_paths.0",
+          "value": "assets/images/leadership/2012 Shofar Gift Group Portrait.png"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/images/leadership/cti-joseph-gibely-ii-1979-portrait.jpg",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.82.legacy_paths.0",
+          "value": "assets/images/leadership/cti-joseph-gibely-ii-1979-portrait.jpg"
+        }
+      ],
+      "candidates": [
+        "assets/archive/originals/cti-joseph-gibely-ii-1979-portrait.jpg"
+      ],
+      "directory": false
+    },
+    {
+      "path": "assets/new/fixed.png",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.121.path",
+          "value": "assets/new/fixed.png"
+        }
+      ],
+      "candidates": [],
+      "directory": false
+    },
+    {
+      "path": "assets/new/fixed2.png",
+      "refs": [
+        {
+          "database": "asset-registry.json",
+          "field": ".assets.122.path",
+          "value": "assets/new/fixed2.png"
+        }
+      ],
+      "candidates": [
+        "assets/images/meldados/fixed2.png"
+      ],
+      "directory": false
+    }
   ]
 }
