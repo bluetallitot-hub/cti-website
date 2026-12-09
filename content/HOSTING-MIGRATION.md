@@ -1,6 +1,6 @@
 # CTI hosting and ownership migration register
 
-Status: planning only. No synagogue-owned GitHub account exists yet. Current repository: `bluetallitot-hub/cti-website`.
+Status: institutional accounts established; production migration not started. See Stage 00 checkpoint below. Current repository: `bluetallitot-hub/cti-website`.
 
 ## Central configuration
 
@@ -72,3 +72,11 @@ No transfer has been performed.
 - Final domain DNS authority, mailboxes, Resend verified domain and sender identities.
 - Any external Google OAuth redirect/authorized-origin settings and legacy hardcoded links not yet audited.
 - Durable general Reader scheduler (the current Friday workflow is a one-time release, not the general approval-to-scheduler implementation).
+
+## Stage 00 checkpoint — 2026-12-09
+
+- 00A verified by operator: institutional email notifications@ctipeabody.org; forwarding to rabbi, president and web administrator; mailbox password not held by rabbi.
+- 00B: GitHub user ctipeabody and Free organization ctipeabody-org created; owners ctipeabody and bluetallitot-hub confirmed by operator. 2FA deferred by operator; institutional recovery pending. Private migration-test repository read/write verified via organization-level ChatGPT Codex Connector installation; commit 0f57b100d94377a2a5450ac9c604fc8f9a3c84d1. Original repository read access retained. Production repository not transferred; authorize it separately when ready.
+- 00C: Cloudflare account Congregation Tifereth Israel, verified institutional email; both institutional and bluetallitot@gmail.com users listed as Super admin. Account selector shows both accounts after invitation resend; personal session identity not independently confirmed in final screenshot. 2FA deferred; account ID pending.
+- 00D: Resend institutional account created and email verified per operator. Team ctipeabody visible alongside bluetallitot under personal login. Administrative roles not yet independently verified; carry forward as pending. Sending domain and API key not configured as part of this stage. Intended sender notifications@ctipeabody.org, superseding earlier proposed sender identities subject to sending-domain verification.
+- 00E: checkpoint recorded here. No production transfer or DNS cutover performed. Next: read-only inventory and migration/rollback plan before provisioning or switching services.
