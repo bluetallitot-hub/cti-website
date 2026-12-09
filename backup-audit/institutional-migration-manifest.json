@@ -5884,28 +5884,28 @@
         "truncated": false
       },
       {
-        "branch": "backup/pre-reorganization-2026-10-15",
-        "entries": 0,
-        "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: HTTPError: 400: GitHub Fetch URL contains an invalid repository path. (Response: None)"
-      },
-      {
         "branch": "cti-unpublished-quarantine",
         "entries": 701,
         "truncated": false
       },
       {
+        "branch": "reconcile-site-structure-2026-10-30",
+        "entries": 764,
+        "truncated": false
+      },
+      {
+        "branch": "backup/pre-reorganization-2026-10-15",
+        "entries": 187,
+        "truncated": false
+      },
+      {
         "branch": "feature/cti-photo-collector",
-        "entries": 0,
-        "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: HTTPError: 400: GitHub Fetch URL contains an invalid repository path. (Response: None)"
+        "entries": 815,
+        "truncated": false
       },
       {
         "branch": "feature/torah-editor-safe-draft-20261023",
-        "entries": 0,
-        "error": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: HTTPError: 400: GitHub Fetch URL contains an invalid repository path. (Response: None)"
-      },
-      {
-        "branch": "reconcile-site-structure-2026-10-30",
-        "entries": 764,
+        "entries": 434,
         "truncated": false
       }
     ],
@@ -5927,6 +5927,11 @@
             "branch": "reconcile-site-structure-2026-10-30",
             "path": "assets/heritage/CTI-005/CTI-005-ENH-1.png",
             "sha": "85a938bae4ba423268b7ccfb7fd2a5e58b58bbfb"
+          },
+          {
+            "branch": "feature/cti-photo-collector",
+            "path": "assets/heritage/CTI-005/CTI-005-ENH-1.png",
+            "sha": "85a938bae4ba423268b7ccfb7fd2a5e58b58bbfb"
           }
         ]
       },
@@ -5935,6 +5940,16 @@
         "matches": [
           {
             "branch": "cti-unpublished-quarantine",
+            "path": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
+            "sha": "c856260c01be3a0e20b3c4da9bcc1834c9eaabe2"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-2006-kitchen-dedication-photo.png",
+            "sha": "c856260c01be3a0e20b3c4da9bcc1834c9eaabe2"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
             "path": "assets/images/gallery/cti-2006-kitchen-dedication-photo.png",
             "sha": "c856260c01be3a0e20b3c4da9bcc1834c9eaabe2"
           }
@@ -5947,6 +5962,16 @@
             "branch": "cti-unpublished-quarantine",
             "path": "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
             "sha": "616c034eabc5a5bddea6667077195de49faef012"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-1994-pikelny-recognition.jpg",
+            "sha": "616c034eabc5a5bddea6667077195de49faef012"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
+            "path": "assets/images/gallery/cti-1994-pikelny-recognition.jpg",
+            "sha": "616c034eabc5a5bddea6667077195de49faef012"
           }
         ]
       },
@@ -5955,6 +5980,11 @@
         "matches": [
           {
             "branch": "cti-unpublished-quarantine",
+            "path": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
+            "sha": "88e9b979da153150b93c1cea6702cf25934e7989"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
             "path": "assets/images/gallery/cti-ladies-auxiliary-officers-colorized.png",
             "sha": "88e9b979da153150b93c1cea6702cf25934e7989"
           }
@@ -5967,6 +5997,11 @@
             "branch": "cti-unpublished-quarantine",
             "path": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
             "sha": "12b6589f60974eafe7b02cdb9075bb662b7bd0ed"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
+            "path": "assets/archive/originals/cti-ladies-auxiliary-officers-original.jpg",
+            "sha": "12b6589f60974eafe7b02cdb9075bb662b7bd0ed"
           }
         ]
       },
@@ -5977,6 +6012,11 @@
             "branch": "cti-unpublished-quarantine",
             "path": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png",
             "sha": "e7cc0a9aba5d697db70d21ce9123e80315dafab7"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
+            "path": "assets/images/gallery/peabody-hebrew-school-menorah-1958.png",
+            "sha": "e7cc0a9aba5d697db70d21ce9123e80315dafab7"
           }
         ]
       },
@@ -5985,6 +6025,16 @@
         "matches": [
           {
             "branch": "cti-unpublished-quarantine",
+            "path": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
+            "sha": "9a4e7f76a2c875b47af1c5b621ba5ce2e47c6135"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/1997-75th-anniversary-cover.jpg",
+            "sha": "9a4e7f76a2c875b47af1c5b621ba5ce2e47c6135"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
             "path": "assets/images/anniversaries/1997-75th-anniversary-cover.jpg",
             "sha": "9a4e7f76a2c875b47af1c5b621ba5ce2e47c6135"
           }
@@ -6053,6 +6103,16 @@
             "branch": "cti-unpublished-quarantine",
             "path": "assets/archive/originals/cti-1972-salem-news-golden-anniversary-original.jpg",
             "sha": "82a465d05c1652ddf4c69d056f7ff5a7c13da658"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-1972-salem-news-golden-anniversary-original.jpg",
+            "sha": "82a465d05c1652ddf4c69d056f7ff5a7c13da658"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
+            "path": "assets/archive/originals/cti-1972-salem-news-golden-anniversary-original.jpg",
+            "sha": "82a465d05c1652ddf4c69d056f7ff5a7c13da658"
           }
         ]
       },
@@ -6063,22 +6123,54 @@
             "branch": "cti-unpublished-quarantine",
             "path": "assets/archive/originals/cti-1992-in-search-of-a-home-stitched.jpg",
             "sha": "d6e1c12ccba577885fd1a90dbbd6657ad0c66702"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-1992-in-search-of-a-home-stitched.jpg",
+            "sha": "d6e1c12ccba577885fd1a90dbbd6657ad0c66702"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
+            "path": "assets/archive/originals/cti-1992-in-search-of-a-home-stitched.jpg",
+            "sha": "d6e1c12ccba577885fd1a90dbbd6657ad0c66702"
           }
         ]
       },
       {
         "path": "assets/archive/originals/Vintage Synagogue Bat Mitzvah Clipping.png",
-        "matches": []
+        "matches": [
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/Vintage Synagogue Bat Mitzvah Clipping.png",
+            "sha": "b8c7d4799dd821f84502b9666389c7b298f038df"
+          }
+        ]
       },
       {
         "path": "assets/images/leadership/a_crisp_warmly_lit_professional_portrait_photo_i.png",
-        "matches": []
+        "matches": [
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/a_crisp_warmly_lit_professional_portrait_photo_i.png",
+            "sha": "3aeb7555f202c30d344d4ee61a3cfac3ac438cc9"
+          }
+        ]
       },
       {
         "path": "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
         "matches": [
           {
             "branch": "cti-unpublished-quarantine",
+            "path": "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
+            "sha": "163a7765e697913d3c2cdbbe9fa0977e859507cf"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
+            "sha": "163a7765e697913d3c2cdbbe9fa0977e859507cf"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
             "path": "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
             "sha": "163a7765e697913d3c2cdbbe9fa0977e859507cf"
           }
@@ -6091,18 +6183,44 @@
             "branch": "cti-unpublished-quarantine",
             "path": "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
             "sha": "163a7765e697913d3c2cdbbe9fa0977e859507cf"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
+            "sha": "163a7765e697913d3c2cdbbe9fa0977e859507cf"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
+            "path": "assets/possible-duplicates/assets/archive/originals/cti-1992-origins-peabody-sephardic-congregation-2.jpg",
+            "sha": "163a7765e697913d3c2cdbbe9fa0977e859507cf"
           }
         ]
       },
       {
         "path": "assets/archive/originals/cti-elliot-hershoff-obituary-display.jpg",
-        "matches": []
+        "matches": [
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-elliot-hershoff-obituary-display.jpg",
+            "sha": "a5e60af6f985f3ff60c4e8fb245d851546f97ff9"
+          }
+        ]
       },
       {
         "path": "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
         "matches": [
           {
             "branch": "cti-unpublished-quarantine",
+            "path": "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
+            "sha": "e8c53f14b873a4d31fa80665686de24fb22c1e04"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-sephardic-temple-honors-patriarch-clipping.jpg",
+            "sha": "e8c53f14b873a4d31fa80665686de24fb22c1e04"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
             "path": "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
             "sha": "e8c53f14b873a4d31fa80665686de24fb22c1e04"
           }
@@ -6115,16 +6233,38 @@
             "branch": "cti-unpublished-quarantine",
             "path": "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
             "sha": "e8c53f14b873a4d31fa80665686de24fb22c1e04"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-sephardic-temple-honors-patriarch-clipping.jpg",
+            "sha": "e8c53f14b873a4d31fa80665686de24fb22c1e04"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
+            "path": "assets/possible-duplicates/assets/archive/originals/cti-sephardic-temple-honors-patriarch-clipping.jpg",
+            "sha": "e8c53f14b873a4d31fa80665686de24fb22c1e04"
           }
         ]
       },
       {
         "path": "assets/images/gallery/cti-2006-kitchen-dedication-invitation.jpg",
-        "matches": []
+        "matches": [
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-2006-kitchen-dedication-invitation.jpg",
+            "sha": "c5bc14b4be6f833ac8feee6de6083548f935a1f8"
+          }
+        ]
       },
       {
         "path": "assets/images/leadership/2012 Shofar Gift Group Portrait.png",
-        "matches": []
+        "matches": [
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/2012 Shofar Gift Group Portrait.png",
+            "sha": "6c20d0a4c7bc0feeb16fa7c67e126728ff1dd555"
+          }
+        ]
       },
       {
         "path": "assets/images/leadership/cti-joseph-gibely-ii-1979-portrait.jpg",
@@ -6143,6 +6283,21 @@
             "branch": "reconcile-site-structure-2026-10-30",
             "path": "assets/archive/originals/cti-joseph-gibely-ii-1979-portrait.jpg",
             "sha": "a0c2e0a35e64db1757755b9b610dacb4dee08827"
+          },
+          {
+            "branch": "backup/pre-reorganization-2026-10-15",
+            "path": "assets/cti-joseph-gibely-ii-1979-portrait.jpg",
+            "sha": "a0c2e0a35e64db1757755b9b610dacb4dee08827"
+          },
+          {
+            "branch": "feature/cti-photo-collector",
+            "path": "assets/archive/originals/cti-joseph-gibely-ii-1979-portrait.jpg",
+            "sha": "a0c2e0a35e64db1757755b9b610dacb4dee08827"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
+            "path": "assets/archive/originals/cti-joseph-gibely-ii-1979-portrait.jpg",
+            "sha": "a0c2e0a35e64db1757755b9b610dacb4dee08827"
           }
         ]
       },
@@ -6151,6 +6306,11 @@
         "matches": [
           {
             "branch": "cti-unpublished-quarantine",
+            "path": "assets/archive/unreviewed/fixed.png",
+            "sha": "b145a0f1d6bba17e6c090863c6090156f53c2164"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
             "path": "assets/archive/unreviewed/fixed.png",
             "sha": "b145a0f1d6bba17e6c090863c6090156f53c2164"
           }
@@ -6176,6 +6336,21 @@
           },
           {
             "branch": "reconcile-site-structure-2026-10-30",
+            "path": "assets/images/meldados/fixed2.png",
+            "sha": "d2c15b7a1bf72d1cc818165f601ab940166d3c39"
+          },
+          {
+            "branch": "feature/cti-photo-collector",
+            "path": "assets/images/meldados/fixed2.png",
+            "sha": "d2c15b7a1bf72d1cc818165f601ab940166d3c39"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
+            "path": "assets/archive/unreviewed/fixed2.png",
+            "sha": "d2c15b7a1bf72d1cc818165f601ab940166d3c39"
+          },
+          {
+            "branch": "feature/torah-editor-safe-draft-20261023",
             "path": "assets/images/meldados/fixed2.png",
             "sha": "d2c15b7a1bf72d1cc818165f601ab940166d3c39"
           }
