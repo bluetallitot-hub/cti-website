@@ -4,9 +4,9 @@
   "policy": "No deletion or cutover. Review is not exclusion. Public deployment requires separate explicit allowlist. All candidate Reader files require published-index check.",
   "counts": {
     "migrate_with_changes": 21,
-    "review": 241,
-    "legacy_only": 52,
-    "migrate": 377
+    "review": 166,
+    "legacy_only": 59,
+    "migrate": 445
   },
   "unresolved_database_paths": [
     "assets/collections/CTI-005-ENH-1.png",
@@ -323,8 +323,8 @@
       "path": "about.html",
       "sha": "1e7b43369ce711e335da7d47cb214355c9230060",
       "bytes": 4904,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/archive-add.html",
@@ -351,8 +351,8 @@
       "path": "admin/archives.html",
       "sha": "c21c9f2eaf2a957ff54762ebf8b17a841fa1bb19",
       "bytes": 30536,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/asset-contact-sheet.html",
@@ -386,29 +386,29 @@
       "path": "admin/dvar-torah.html",
       "sha": "59d8f100cba9711a6e07b970e6b5ffd650725f7c",
       "bytes": 5788,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/email.html",
       "sha": "034ee1b62e1caa93ee8239e403d0a1147f3d095e",
       "bytes": 27204,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/events.html",
       "sha": "03030ce373c63cc8f7a1b8ca48bc4bccb15bdd66",
       "bytes": 7301,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/gallery.html",
       "sha": "9fce464ade4e755b98d93b755c7b14ab4779d50f",
       "bytes": 288,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/github-check.html",
@@ -435,15 +435,15 @@
       "path": "admin/index.html",
       "sha": "6ae7c2703a16376115ad7615a1f2a60471a4f455",
       "bytes": 3760,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/leadership.html",
       "sha": "0846969de43dc612b22944239e52269a004a6fa1",
       "bytes": 6472,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/login.html",
@@ -456,15 +456,15 @@
       "path": "admin/mailing-list.html",
       "sha": "0500c51e827f8270f20bf4d32bf087dde106ce0e",
       "bytes": 3874,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/meldados-add.html",
       "sha": "8f174a0df693e9fe54cdea40ae93894a2852bd1a",
       "bytes": 2447,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/meldados-add.js",
@@ -505,15 +505,15 @@
       "path": "admin/meldados.html",
       "sha": "05f9b2ace140320fc0e6d29f3db2f766bc5e94e9",
       "bytes": 3656,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/meldatho-notifications.html",
       "sha": "493087115a0f96db2f6c1a8d6dd5254a9cc005a8",
       "bytes": 5491,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/newsletter-parser.js",
@@ -526,22 +526,22 @@
       "path": "admin/newsletter-upload.html",
       "sha": "794893a6d3cbf6ee3b21b1abd41d13390470c886",
       "bytes": 4763,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/newsletter.html",
       "sha": "588e9b2ee949eac59bb89b7728b4de7e4134218e",
       "bytes": 282,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/schedule.html",
       "sha": "49b791d5cca5b57212ba38e378f2cdcfcf92654f",
       "bytes": 12750,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/sermon-drive.js",
@@ -554,15 +554,15 @@
       "path": "admin/site-colors.html",
       "sha": "5e472ae4ee8725f3908321cc5142dbd596c24371",
       "bytes": 13699,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/timeline-editor.html",
       "sha": "3723cca7f8e5b8f49ff3a53a0e48e593a9f0c4c4",
       "bytes": 1797,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/timeline-editor.js",
@@ -575,15 +575,15 @@
       "path": "admin/torah-publisher.js",
       "sha": "ec0f447ed1bddcce107cb3c2ef76b3284a51d7aa",
       "bytes": 17112,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/torah-studio.html",
       "sha": "dcf9222d481c33a910262cbebb40843ede874643",
       "bytes": 6124,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "admin/torah-studio.js",
@@ -603,15 +603,15 @@
       "path": "archive-founders.html",
       "sha": "c2d9da6269394897aafc1499588ca5b9d103b052",
       "bytes": 8669,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "archive-presidents.html",
       "sha": "0a175d1e8920bd83f0cee4d8648efd5e2a1befeb",
       "bytes": 7467,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "archives/album-anniversary-celebration.html",
@@ -1275,8 +1275,8 @@
       "path": "assets/calendar-downloads.js",
       "sha": "fa1accb6bf2b97e2f99ab85d7e1e6f69b23b90b6",
       "bytes": 2813,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/collections/CTI-001-THM-1.png",
@@ -2213,8 +2213,8 @@
       "path": "assets/history-acknowledgment.js",
       "sha": "a01b00a582b7ad5f67baa7cc41e7fc05c5a1d0ea",
       "bytes": 1057,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/home-meldados.js",
@@ -2780,8 +2780,8 @@
       "path": "assets/leaders-database.js",
       "sha": "196d8ed2e007422bb31b2b76e1cd5d84132277f8",
       "bytes": 3781,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/leadership-cards.js",
@@ -2794,8 +2794,8 @@
       "path": "assets/meldados.css",
       "sha": "1b47fe144b9cdafad4c3d1443ffefd286f7f6510",
       "bytes": 31060,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/meldados.js",
@@ -3116,8 +3116,8 @@
       "path": "assets/podcast-match.js",
       "sha": "0399f55276e052579505061c3bc36d1480c7d6bb",
       "bytes": 2074,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/possible-duplicates/manifest.json",
@@ -3221,8 +3221,8 @@
       "path": "assets/rabbi/rabbi-blue-profile.jpg",
       "sha": "c3db8e24bad1f9bdac76b6933ac8d7d2d33e6f17",
       "bytes": 83867,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/repository-config.js",
@@ -3382,29 +3382,29 @@
       "path": "assets/sanctuary-tour/index.html",
       "sha": "d05dce616145ad51f660b67a75fe0b92726b5fce",
       "bytes": 6764,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/service-calendar.js",
       "sha": "20f9c5f413c6dbd7229851d7e044f0307c2c1ffb",
       "bytes": 3249,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/site.js",
       "sha": "135a662568a339ba7a35ab0f2616f803b41b651f",
       "bytes": 8087,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/styles.css",
       "sha": "f3810d053ac01d7eb88ab93f78d2539e73fd3dfd",
       "bytes": 35676,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/subscribe-confirm.js",
@@ -3438,8 +3438,8 @@
       "path": "assets/torah-files.js",
       "sha": "1042993209cce264ef677b7e1a1300ab9b605c43",
       "bytes": 1335,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "assets/torah-index.js",
@@ -3452,8 +3452,8 @@
       "path": "assets/torah-markdown.js",
       "sha": "e45c0f7dabe4a9c42888e9da32a3f5df04e0a005",
       "bytes": 2048,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "backup-audit/2026-10-15-github-drive-inventory.csv",
@@ -3564,8 +3564,8 @@
       "path": "contact.html",
       "sha": "29bee75bc6599aac638f28fb942a6d377d6e9602",
       "bytes": 3185,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "content/ASSET-INTAKE-PROCEDURE.md",
@@ -3585,15 +3585,15 @@
       "path": "content/CONTENT-ARCHITECTURE.md",
       "sha": "4f9927c12ea76e17378af58ee85fa544fa40cfff",
       "bytes": 4664,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Authoritative architecture documentation; not public deployment"
     },
     {
       "path": "content/CTI-CANONICAL-SOURCE-POLICY.md",
       "sha": "dbc57833d84ea2d0cce47dbea0d0b72f88d30e37",
       "bytes": 2154,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Authoritative architecture documentation; not public deployment"
     },
     {
       "path": "content/CTI-WEB-IMAGE-CATALOG-CROSSWALK-2026-10-20.json",
@@ -3648,8 +3648,8 @@
       "path": "content/WEBSITE-STRUCTURE.md",
       "sha": "7059a645fa7dcc77b27ca4dafa4e7166b664fe78",
       "bytes": 2531,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Authoritative architecture documentation; not public deployment"
     },
     {
       "path": "content/archive-additions.json",
@@ -3774,8 +3774,8 @@
       "path": "content/collection-schema-contract.md",
       "sha": "0b2b748efefc94a50ac8c7f8650ab66c2c39bafe",
       "bytes": 3584,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Authoritative architecture documentation; not public deployment"
     },
     {
       "path": "content/collection-submissions.json",
@@ -4166,36 +4166,36 @@
       "path": "dvar-torah.html",
       "sha": "76624a40aa43a80893c61b40b524c75c41ee5a1b",
       "bytes": 3883,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "events.html",
       "sha": "de824bdbeb6a916e9f0f03b8cf64b6f53e1a1b55",
       "bytes": 5964,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "gallery.html",
       "sha": "7afcb35a386a58b420f780e22a3e8dd92b2d58a7",
       "bytes": 6611,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "get-zoom-link.html",
       "sha": "89bbbe450ebc818d5336aa5c7caf19eb7679fd4b",
       "bytes": 5472,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "give.html",
       "sha": "3af8f2131d74ec7fb22a57450264f30218faa37c",
       "bytes": 3085,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "historical-record.html",
@@ -4208,29 +4208,29 @@
       "path": "history-archive.html",
       "sha": "288e0bba7b11b4324944be296a322b8f1b1a256e",
       "bytes": 12031,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "history-photo-gallery.html",
       "sha": "fc0a4e3ebde803233931325c2dd849e770ed47f2",
       "bytes": 10104,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "history-timeline.html",
       "sha": "3605a548b42de34d06cb03fd1493bbe1c0fe5900",
       "bytes": 5387,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "history.html",
       "sha": "b03b041bcecb437a35250c4a57de08cc879b7898",
       "bytes": 9339,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "html/biographies/README.md",
@@ -4264,15 +4264,15 @@
       "path": "html/rabbi/rabbi-bio.html",
       "sha": "47f7c635a6ff6d8119bbc521b105b1ce10affe16",
       "bytes": 8925,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "html/rabbi/torah.html",
       "sha": "0278d4f3186ce1792a4ae6abd076d13d93f4b50f",
       "bytes": 3901,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "html/rabbi/weekly-zoom-discussion.html",
@@ -4292,29 +4292,29 @@
       "path": "index.html",
       "sha": "cef0204ba136f03d4ea290cd911a708fd7b600cf",
       "bytes": 9611,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "leader-profile.html",
       "sha": "856619113fe2c0a961271e96600a7b87f4391817",
       "bytes": 3933,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "leadership-suggestion.html",
       "sha": "924881e13fb375636dfbdeae33376a2522dd6c9b",
       "bytes": 7237,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "leadership.html",
       "sha": "0fdeacb8f9b7cc2cd25e87b988aeb8fe2e1f789c",
       "bytes": 10944,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "meldado-person.html",
@@ -4341,8 +4341,8 @@
       "path": "meldados.html",
       "sha": "8eb44445eda10e61cce10d57c660f8782cebca9b",
       "bytes": 5721,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "melodies.html",
@@ -4355,15 +4355,15 @@
       "path": "newsletter-archives.html",
       "sha": "09f08af207b90743a42084436cdb60bbc1bd5840",
       "bytes": 2148,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "newsletter.html",
       "sha": "0422ea79d0ec1a458ba9699b15cfde1e46f632ff",
       "bytes": 5516,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "press-1972-golden-anniversary.html",
@@ -4397,8 +4397,8 @@
       "path": "press.html",
       "sha": "dd28e1ac8682c209688a11d6ec62c22b311a3a98",
       "bytes": 10084,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "press/press-1972-golden-anniversary.html",
@@ -4609,15 +4609,15 @@
       "path": "rabbi-bio.html",
       "sha": "7869c932b08ba6aeb81cac4690460c22a7f92522",
       "bytes": 475,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "resources.html",
       "sha": "59bd706804cdad059c61961f011f68c6310f2098",
       "bytes": 3650,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "scripts/asset-intake.py",
@@ -4630,29 +4630,29 @@
       "path": "scripts/audit-site-links.py",
       "sha": "286e538e3576161cdd45d3ef3e19f104e88f5979",
       "bytes": 2521,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Dependency of retained workflow"
     },
     {
       "path": "scripts/build_collection_thumbnails.py",
       "sha": "670aef305c19a05572e1a7ecc2f336b0eb96340a",
       "bytes": 2704,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Dependency of retained workflow"
     },
     {
       "path": "scripts/extract-archives.py",
       "sha": "af1e60d3fc701b1b75ddd9f0654cc0bfd9223ca4",
       "bytes": 2352,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical workflow dependency; retain original repository"
     },
     {
       "path": "scripts/file_heritage_intake.py",
       "sha": "7d46d7543dc3d1dd1198a2357a6d760b8cf5e945",
       "bytes": 4401,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Dependency of retained workflow"
     },
     {
       "path": "scripts/generate_biography_portraits.py",
@@ -4665,15 +4665,15 @@
       "path": "scripts/import_biography_photo.py",
       "sha": "eb8f25e29215f023acd6d3b5771f002fb1cd16cb",
       "bytes": 3447,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Dependency of retained workflow"
     },
     {
       "path": "scripts/localize_2019_photo.py",
       "sha": "554bfdf6766ff2e1d9259e3d1e4ca44c3099127a",
       "bytes": 1550,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical workflow dependency; retain original repository"
     },
     {
       "path": "scripts/meldados-email-reminders.cjs",
@@ -4686,15 +4686,15 @@
       "path": "scripts/migrate-dvar-torah.py",
       "sha": "2072b700d3e93844bcfefd210af5b7f0dc53e647",
       "bytes": 3459,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical workflow dependency; retain original repository"
     },
     {
       "path": "scripts/migrate_staged_biography_thumbnails.py",
       "sha": "4db3747038667e55d44621edba21d5ef892da519",
       "bytes": 4131,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical workflow dependency; retain original repository"
     },
     {
       "path": "scripts/package_biography_originals.py",
@@ -4728,8 +4728,8 @@
       "path": "scripts/reconcile-asset-registry.py",
       "sha": "c960fb21a0a57981cff083f37c325c946357707b",
       "bytes": 2446,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Dependency of retained workflow"
     },
     {
       "path": "scripts/regenerate_collection_thumbnails.py",
@@ -4742,22 +4742,22 @@
       "path": "scripts/release-chayei-sarah-2026.py",
       "sha": "00a6c4dc5abd99e476f43f7e14e89486d416cef1",
       "bytes": 2928,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical workflow dependency; retain original repository"
     },
     {
       "path": "scripts/site-maintenance.py",
       "sha": "eadefa89cd12956fdac9fba54ccee8cb253a7b37",
       "bytes": 3985,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical workflow dependency; retain original repository"
     },
     {
       "path": "scripts/stage_existing_biography_photos.py",
       "sha": "1858a7321c75f30f912585bd12d7da55ca70d7f0",
       "bytes": 1904,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical workflow dependency; retain original repository"
     },
     {
       "path": "scripts/sync-podcast.py",
@@ -4770,15 +4770,15 @@
       "path": "scripts/update_podcast_episodes.py",
       "sha": "59c3eeab009b9acfa58971ef5ca32f0163133983",
       "bytes": 1452,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Dependency of retained workflow"
     },
     {
       "path": "scripts/validate-assets.py",
       "sha": "6778a5e27790c11cd1045aaecd3d50e39513c746",
       "bytes": 1687,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Dependency of retained workflow"
     },
     {
       "path": "sephardic-heritage.html",
@@ -4798,8 +4798,8 @@
       "path": "services.html",
       "sha": "a9343fab80bf86787be0b6f298f2b776d523f8e1",
       "bytes": 16140,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "subscribe-meldados.html",
@@ -4861,8 +4861,8 @@
       "path": "torah.html",
       "sha": "3c32516056395d5add3628b82b0e83edb367d63d",
       "bytes": 459,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Referenced in sampled public or administrative source; retain candidate"
     },
     {
       "path": "unsubscribe.html",
@@ -4885,5 +4885,6 @@
       "classification": "review",
       "reason": "Dependency or operational usage not yet verified"
     }
-  ]
+  ],
+  "review_pass": "Sampled ten core source files and retained workflow dependencies; remaining review not excluded."
 }
