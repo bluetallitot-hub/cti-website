@@ -4,9 +4,9 @@
   "policy": "No deletion or cutover. Review is not exclusion. Public deployment requires separate explicit allowlist. All candidate Reader files require published-index check.",
   "counts": {
     "migrate_with_changes": 21,
-    "review": 166,
-    "legacy_only": 59,
-    "migrate": 445
+    "review": 145,
+    "legacy_only": 63,
+    "migrate": 462
   },
   "unresolved_database_paths": [
     "assets/collections/CTI-005-ENH-1.png",
@@ -449,8 +449,8 @@
       "path": "admin/login.html",
       "sha": "e4432aa20df4dda9b0563ace4d8697888beb84d3",
       "bytes": 2092,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "admin/mailing-list.html",
@@ -484,8 +484,8 @@
       "path": "admin/meldados-editor.html",
       "sha": "70df1db0c9387d89d3a3b29a36abaff73dcb7199",
       "bytes": 5948,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "admin/meldados-editor.js",
@@ -596,8 +596,8 @@
       "path": "album-anniversary-celebration.html",
       "sha": "4fbfbb3763bf6430eae3c2c980e3ebc6f8fa6513",
       "bytes": 495,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "archive-founders.html",
@@ -617,8 +617,8 @@
       "path": "archives/album-anniversary-celebration.html",
       "sha": "f86e48723f25607863b5e5ddf4b63c4b4db28539",
       "bytes": 6061,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "archives/archive-1976-sephardic-jews.html",
@@ -1254,22 +1254,22 @@
       "path": "assets/biographies/migration-report.json",
       "sha": "8a5147e755056e14457b29f077adb60662fb3096",
       "bytes": 5213,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical processing report; preserve original repository"
     },
     {
       "path": "assets/biographies/portrait-review-report.json",
       "sha": "405d0e3ab7219192fc147df77380005179ff5be6",
       "bytes": 2505,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical processing report; preserve original repository"
     },
     {
       "path": "assets/biographies/thumbnail-migration-report.json",
       "sha": "cae85b7053e9ca905dfed4f2013d6254081fd9e1",
       "bytes": 4782,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical processing report; preserve original repository"
     },
     {
       "path": "assets/calendar-downloads.js",
@@ -2808,8 +2808,8 @@
       "path": "assets/new/.gitkeep",
       "sha": "0a59590882487711872fef6b21764c4029031114",
       "bytes": 88,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Retained heritage intake directory"
     },
     {
       "path": "assets/newsletter-extract.js",
@@ -3123,8 +3123,8 @@
       "path": "assets/possible-duplicates/manifest.json",
       "sha": "0902836ee3126531e9525ff1470f9d3b44f555bc",
       "bytes": 13461,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "legacy_only",
+      "reason": "Historical processing report; preserve original repository"
     },
     {
       "path": "assets/rabbi/README.md",
@@ -3543,15 +3543,15 @@
       "path": "cloudflare/email-delivery-ledger.md",
       "sha": "ce9d1c9222f174bbbe93e4f800a746a35a6fe794",
       "bytes": 1071,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Backend operational documentation; exclude from public deployment"
     },
     {
       "path": "cloudflare/torah-scheduler/README.md",
       "sha": "c08545d93fa0e7dae742c47dc4c3fa735d921ffb",
       "bytes": 3690,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Backend operational documentation; exclude from public deployment"
     },
     {
       "path": "cloudflare/torah-scheduler/schema.sql",
@@ -4201,8 +4201,8 @@
       "path": "historical-record.html",
       "sha": "ad69cba6146f826dbd71643a0bc4198428eb6f49",
       "bytes": 1203,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "history-archive.html",
@@ -4320,8 +4320,8 @@
       "path": "meldado-person.html",
       "sha": "1cd5fa7434a4230ef6e1b282634dd555b40f5d8b",
       "bytes": 630,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "meldados-search.html",
@@ -4348,8 +4348,8 @@
       "path": "melodies.html",
       "sha": "3b93d79907c9eeae244f76d2a054efe78e667f32",
       "bytes": 3109,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "newsletter-archives.html",
@@ -4369,29 +4369,29 @@
       "path": "press-1972-golden-anniversary.html",
       "sha": "88b0866fb5dffc7e8384ae15d80264d1b7b7f947",
       "bytes": 486,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "press-1981-still-growing.html",
       "sha": "d8c17ce8c8cb6c071de85bb892df9aee754f8cde",
       "bytes": 461,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "press-1992-origins.html",
       "sha": "004d1d9f9194559da943fd2129569e3114ff92c3",
       "bytes": 431,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "press-2012-milestones.html",
       "sha": "7adc9134d2578fb5f1b995129841ebcd117b45fb",
       "bytes": 446,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "press.html",
@@ -4791,8 +4791,8 @@
       "path": "service-slides.html",
       "sha": "8e75277a4ec1536406179fc152ee7f013104d34d",
       "bytes": 3384,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "services.html",
@@ -4805,8 +4805,8 @@
       "path": "subscribe-meldados.html",
       "sha": "6a04c45ea439954fb2efcea34bd5d239f085c079",
       "bytes": 11243,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "tests/admin-smoke.cjs",
@@ -4875,8 +4875,8 @@
       "path": "website-admin.html",
       "sha": "8c320230832ff866e5323d224c530c1c8c8bb586",
       "bytes": 2540,
-      "classification": "review",
-      "reason": "Dependency or operational usage not yet verified"
+      "classification": "migrate",
+      "reason": "Secondary source reference; verify exact relative path before final approval"
     },
     {
       "path": "weekly-zoom-discussion.html",
@@ -4886,5 +4886,5 @@
       "reason": "Dependency or operational usage not yet verified"
     }
   ],
-  "review_pass": "Sampled ten core source files and retained workflow dependencies; remaining review not excluded."
+  "review_pass": "Secondary source sampling: 12 additional HTML/JS files; provisional references, no deletion."
 }
